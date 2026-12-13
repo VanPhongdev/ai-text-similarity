@@ -1,0 +1,35 @@
+LibreOffice là bộ ứng dụng văn phòng mã nguồn mở do The Document Foundation phát triển. Nó phân nhánh từ OpenOffice.org năm 2010, phiên bản nguồn mở của StarOffice trước đó. Bộ LibreOffice bao gồm trình xử lý văn bản, ứng dụng bảng tính, trình chiếu, sơ đồ và bản vẽ, làm việc với cơ sở dữ liệu và soạn thảo công thức toán học. Nó có sẵn trong 115 ngôn ngữ.
+
+LibreOffice sử dụng định dạng file OpenDocument (ODF) theo chuẩn ISO/IEC OpenDocument làm định dạng chính để lưu các tài liệu cho tất cả các ứng dụng của nó. LibreOffice cũng hỗ trợ các định dạng file của hầu hết các bộ văn phòng lớn khác, bao gồm Microsoft Office, thông qua nhiều bộ lọc nhập/xuất.
+
+LibreOffice có sẵn cho nhiều nền tảng máy tính khác nhau, bao gồm Microsoft Windows, macOS, Linux, Android, iOS, và Chromebook. cũng như dưới dạng một bộ văn phòng trực tuyến LibreOffice Online. Nó là bộ ứng dụng văn phòng mặc định của hầu hết các bản phân phối Linux phổ biến. Đây là bộ phần mềm văn phòng tự do nguồn mở được phát triển tích cực nhất, với hoạt động phát triển gấp khoảng 50 lần Apache OpenOffice, hậu duệ lớn khác của OpenOffice.org.
+
+Dự án đã được công bố và bản beta được phát hành ngày 28 tháng 9 năm 2010. Từ tháng 1 năm 2011 (bản phát hành chính thức đầu tiên) và tháng 10/2011, LibreOffice đã được tải xuống khoảng 7,5 triệu lần. Dự án tuyên bố 120 triệu địa chỉ tải xuống duy nhất từ tháng 5/2011 đến tháng 5/2015, không bao gồm các bản phân phối Linux, với 55 triệu trong số đó là từ tháng 5/2014 đến tháng 5/2015.
+
+Các nhà phát triển The Document Foundation hướng mục tiêu của LibreOffice đến Microsoft Windows (IA-32 và x86-64), Linux (IA-32, x86-64 và ARM) và macOS (x86-64). Cộng đồng ports đến FreeBSD, NetBSD, OpenBSD và Mac OS X 10.5, PowerPC nhận được hỗ trợ từ những người đóng góp cho những dự án, tương ứng LibreOffice cũng được cài trên OpenIndiana thông qua SFE.
+
+Các phiên bản tiền nhiệm trong lịch sử của LibreOffice, trở lại StarOffice 3, đã chạy trên Solaris với các CPU SPARC mà Sun Microsystems (và sau này là Oracle) sản xuất. Bản port không chính thức của LibreOffice, các phiên bản hiện đã lỗi thời, đã hỗ trợ SPARC. Các port không chính thức hiện LibreOffice 5.2.5 chỉ chạy trên phần cứng tương thích với Intel, cho đến Solaris 11.
+
+Năm 2011, các nhà phát triển đã công bố kế hoạch port LibreOffice sang Android và iOS. Phiên bản beta của trình xem tài liệu cho Android 4.0 trở lên đã được phát hành vào tháng 1 nặm 2015; Tháng 5/2015, LibreOffice Viewer for Android đã được phát hành với khả năng chỉnh sửa cơ bản.
+
+Ứng dụng LibreOffice Impress Remote cho các hệ điều hành di động khác nhau cho phép điều khiển từ xa các bài thuyết trình LibreOffice Impress.
+
+LibreOffice Online là phiên bản trực tuyến của LibreOffice. Nó cho phép sử dụng LibreOffice thông qua trình duyệt web bằng cách sử dụng phần tử canvas của HTML5. Việc phát triển đã được công bố tại LibreOffice Conference vào tháng 10/2011, và đang diễn ra. The Document Foundation, IceWarp, và Collabora tuyên bố hợp tác để triển khai. Một phiên bản của phần mềm đã được giới thiệu trong một hội nghị tháng 9 năm 2015, và UK Crown Commercial Service tuyên bố quan tâm đến việc sử dụng phần mềm. Ngày 15 tháng 12 năm 2015, Collabora, hợp tác với ownCloud, đã phát hành bản xem trước kỹ thuật của Libreoffice Online mang thương hiệu Collabora Online Development Edition (CODE). Tháng 7 năm 2016, Nextcloud và Collabora đã hợp tác để mang CODE đến người dùng Nextcloud. Đến tháng 10 năm 2016, Collabora đã phát hành chín bản cập nhật cho CODE. Bản phát hành mã nguồn đầu tiên của LibreOffice Online đã được thực hiện với phiên bản LibreOffice 5.3 vào tháng 2 năm 2017.
+
+LibreOffice có thể dùng framework đa phương tiện GStreamer trong Linux để kết xuất các nội dung đa phương tiện ví dụ như videos trong Impress và các chương trình khác.
+
+LibreOffice cũng phân phối với một chủ đề được sửa đổi trông giống bản phân phối Linux dựa trên GTK. Nó cũng kết xuất phông chữ thông qua Cairo trên các bản phân phối Linux; điều này có nghĩa là văn bản trong LibreOffice được hiển thị giống như phần còn lại của desktop Linux.
+
+Với phiên bản 6.2, LibreOffice bao gồm GUI kiểu Ribbon, được gọi là Notebookbar, bao gồm ba chế độ xem khác nhau. Tính năng này trước đây đã được đưa vào làm tính năng thử nghiệm trong LibreOffice 6 (các tính năng thử nghiệm phải được bật từ cài đặt LibreOffice sđể cung cấp tùy chọn này trong menu View).
+
+Vào ngày 28 tháng 9 năm 2010, một số thành viên của Dự án OpenOffice.org thành lập một nhóm mới với tên gọi The Document Foundation và công bố một nhánh mới thay đổi nhãn hiệu từ OpenOffice.org, mà họ gọi là LibreOffice. Phân nhánh này được hình thành do các thành viên lo sợ rằng Oracle Corporation, sau khi mua lại hãng tài trợ trước đây của dự án là Sun Microsystems, rồi sẽ ngưng việc phát triển OpenOffice.org như họ đã làm với OpenSolaris. Người ta hy vọng LibreOffice chỉ là một cái tên tạm thời, vì Oracle cũng được mời làm thành viên của The Document Foundation, và được yêu cầu hiến tặng nhãn hiệu OpenOffice.org cho dự án.
+
+Oracle từ chối dự án này và yêu cầu tất cả các thành viên thuộc Hội đồng Cộng đồng OpenOffice.org có liên hệ với The Document Foundation phải ra khỏi Hội đồng, vì cho rằng sẽ có mâu thuẫn về lợi ích.
+
+Dự án Go-oo bị ngưng phát triển để tập trung vào LibreOffice. Các cải tiến của dự án này được đưa vào LibreOffice. Các cải tiến khác từ những phân nhánh khác được kỳ vọng sẽ được đưa vào LibreOffice.
+
+Bản beta 1, dựa trên phiên bản beta của OpenOffice.org 3.3, đã được công bố vào ngày 28 tháng 9 năm 2010 - ngày ra mắt tổ chức. Bản ổn định 3.3 phát hành vào ngày 25 tháng 1 năm 2011. Vì The Document Foundation xem LibreOffice là sự tiếp nối của OpenOffice.org, LibreOffice 3.3 cũng dùng cách đánh số chung với mã nguồn OpenOffice.org.
+
+The Document Foundation nhắm đến việc phát hành các phiên bản lớn của LibreOffice sáu tháng 1 lần, và trùng với lịch tháng 3 / tháng 9 của các hệ thống phần mềm tự do khác. Lần phát hành lớn sắp tới là phiên bản 4.0, ra mắt ngày 10 tháng 2 năm 2013.
+
+Canonical, Novell, và Red Hat dự kiến đưa LibreOffice vào các phiên bản tiếp theo của hệ điều hành của họ.

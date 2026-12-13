@@ -73,6 +73,23 @@ def classify_overall_level(score_pct: float) -> tuple[str, str, str]:
     return f"level-{level}", labels[level], PALETTE[level]
 
 
+def _evidence(ref: dict) -> str:
+    info = ref.get("evidence")
+    if not info:
+        return ""
+    return (f" · Phiên bản #{ref['ma_phien_ban_tai_lieu']} [{info['start']}, {info['end']})"
+            f" · {ref['reference_text']} · {info.get('attribution', '')}")
+
+
+def _coverage_note(result: dict) -> str:
+    config = result.get("config", {})
+    if config.get("phuong_phap_tong_hop_diem") != "M2":
+        return ""
+    return (f"M2 · {config['ten_mo_hinh_ngu_nghia']} · α = {config['alpha']} · "
+            f"ngưỡng {config['nguong_danh_dau']}. Tính theo ký tự NFC ngoài khoảng trắng "
+            "trong các câu hoặc phần câu được đánh dấu. Đây là tỷ lệ bao phủ.")
+
+
 def _build_markdown_report(result: dict) -> str:
     summary = result["summary"]
     segments = result["input_segments"]
@@ -98,6 +115,8 @@ def _build_markdown_report(result: dict) -> str:
         "## 3. Các câu cần đối chiếu",
     ]
 
+    if _coverage_note(result):
+        lines.insert(10, _coverage_note(result))
     if not flagged_segments:
         lines.append("Không có câu nào cần đối chiếu.")
     else:
@@ -117,7 +136,7 @@ def _build_markdown_report(result: dict) -> str:
             lines.append(
                 f"- **#{ref['thu_hang']} · {ref['pair_id']}** "
                 f"Điểm tương đồng cao nhất: {ref['similarity_percentage']:.2f}%, "
-                f"Số câu cần đối chiếu: {ref['so_doan_dang_chu_y']}"
+                f"Số câu cần đối chiếu: {ref['so_doan_dang_chu_y']}" + html.escape(_evidence(ref))
             )
 
     lines.extend([
@@ -157,7 +176,7 @@ def _build_html_report(result: dict) -> str:
     for ref in top_refs:
         ref_rows.append(
             f"<tr><td>#{ref['thu_hang']}</td>"
-            f"<td>{html.escape(str(ref['pair_id']))}</td>"
+            f"<td>{html.escape(str(ref['pair_id']) + _evidence(ref))}</td>"
             f"<td>{ref['so_doan_dang_chu_y']}</td>"
             f"<td>{ref['similarity_percentage']:.2f}%</td></tr>"
         )
@@ -192,6 +211,7 @@ def _build_html_report(result: dict) -> str:
     <h1>Lần kiểm tra #{summary['ma_lan_kiem_tra']}</h1>
     <p><strong>Thời gian:</strong> {html.escape(str(summary.get('ngay_hoan_thanh') or summary.get('ngay_tao')))}<br/>
        <strong>Nguồn:</strong> {html.escape(format_source(summary.get('loai_nguon_dau_vao'), summary.get('ten_tap_tin_dau_vao')))}</p>
+    {html.escape(_coverage_note(result))}
     <div class="score">{overall_pct:.2f}%</div>
     <div><strong>{html.escape(level_label)}</strong> · Số câu cần đối chiếu: {summary['so_cau_dang_chu_y']} / {summary['so_cau_dau_vao']}</div>
   </div>
@@ -217,6 +237,8 @@ def _build_html_report(result: dict) -> str:
 def segment_table(segments):
     return pd.DataFrame([
         {
+            **({"Khoảng M2": str(seg["marked_ranges"]), "Bằng chứng": _evidence(seg["matches"][0])}
+               if seg.get("marked_ranges") is not None else {}),
             "Câu": int(seg["thu_tu_doan"]) + 1,
             "Nội dung": seg["noi_dung_goc"],
             "Điểm tương đồng (%)": seg["similarity_percentage"],

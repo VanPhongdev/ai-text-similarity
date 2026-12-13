@@ -76,6 +76,14 @@ def save_check_result(result: dict, user_id: int, *, comparisons=None) -> int:
             "diem_ket_hop_cao_nhat": summary["diem_ket_hop_cao_nhat"],
         }
 
+        if config["phuong_phap_tong_hop_diem"] == "M2":
+            run_meta["evidence_v1"] = [
+                dict(marked_ranges=s["marked_ranges"], original_range=s["original_range"],
+                     hits=[[hit["ma_phien_ban_tai_lieu"], hit["reference_index"], hit["evidence"]]
+                           for hit in s["matches"]])
+                for s in segments
+            ]
+
         connection.execute(
             """
             INSERT INTO cau_hinh_lan_kiem_tra (
@@ -520,6 +528,14 @@ def get_check_detail(
             (ma_lan_kiem_tra,),
         ).fetchall()
 
+        originals = {}
+        if cfg_row and cfg_row[10] == "M2":
+            originals = dict(connection.execute(
+                """SELECT ma_phien_ban_tai_lieu, van_ban_goc FROM phien_ban_tai_lieu
+                   WHERE ma_phien_ban_tai_lieu = ANY(%s)""",
+                (list({r[8] for r in match_rows}),),
+            ).fetchall())
+
         ref_rows = connection.execute(
             """
             SELECT
@@ -613,6 +629,8 @@ def get_check_detail(
     normalized_text = header[9] or ""
     preprocessing = preprocess_text(normalized_text)
     preprocessing["original_text"] = header[8]
+    if cfg_row and cfg_row[10] == "M2":
+        _restore_evidence(run_meta["evidence_v1"], input_segments, top_references, originals)
 
     flagged_count = sum(1 for seg in input_segments if seg["dang_chu_y"] == 1)
     total_len = header[11] or 0
@@ -634,6 +652,10 @@ def get_check_detail(
         if input_segments
         else float(run_meta.get("diem_ket_hop_cao_nhat", 0.0))
     )
+
+    if cfg_row and cfg_row[10] == "M2":
+        weighted_avg = run_meta["diem_trung_binh_ket_hop"]
+        max_combined = run_meta["diem_ket_hop_cao_nhat"]
 
     return {
         "ma_lan_kiem_tra": header[0],
@@ -701,3 +723,28 @@ def delete_check_record(ma_lan_kiem_tra: int, user_id: int | None = None) -> boo
                 (ma_lan_kiem_tra, int(user_id)),
             )
         return cursor.rowcount > 0
+
+
+def _restore_evidence(saved: list, segments: list, ranked: list, originals: dict) -> None:
+    """Resolve against the recorded version, never against the live index."""
+    from plagiarism_checker.matching.profiles import digest
+
+    best = {}
+    for segment, entry in zip(segments, saved, strict=True):
+        segment.update(marked_ranges=entry["marked_ranges"], original_range=entry["original_range"])
+        by_version = {m["ma_phien_ban_tai_lieu"]: m for m in segment["matches"]}
+        segment["matches"] = []
+        for version, index, info in entry["hits"]:
+            match = by_version.pop(version)
+            excerpt = originals[version][info["start"]:info["end"]]
+            if digest(excerpt) != info["excerpt_hash"] or info["parent_ids"][0] != match["ma_doan"]:
+                raise ValueError("Bằng chứng không khớp với phiên bản lưu trữ.")
+            match.update(category=info["category"], reference_text=excerpt, evidence=info, reference_index=index)
+            segment["matches"].append(match)
+            if version not in best or match["similarity_score"] > best[version]["similarity_score"]:
+                best[version] = match
+        if by_version:
+            raise ValueError("Thiếu bằng chứng trong lịch sử.")
+    for ref in ranked:
+        hit = best[ref["ma_phien_ban_tai_lieu"]]
+        ref.update(category=hit["category"], reference_text=hit["reference_text"], evidence=hit["evidence"])

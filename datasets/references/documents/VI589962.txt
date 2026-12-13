@@ -1,0 +1,51 @@
+Việc phân loại ô tô thông thường dựa vào cỡ thân xe và dung tích khí thải động cơ. Những quốc gia có nền công nghiệp ô tô phát triển lớn là Nhật Bản, Hoa Kỳ, và các nước châu Âu đưa ra các cách phân loại riêng. Ở châu Âu, trừ Anh, các nước trong EU có cùng cách phân loại.
+
+Xe subcompact hay xe mini (subcompact car): Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA) đưa ra định nghĩa xe subcompact là xe có khoang hành khách cộng khoang hành lý rộng từ 85 đến 99 feet khối (tức là từ khoảng 2,4 đến 2,8 m³), thường là xe dẫn động cầu trước. Ví dụ về loại này là: Ford Fiesta, Ford Figo, Chevrolet Spark, KIA Morning.
+
+Xe hạng nhỏ (compact car): ví dụ, Ford Focus, Chevrolet Cruze. EPA định nghĩa xe compact là xe có khoang hành khách cộng khoang hành lý rộng từ 100 đến 109 feet khối (2,8-3,1 m³), thường là xe dẫn động cầu trước.
+
+Xe hạng trung (mid-size car): là loại xe có khoang hành khách cộng khoang hành lý rộng từ 110 đến 119 feet khối (3,11-3,37 m³). Ví dụ: Ford Mondeo, Chevrolet Malibu, Lincoln LS, Cadillac CTS.
+
+Xe hạng lớn (full-size car hoặc large car): là xe có khoang hành khách cộng khoang hành lý rộng trên 3,3 m³. Ví dụ: Ford Crown Victoria, Chrysler 300C, Chevrolet Impala, Lincoln Town Car, Cadillac DTS.
+
+Xe thể thao (sports car): thường là xe nhỏ, 2 ghế ngồi, tốc độ cao. Ví dụ: Chevrolet Corvette, Porsche 911.
+
+Xe van hạng nhỏ, còn gọi là xe gia đình đa dụng (Multi Purpose Vehicle): xe van loại nhỏ, ví dụ, Chrysler Town and Country, Chrysler PT Cruiser, Ford Galaxy, Ford C-MAX, Chrysler Voyager.
+
+Xe van hạng lớn (full-size van): là loại xe có thân lớn có thể chờ được nhiều hành khách hoặc hàng hóa, thường có dẫn động cầu sau, thân và khung rời, động cơ đặt ở đầu xe, chẳng hạn như Ford E-Series và Chevrolet Express. Trước đây, có loại xe van nhỏ (compact van), nhưng nay ít sản xuất ở Hoa Kỳ.
+
+Xe thể thao đa dụng mini (Mini SUV): thường là loại SUV có khung và thân liền, có một vài tính năng của xe SUV (chủ yếu là hệ truyền động 4 bánh). Ví dụ: Jeep Wrangler.
+
+Xe buýt nhỏ (mini bus): lai giữa minivan và bus, có từ 8 đến 30 ghế. Loại này lại gồm hai loại là microbus thường dài không quá 8 mét, và loại midibus trên 8 mét nhưng không quá 11 mét.
+
+Xe buýt lớn (full-size bus, large-size bus, plenibus): có nhiều ghế, dài trên 11 mét.
+
+Xe hạng nhẹ: thân dài dưới 3,4 mét, rộng dưới 1,48 mét, cao dưới 2 mét, dung tích khí thải của động cơ dưới 660 cc. Loại này thường được cấp biển số màu vàng chữ đen.
+
+Hạng phổ thông: lớn hơn hạng nhỏ. Biển số có ghi tên địa phương cấp biển và số với chữ số đầu là 3.
+
+Hạng đại chúng (taishusha): dung tích khí thải của động cơ dưới 1800cc. Ví dụ: Toyota Corolla, Nissan Tiida Latio, Honda Insight, Honda Civic, Toyota Yaris (loại sedan)/Toyota Vios, Mazda Axela/Mazda3, Subaru Impreza, Nissan Wingroad, Honda Airwave.
+
+Hạng trung (midoruka): dưới 2400cc. Ví dụ: Lexus HS250H/Toyota Sai, Honda Accord, Mazda Atenza/Mazda6, Subaru Legacy, Suzuki Kizashi.
+
+Hạng lớn (haionaka): từ 2400 cc trở lên, động cơ V6. Ví dụ: Toyota Crown, Toyota Mark X, Nissan Fuga, Nissan Skyline, Honda Inspire, Honda Legend.
+
+Hạng nhỏ (S saizu): dưới 1500 cc. Ví dụ: Toyota Sienta, Honda Freed, Daihatsu Boon Luminas, Toyota Passo Sette.
+
+Hạng trung (M saizu): dưới 2000 cc. Ví dụ: Nissan Serena, Toyota Noah, Toyota Voxy, Honda Station Wagon, Nissan Lafesta, Honda Stream, Mazda Premacy.
+
+Hạng lớn (L saizu): từ 2000 cc trở lên. Các loại xe gia đình đa dụng được Nhật Bản phân vào loại này. Ví dụ: Toyota Estima, Toyota Alphard, Toyota Vellfire, Nissan Elgrand, Honda Odyssey, Honda Elysion.
+
+Hạng nhỏ: dưới 1800 cc. Loại này của Nhật Bản tương đương với hạng SUV mini của Hoa Kỳ. Ví dụ: Daihatsu Be-go, Toyota Rush, Suzuki Jimny Sierra.
+
+Hạng trung: dưới 2400 cc. Loại này của Nhật Bản tương đương với loại SUV nhỏ của Hoa Kỳ. Ví dụ: Suzuki Escudo, Toyota RAV4, Nissan X-Trail, Honda CR-V, Mitsubishi Outlander, Subaru Forester.
+
+Hạng lớn: trên 2400 cc. Ví dụ: Toyota Land Cruiser, Toyota Land Cruiser Prado, Mitsubishi Pajero, Lexus RX, Nissan Murano.
+
+A là hạng xe mini, B là xe hạng nhỏ, C là xe hạng trung (nhưng tương đương với hạng nhỏ của Hoa Kỳ), D là xe hạng lớn (nhưng tương đương với hạng trung của Hoa Kỳ), E là hạng executive (tương đương với hạng lớn và hạng chớm sang của Hoa Kỳ), F là hạng xe sang (tương đương với hạng sang cỡ lớn của Hoa Kỳ), S là hạng thể thao, M là hạng gia đình đa dụng (tương đương minivan hạng nhỏ của Hoa Kỳ), J là hạng thể thao đa dụng (tương đương với các loại SUV của Hoa Kỳ).
+
+Trong khi đó Chương trình đánh giá xe mới của châu Âu (Euro NCAP) phân loại xe thành các hạng siêu mini (tương đương hạng A và B của Ủy ban châu Âu), hạng xe gia đình loại nhỏ (tương đương hạng C), loại xe gia đình hạng lớn (tương đương hạng D), loại Executive, loại xe gia đình đa dụng hạng nhỏ, xe gia đình đa dụng hạng lớn (tương đương loại minivan của Hoa Kỳ), xe địa hình 4x4 hạng nhỏ (tương đương SUV mini và SUV nhỏ của Hoa Kỳ), xe địa hình 4x4 hạng lớn (tương đương SUV hạng trung và SUV lớn của Hoa Kỳ), hạng bán tải bán (không chia thành các cỡ bán tải khác nhau như ở Hoa Kỳ).
+
+Convertibles hay cabriolet, cabrios (ở Đức): Thường là loại xe thể thao có mui xếp hoặc mui trần.
+
+Sedan: Sedan là dòng ô tô có 4-5 chỗ ngồi, kết cấu gồm 3 khoang: Khoang động cơ phía trước, khoang hành khách ( có 2 hàng ghế) ở giữa và khoang hành lý phía sau, gầm xe thấp ( không cao hơn 200mm).

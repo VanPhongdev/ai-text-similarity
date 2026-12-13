@@ -88,6 +88,10 @@ function Sources({ refs, model }) {
         </button>
         {open === key && <div className="source-notes">
           <blockquote>{ref.reference_text}</blockquote>
+        {ref.evidence && <p className="muted" style={{ overflowWrap: 'anywhere' }}>
+          Vị trí nguồn [{ref.evidence.start}, {ref.evidence.end}) · Đoạn {ref.evidence.parent_ids.join(', ')}
+          {ref.evidence.attribution && <><br />{ref.evidence.attribution}</>}
+        </p>}
           <p>Từ vựng cao nhất {score(ref.diem_tu_vung_cao_nhat)} · Ngữ nghĩa cao nhất {score(ref.diem_ngu_nghia_cao_nhat)}</p>
           <p>Các câu có cặp được lưu và điểm Hybrid tốt nhất với nguồn này</p>
           {related.length ? <ul tabIndex={0}>{related.map(i => {
@@ -113,6 +117,8 @@ export default function AcademicReport({ data }) {
       <h3>03. Phương pháp và điểm Hybrid</h3>
       <div className="paper-line"><span>Hybrid trung bình theo độ dài</span><b>{formatPercent(s.diem_trung_binh_ket_hop)}</b></div>
       <div className="paper-line"><span>Hybrid cao nhất</span><b>{formatPercent(s.diem_ket_hop_cao_nhat)}</b></div>
+      {c.phuong_phap_tong_hop_diem === 'M2' && <p>{c.ten_mo_hinh_ngu_nghia} · M2 tính theo ký tự NFC ngoài khoảng trắng.
+        Với câu dài, chỉ phần đạt ngưỡng được tính. Tỷ lệ này không phải xác suất đạo văn.</p>}
       <p>Ngưỡng đánh dấu {ratio(c.nguong_danh_dau)} · α {score(c.alpha)} · Top-K {c.top_k}</p>
       <p className="muted">TF-IDF, ngữ nghĩa sau cắt và Hybrid dùng thang 0–1. Cosine gốc có thể âm.
         Tỷ lệ tổng thể dựa trên độ dài phần được đánh dấu.</p>

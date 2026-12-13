@@ -1,0 +1,43 @@
+Trong toán học nói chung và lượng giác học nói riêng, các hàm lượng giác là các hàm toán học của góc, được dùng khi nghiên cứu tam giác và các hiện tượng có tính chất tuần hoàn. Các hàm lượng giác của một góc thường được định nghĩa bởi tỷ lệ chiều dài hai cạnh của tam giác vuông chứa góc đó, hoặc tỷ lệ chiều dài giữa các đoạn thẳng nối các điểm đặc biệt trên vòng tròn đơn vị. Những định nghĩa hiện đại hơn thường coi các hàm lượng giác là chuỗi số vô hạn hoặc là nghiệm của một số phương trình vi phân, điều này cho phép hàm lượng giác có thể có đối số là một số thực hay một số phức bất kì.
+
+Các hàm lượng giác không phải là các hàm số đại số và có thể xếp vào loại hàm số siêu việt.
+
+Ngày nay, chúng ta thường làm việc với sáu hàm lượng giác cơ bản, được liệt kê trong bảng dưới, kèm theo liên hệ toán học giữa các hàm.
+
+Xem thêm bài đẳng thức lượng giác để biết thêm rất nhiều liên hệ khác nữa giữa các hàm lượng giác.
+
+Các phát triển về lượng giác tiếp theo diễn ra ở Ấn Độ, trong công trình Siddhantas (khoảng thế kỷ IV–V), định nghĩa hàm sin theo nửa góc và nửa dây cung. Quyển Siddhantas cũng chứa bảng tính hàm sin cổ nhất còn tồn tại đến nay (cùng với các giá trị 1 − cos), cho các góc có giá trị từ 0 đến 90 độ cách nhau 3.75 độ.
+
+Công trình Ấn giáo này sau đó được dịch và phát triển thêm bởi người Ả Rập. Đến thế kỷ X, người Ả Rập đã dùng cả sáu hàm lượng giác cơ bản (trong tác phẩm Abu'l-Wefa), với các bảng tính hàm sin cho các góc cách nhau 0.25 độ, với độ chính xác đến 8 chữ số thập phân sau dấu phẩy, và bảng tính hàm tan.
+
+Các công trình đầu tiên này về các hàm lượng giác đều được phát triển trong nghiên cứu thiên văn. Có lẽ quyển sách đầu tiên chỉ tập trung nghiên cứu về lượng giác là De triangulis omnimodus (1464) và Tabulae directionum của Regiomontanus (1436–1476). Quyển Tabulae directionum nói về hàm tang.
+
+Quyển Opus palatinum de triangulis của Rheticus, một học trò của Copernicus, là quyển sách đầu tiên định nghĩa các hàm lượng giác bằng tam giác vuông thay vì dùng vòng tròn đơn vị, kèm theo bảng tính 6 hàm lượng giác cơ bản. Công trình này được hoàn thiện bởi học trò của Rheticus là Valentin Otho năm 1596.
+
+Cạnh huyền là cạnh đối diện với góc vuông, là cạnh dài nhất của tam giác vuông, h trên hình vẽ.
+
+Các hàm lượng giác cũng có thể được định nghĩa bằng vòng tròn đơn vị, một vòng tròn có bán kính bằng 1 và tâm trùng với tâm của hệ tọa độ. Định nghĩa dùng vòng tròn đơn vị thực ra cũng dựa vào tam giác vuông, nhưng chúng có thể định nghĩa cho các mọi góc là số thực, chứ không chỉ giới hạn giữa 0 và Pi/2 radian. Các góc lớn hơn 2π hay nhỏ hơn −2π quay vòng trên đường tròn.
+
+Theo hình vẽ, dễ thấy sec và tang sẽ phân kỳ khi θ tiến tới π/2 (90 độ), csc và cot phân kỳ khi θ tiến tới 0. Nhiều cách xây dựng tương tự có thể được thực hiện trên vòng tròn đơn vị, và các tính chất của các hàm lượng giác có thể được chứng minh bằng hình học.
+
+Dùng hình học và các tính chất của giới hạn hàm số, có thể chứng minh rằng đạo hàm của hàm sin là hàm cos và đạo hàm của hàm cos là trái dấu của hàm sin. Có thể dùng chuỗi Taylor để phân tích hàm sin và cos ra chuỗi, cho mọi góc x đo bằng giá trị radian thực. Từ hai hàm này có thể suy ra chuỗi của các hàm lượng dạng còn lại.
+
+Các đẳng thức bên dưới đây cho biết chuỗi Taylor của các hàm lượng giác. Chúng có thể dùng làm định nghĩa cho hàm lượng giác. Chúng được dùng trong nhiều ứng dụng, như chuỗi Fourier), vì lý thuyết của chuỗi vô hạn có thể được xây dựng từ nền tảng hệ thống số thực, độc lập với hình học. Các tính chất như khả vi hay liên tục có thể được chứng minh chỉ từ định nghĩa bằng chuỗi.
+
+Thực tế cách định nghĩa này tương đương với việc dùng công thức Euler. Phương trình vi phân không chỉ có thể được dùng để định nghĩa sin và cos mà còn có thể được dùng để chứng minh các đẳng thức lượng giác cho các hàm này.
+
+Việc tính giá trị số cho các hàm lượng giác là bài toán phức tạp. Ngày nay, đa số mọi người có thể dùng máy tính hay máy tính bỏ túi khoa học để tính giá trị các hàm này. Dưới đây trình bày việc dùng bảng tính trong lịch sử để tra giá trị các hàm lượng giác, kỹ thuật tính ngày nay trong máy tính, và một số giá trị chính xác dễ nhớ.
+
+Trước hết, việc tính giá trị các hàm lượng giác chỉ cần tập trung vào các góc nằm, ví dụ, từ 0 đến π/2, vì giá trị của các hàm lượng giác ở các góc khác đều có thể được suy ra bằng tính chất tuần hoàn và đối xứng của các hàm.
+
+Các máy tính hiện đại dùng nhiều kỹ thuật khác nhau (Kantabutra, 1996). Một phương pháp phổ biến, đặc biệt cho các máy tính có các bộ tính số thập phân, là kết hợp xấp xỉ đa thức (ví dụ chuỗi Taylor hữu hạn hoặc hàm hữu tỉ) với các bảng tính sẵn — đầu tiên, máy tính tìm đến giá trị tính sẵn trong bảng nhỏ cho góc nằm gần góc cần tính nhất, rồi dùng đa thức để sửa giá trị trong bảng về giá trị chính xác hơn. Trên các phần cứng không có bộ số học và lô gíc, có thể dùng thuật toán CORDIC (hoặc các kỹ thuật tương tự) để tính hiệu quả hơn, vì thuật toán này chỉ dùng toán tử chuyển vị và phép cộng. Các phương pháp này đều thường được lắp sẵn trong các phần cứng máy tính để tăng tốc độ xử lý.
+
+Đối với các góc đặc biệt, giá trị các hàm lượng giác có thể được tính bằng giấy và bút dựa vào định lý Pytago. Ví dụ như sin, cos và tang của các góc là bội của π/60 radian (3 độ) có thể tính được chính xác bằng giấy bút.
+
+Chúng cũng có thể được định nghĩa thông qua các biểu thức sau, dựa vào tính chất chúng là đạo hàm của các hàm khác.
+
+Các hàm lượng giác có vị trí quan trọng trong lượng giác học. Bên ngoài lượng giác học, tính tuần hoàn của chúng có ích cho việc mô phỏng các chuyển động sóng như sóng điện từ hay âm thanh. Mọi tín hiệu đều có thể được phân tích thành tổng (vô hạn) của các hàm sin và cos ứng với nhiều tần số; đây là ý tưởng chủ đạo của phân tích Fourier, dùng để giải quyết các bài toán điều kiện biên và phương trình đạo hàm riêng.
+
+Có thể chứng minh định lý này bằng cách chia đôi tam giác thành hai tam giác vuông, rồi dùng định nghĩa của hàm sin. (sinA)/a là nghịch đảo của đường kính đường tròn đi qua ba điểm A, B và C. Định lý sin có thể dùng để tính độ dài của một cạnh khi đã biết độ dài hai cạnh còn lại của tam giác. Đây là bài toán hay gặp trong kỹ thuật tam giác, một kỹ thuật dùng để đo khoảng cách dựa vào việc đo các góc và các khoảng cách dễ đo khác.
+
+Định lý này cũng có thể được chứng minh bằng việc chia tam giác thành hai tam giác vuông. Định lý này có thể được dùng để tìm các dữ liệu chưa biết về một tam giác nếu đã biết độ lớn hai cạnh và một góc.

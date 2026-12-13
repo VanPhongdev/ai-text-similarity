@@ -1,0 +1,31 @@
+Trong toán học, dãy Cauchy (; ), được đặt tên theo nhà toán học Augustin-Louis Cauchy, là dãy mà các phần tử tiến đến gần nhau tùy ý khi dãy tiếp tục. Chính xác hơn, cho bất cứ khoảng cách nhỏ nào, hầu như tất cả các phần tử trong dãy ngoại trừ hữu hạn một số phần tử ra có khoảng cách giữa chúng nhỏ hơn khoảng cách đã cho.
+
+Một ứng dụng của dãy Cauchy nằm trong không gian mêtric đầy đủ (không gian mà các dãy Cauchy trong đó hội tụ đến một giá trị nào đó), điều kiện cho hội tụ chỉ dựa trên các phần tử trong dãy, ngược lại với định nghĩa hội tụ dùng cả giá trị hội tụ và các phần tử trong dãy. Ta thường lợi dụng tính chất này cho các thuật toán trong lý thuyết và áp dụng.
+
+Dạng tổng quát của các dãy Cauchy trong không gian đều tồn tại dưới dạng bộ lọc Cauchy và mạng Cauchy.
+
+trong đó thanh dọc đứng ký hiệu cho giá trị tuyệt đối. Tương tự như vậy ta có thể định nghĩa cho dãy các số hữu tỉ hoặc dãy các số phức. Cauchy đưa ra điều kiện hiệu phải nhỏ vô cùng với mọi cặp số tự nhiên m, n.
+
+Các dãy đi cùng với mô đun hội tụ Cauchy là dãy Cauchy. Sự tồn tại mô đun hội tụ Cauchy được suy ra từ tính xếp thứ tự tốt của các số tự nhiên (gọi là số nhỏ nhất trong định nghĩa của dãy Cauchy, đặt là ). SỰ tồn tại của mô đun cũng suy ra được từ nguyên lý chọn phụ thuộc,nguyên lý này là dạng yếu hơn của tiên đề chọn, thậm chí ta có thể suy ra từ điều kiện còn yếu hơn được gọi là AC00. Dãy Cauchy chính quy là các dãy đi với mô đun cho trước hội tụ (thường thì hoặc ).
+
+Bởi định nghĩa của dãy Cauchy chỉ bao gồm duy nhất khái niệm mêtric, dễ tổng quát định nghĩa này sang cho bất cứ không gian mêtric X.
+
+Song, giá trị giới hạn chưa chắc đã nằm trong X: tính chất của không gian mà tất cả các dãy Cauchy trong đó đều hội tụ được gọi là tính đầy đủ.
+
+Không gian mêtric (X, d) mà mọi dãy Cauchy trong không gian hội tụ đến một giá trị nằm trong X được gọi là không gian mêtric đầy đủ.
+
+Không gian các số thực đầy đủ dưới mêtric của giá trị tuyệt đối, và một trong những cách tiêu chuẩn để xây số thực bao gồm dãy Cauchy của các số hữu tỉ.
+
+Một loại ví dụ khác là không gian X có mêtric rời rạc (trong không gian đó, bất cứ hai phần tử nào khác nhau thì đều có khoảng cách bằng 1).
+
+Dãy số định nghĩa bởi bao gồm các số hữu tỉ (1, 3/2, 17/12,...) là dãy các số hữu tỉ nhưng giá trị hội tụ của nó là căn bậc hai của hai, để chứng minh xem phương pháp Babylonian cho tính căn bậc hai.
+
+Dãy của các phân số của các số Fibonacci liên tiếp nếu có hội tụ thì dãy phải hội tụ đến giá trị thỏa mãn mà không có số hữu tỉ nào thỏa mãn được. Nếu ta coi đây là dãy các số thực thì dãy này hội tụ đến giá trị hay còn gọi là tỷ lệ vàng, giá trị này là số vô tỉ.
+
+Trong bất cứ không gian mêtric nào, dãy Cauchy bị chặn (bởi cho một số N, tất cả các phần tử từ phần tử thứ N trở đi đều cách nhau 1, và nếu M là khoảng cách lớn nhất giữa và bất cứ các phần tử nào cho tới phần tử thứ N, thì không có cặp phần tử nào trong dãy có khoảng cách lớn hơn đến ).
+
+Trong bất cứ không gian mêtric nào, dãy Cauchy nào có dãy con của nó hội tụ đến s thì chính nó cũng hội tụ đến giới hạn s, bởi: cho bất cứ số thực r > 0, khi qua một số điểm cố định nào đó trong dãy gốc, mọi phần tử trong dãy con đều nằm trong khoảng cách r/2 của s, và bất cứ hai phần tử trong dãy gốc đều nằm trong khoảng cách r/2 của nhau, do đó mọi phần tử trong dãy đều nằm trong khoảng cách r của s.
+
+Hai tính chất cuối, cùng với định lý Bolzano–Weierstrass, đưa ra bài chứng minh cho tính đầy đủ của số thực, có liên hệ gần với định lý Bolzano–Weierstrass và định lý Heine–Borel. Mọi dãy Cauchy đều bị chặn, do đó theo định lý Bolzano–Weierstrass trong dãy sẽ có dãy con hội tụ, từ đó suy ra dãy đó cũng sẽ hội tụ. Cách chứng minh này có bao gồm việc sử dụng tiên đề cận trên nhỏ nhất. Một hướng giải khác được nhắc ở trên là các số thực bằng hoàn thiện không gian các số hữu tỉ.
+
+Nếu là ánh xạ liên tục đều giữa không gian mêtric M và N và (xn) là dãy Cauchy trong M, thì là dãy Cauchy trong N. Nếu và là dãy Cauchy trong số hữu tỉ, số thực hoặc số phức, thì tổng và tích cũng là dãy Cauchy.

@@ -89,6 +89,7 @@
 .sentence { cursor: pointer; padding: 0; border-radius: 2px; scroll-margin-block: 64px; }
 .reading-paper .sentence.high { --signal: var(--level-high); }
 .reading-paper .sentence.medium { --signal: var(--level-medium); }
+.reading-paper .matched-range,
 .reading-paper mark.sentence {
   color: var(--text);
   background: color-mix(in srgb, var(--signal) 9%, var(--surface));

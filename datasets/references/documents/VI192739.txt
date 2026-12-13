@@ -1,0 +1,21 @@
+Ngôn ngữ thanh điệu khác với ngôn ngữ giọng cao độ ở chỗ các ngôn ngữ thanh điệu có thể có mỗi âm tiết với một thanh điệu độc lập trong khi các ngôn ngữ giọng cao độ có thể có một âm tiết trong một từ hoặc hình vị nổi bật hơn các âm tiết khác.
+
+Nhiều ngôn ngữ sử dụng cao độ như là ngữ điệu để truyền đạt ngôn điệu và ngữ dụng, nhưng điều này không biến chúng thành ngôn ngữ thanh điệu. Trong các ngôn ngữ thanh điệu, mỗi âm tiết có một đường viền cao độ vốn có, và do đó tồn tại các cặp từ tối thiểu (hoặc tập hợp tối thiểu lớn hơn) giữa các âm tiết có cùng đặc điểm phân đoạn (phụ âm và nguyên âm) nhưng thanh điệu khác nhau. Tiếng Việt và tiếng Trung Quốc đã nghiên cứu nhiều về hệ thống thanh điệu, cũng như giữa các phương ngữ khác nhau của chúng.
+
+Hầu hết các ngôn ngữ ở châu Phi cận Sahara đều có thanh điệu, ngoại trừ tiếng Swahili ở phía đông và tiếng Wolof, tiếng Fulani ở phía tây. Nhóm ngôn ngữ Tchad, nhóm ngôn ngữ Omo và một số nhánh mở rộng của nhóm ngôn ngữ Cushit thuộc ngữ hệ Phi-Á là những ngôn ngữ có thanh điệu trong khi các ngôn ngữ chị em của chúng như nhóm ngôn ngữ Semit, nhóm ngôn ngữ Berber và tiếng Ai Cập thì không có thanh điệu.
+
+Một số ngôn ngữ bản địa ở Bắc Mỹ và Nam Mỹ có thanh điệu, như nhóm ngôn ngữ Athabaska ở Alaska và đông nam Hoa Kỳ (bao gồm tiếng Navajo), và đặc biệt là ngữ hệ Oto-Mangue ở Mexico. Ngữ hệ Maya hầu hết không có thanh điệu, trừ tiếng Maya Yucatec (có số người nói lớn nhất), tiếng Uspantek và một phương ngữ của tiếng Tzotzil có hệ thống thanh điệu đơn giản.
+
+Tại châu Âu, tiếng Na Uy, tiếng Thụy Điển, tiếng Latvia, tiếng Litva, tiếng Serbo-Croatia, một số phương ngữ của tiếng Slovenia và tiếng Limburg có hệ thống thanh điệu đơn giản. Các ngôn ngữ Ấn-Âu có thanh điệu khác, được nói ở tiểu lục địa Ấn Độ là tiếng Punjab, tiếng Lahnda, và nhóm ngôn ngữ Tây Pahar.
+
+Một số ngôn ngữ Hán-Tạng, trong đó hầu hết là những ngôn ngữ quan trọng. Một số dạng tiếng Trung có thanh điệu phức tạp (ngoại trừ tiếng Thượng Hải); trong khi một số ngôn ngữ Tạng như tiếng Tạng Lhasa chuẩn, và tiếng Bhutan có thanh điệu đơn giản. Tuy nhiên, tiếng Nepal Bhasa, ngôn ngữ gốc ở Kathmandu, thì không có thanh điệu, giống như một số phương ngữ Tây Tạng và nhiều ngôn ngữ Tạng-Miến khác.
+
+Trong Ngữ hệ Nam Á, tiếng Việt và ngôn ngữ khác trong ngữ chi Việt thì có hệ thống thanh điệu phức tạp. Các ngôn ngữ khác của ngữ hệ này như tiếng Môn, tiếng Khmer và các ngôn ngữ Munda thì không có thanh điệu.
+
+Toàn ngữ hệ Tai-Kradai, được sử dụng chủ yếu ở Trung Quốc, Việt Nam, Thái Lan và Lào, thì có hệ thống thanh điệu phức tạp.
+
+Nhiều ngôn ngữ Phi-Á thuộc nhóm ngôn ngữ Tchad, Cushit và Omo có hệ thống thanh điệu đơn giản, như tiếng Hausa ở Tchad. Nhiều ngôn ngữ Omo khá phức tạp về thanh điệu. Tuy nhiên nhiều ngôn ngữ trong các ngôn ngôn ngữ nêu trên như tiếng Somali của nhóm ngôn ngữ Cushit không có thanh điệu.
+
+Đa phần ngữ hệ Niger-Congo như tiếng Ewe, tiếng Igbo, tiếng Lingala, tiếng Maninka, tiếng Yoruba và tiếng Zulu, có hệ thống thanh điệu đơn giản. Nhóm ngôn ngữ Kru có hệ thống thanh điệu kín. Các ngôn ngữ Niger-Congo không thanh điệu đáng chú ý gồm tiếng Swahili, tiếng Fula và tiếng Wolof.
+
+Tiếng Việt sử dụng bảng chữ cái Latin và có sáu thanh điệu được ghi bằng các dấu thanh đặt trên hoặc dưới nguyên âm chính: huyền, ngã, hỏi, sắc, nặng và không dấu (tức không có dấu nào cả). Việc đặt dấu thanh đối với các từ sử dụng âm đệm w kết hợp với nguyên âm i (được viết là uy) đồng thời không có phụ âm cuối hiện đang còn gây tranh cãi.

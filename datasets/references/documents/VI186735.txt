@@ -1,0 +1,39 @@
+Van der Pauw là một kỹ thuật trong Hiệu ứng Hall, được sử dụng để phân loại vật liệu bán dẫn mà chỉ cần đến một nguồn điện và một vôn kế. Có nhiều sản phẩm có thể tự động thực hiện pháp đo này, và chúng được thực hiện trên một vùng nhiệt độ nhất định. Điều này có nghĩa các phép đo cần phải được đặt trong hệ thống làm lạnh và truyền nhiệt tốt, đồng nghĩa với giá thành cao.
+
+Mật độ hạt dẫn bao gồm cả thành phần chủ yếu và thành phần phụ (số lượng các hạt dẫn trên một đơn vị diện tích). Mật độ của bán dẫn được biết đến với cái tên nồng độ đốp, có thể được tính ra với một mẫu vật có độ dày xác định.
+
+Để thực hiện kỹ thuật Van der Pauw, bề dày của mẫu vật vần phải nhỏ hơn nhiều so với bề rộng và chiều dài của nó. Nhằm giảm các sai số trong tính toán, mẫu vật thường được tạo dưới dạng đối xứng, và không có bất kỳ một lỗ trống nào trong mẫu vật.
+
+Để giảm các hiệu ứng của nhiệt điện, các đầu tiếp xúc cần phải làm từ cùng một vật liệu.
+
+Các điểm tiếp xúc được đánh dấu từ 1 đến 4 theo chiều ngược kim đông hồ, bắt đầu từ điểm phía trên bên trái.
+
+Cường độ dòng điện IAB là một dòng DC dương bắt đầu từ điểm A và đi ra ở điểmB, và được đo trên đơn vị amperes (A).
+
+Hiệu điện thế VCD là hiệu điện thế DC giữa hai điểm C và D khi không có từ trường bên ngoài, với đơn vị là volts (V).
+
+Do vậy, chúng ta có thể đo được chính xác hơn với các điện trở và bằng việc thực hiện thêm hai pháp đo các số nghịch đảo của chúng, và sau đó lấy giá trị trung bình.
+
+Giá trị của điện trở có thể được đo chính xác hơn bằng cách lặp lại các phép đo điện trở sau khi đã đảo cực của cả hai nguồn điện và của vôn kế. Do phép đo này vẫn thực hiện trên cùng một mẫu vật, chỉ khác về chiều, nên giá trị củaRtung and Rhoành vẫn có thể tính ra được bằng cách lấy trung bình giá trị từ phép cơ bản và phép đảo cực. Lợi thế của cách này đó là có thể triệt tiêu các hiệu điện thế không cân thiết,như các thế năng tạo ra từ hiện tượng nhiệt điện hay hiệu ứng Seebeck.
+
+Cả hai phép đo trên đều được hiện hiện lặp đi lặp lại, đo đó nếu phép đo đảo ngược cực không cho cùng một kết quả với độ chính xác dưới 3% ứng với phép đo cơ bản, thì có thể đã có các sai số trong hệ thống cũng như trong quá trình thực hiện, và cần phải được xác định trước khi thực hiện tiếp phép đo này. Chú ý này cũng được dùng tới cho phép đo nghịch đảo - chúng cần phải dẫn tới một kết quả với độ chính xác cho phép trước khi được dùng để tính toán.
+
+Đa số các trường hợp khác,phương pháp lặp được dùng để giải công thức van der Pauw theo dạng tính toán số RS. Tuy nhiên công thức này không đạt các điều kiện cần thiết của Định lý điểm cố định Banach, nên kết quả cho ra không được chính xác. Thay vào đó, có thể sử dụng phương pháp xếp để hội tụ một cách chậm nhưng hiệu quả.
+
+với là điện tích của hạt, đơn vị coulombs, là vận tốc của hạt di chuyển với đơn vị (centimeter trên giây), và cường độ của từ trường (Wb/cm²). Hệ số centimeter thường được dùng trong công nghệ bán dẫn, do vậy công thức trên sử dụng hệ số này thay vì hệ số tiêu chuẩn mét.
+
+ở đó là mật độ electron, là diện tích mặt cắt của vật liệu và là điện tích cơ bản (1.602 x 10−19 coulombs).
+
+Hai bước đo cần được thực hiện, một với điện trường theo chiều dương của znhư hình vẽ trên, và một theo chiều âm, ngược lại củaz. Với quy ước phép đo theo chiều dương có gạch dưới bằng chữ P (ví dụ V13, P), và chiều âm có gạch chân là N (ví dụ V13, N). Với tất cả các bước đo, độ lớn của dòng điện cũng như từ trường phải được giữ nguyên.
+
+Trước tiên với chiều dương của từ trường, dòng điện I24 được tác dụng vào mẫu vật và hiệu điện thế V13, P được ghi lại; hiệu điện thế này có thể có giá trị âm hoặc dương. Sau đó lặp lại vớiI13 vàV42, P.
+
+Giống như trước, ta có thể sử dụng định lý nghịch đảo để kiểm tra sự chính xác các phép đo. Nếu chúng ta đảo ngược chiều dòng điện(ví dụ tác dụng dòng I42 và đo V31, P, sau đó lặp lại cho I31 và V24, P),thì V13, P phải giống với kết quả ở V31, P trong vùng sai số cho phép. Tương tự, V42, P và V24, P cũng phép cho cùng kết quả.
+
+Thực hiện phép đo tương tự như trên với chiều ngược lại của từ trường, cho ta các thông số về V13, N, V42, N, V31, N và V24, N.
+
+Cực của hiệu điện thế Hall sẽ chỉ ra loại vật liệu bán dẫn đã được đo, nếu là dương, thì đó là dạng bán dẫn P-type, ngược lại, nếu là âm, thì đó là vật liệu bán dẫn dạng N-type.
+
+Chú ý rằng cường độ từ trường B cần phải có đơn vị là Wb/cm². Ví dụ, nếu độ lớn thường được dùng theo đơn vị teslas, nó có thể được đổi sang bằng cách nhân với 10−4.
+
+ở đó n và p là nồng độ electron và hole trong vật liệu,μnvà μp là độ lưu động của các hạt electron và hole.

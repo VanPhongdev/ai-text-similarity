@@ -1,0 +1,20 @@
+# Python 3.13, Linux amd64. Install the CPU wheel before these packages.
+torch==2.15.0+cpu
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+underthesea==9.5.0
+underthesea-core==3.3.2
+pandas==3.1.0
+python-docx==1.2.0
+sentence-transformers==6.2.0
+transformers==5.22.2
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.3.0
+fastapi==0.166.0
+pydantic==2.14.3
+uvicorn==0.54.0
+python-multipart==0.0.32
+psycopg[binary]==3.3.10
+python-dotenv==1.2.4

@@ -1,0 +1,35 @@
+Công ty Plessey plc đã từng là một công ty quốc tế của Vương quốc Anh chuyên về sản xuất đồ điện tử, liên lạc viễn thông và quốc phòng.
+
+Công ty này được thành lập năm 1917 ở Marylebone, trung tâm Luân Đôn nhưng đã chuyển tới đường Cottenham ở Ilford đầu năm 1919 (và sau đó tới đường Vicarage và tồn tại tới nay). Công ty Plessey đã từng là một trong những công ty sản xuất lớn nhất trong các lĩnh vực nói trên khi các ngành công nghiệp radio và ti vi phát triển mạnh.
+
+Plessey là đối tác trong việc phát triển của máy tính Atlas năm 1962 và trong việc phát triển của hệ thống điện thoại kỹ thuật số - Hệ thống X - trong những năm cuối thập niên 1970.
+
+Tháng 12 năm 1985, The General Electric Company GEC thông báo về việc mua lại toàn bộ công ty Plessey, có giá trị khi đó là 1,2 tỷ bảng Anh. Cả Plessey và bộ quốc phòng Anh đều chống lại việc hợp nhất, GEC và Plessey đã từng là hai nhà cung cấp lớn nhất cho bộ quốc phòng và hai công ty này là hai đối thủ cạnh tranh duy nhất trong nhiều thương vụ. Tháng 1 năm 1986, việc mua bán này đã được đưa ra Ủy ban Độc quyền và sáp nhập (tiếng Anh: Monopolies & Mergers Commission (viết tắt: MMC)), và Ủy ban này trong tháng 8 đã ra phán quyết chống lại việc sáp nhập. Chính phủ Anh cũng đồng ý và cấm thương vụ của GEC.
+
+Năm 1988, Plessey và GEC sáp nhập các bộ phận liên lạc viễn thông để tạo ra GEC-Plessey Telecommunications (GPT), nhà sản xuất thiết bị liên lạc viễn thông hàng đầu ở nước Anh.
+
+Năm 1997, British Aerospace mua lại hệ thống Siemens Plessey. Năm 1999, Siemens mua lại những tài sản của GEC tại Siemens Plessey. GEC mua lại 40% tài sản của Siemens tại GPT trong cùng năm, và đổi tên nó thành Marconi Communications.
+
+Plessey cũng là tên gọi của một loại mã vạch được phát triển bởi công ty này, hiện nay nó vẫn được sử dụng trong một số thư viện và thẻ trên giá sách của các cửa hàng bán lẻ, như là giải pháp trong phần kiểm soát nội bộ về hàng hóa còn trong kho. Ưu điểm của nó là tương đối dễ in bằng các máy in ma trận điểm (dot-matrix) rất phổ biến vào thời kỳ mà cách thức mã hóa này được giới thiệu, và mật độ in của nó trong một mức độ nào đó là cao hơn so với các loại mã hiện nay phổ biến hơn như Interleaved 2 of 5 hay Code 39. Các thông số hình thức của loại mã vạch này được thông báo vào tháng 3 năm 1971.
+
+Một biến thể của mã vạch Plessey và các thiết bị quét liên quan đã được Plessey cung cấp cho công ty ADS và biến thể này được biết với tên gọi Anker Code. Anker Code đã được sử dụng trong các điểm bán hàng ở châu Âu trước khi có EAN. Nguyên lý mã hóa cơ bản trong mã vạch Plessey cũng đã được MSE Data Corporation sử dụng để xây dựng mã vạch MSI của mình, đôi khi được biết với tên gọi là mã vạch Plessey biến đổi hay mã vạch MSI Plessey. Ứng dụng chủ yếu của mã vạch MSI là đánh dấu các mặt hàng trên giá hàng và quét sau này bằng các thiết bị quét di động được để thực hiện việc kiểm kê.
+
+Mã vạch Plessey sử dụng 2 kích thước của chiều rộng của các vạch là vạch rộng và vạch hẹp. Khoảng trắng giữa các vạch không ảnh hưởng tới việc giải mã. Mã vạch này bao gồm phần tử bắt đầu - dữ liệu - phần tử kết thúc. Trong khoảng không gian của các phần tử bắt đầu và kết thúc thì các vạch màu đen được nhóm với nhau theo từng nhóm 4 vạch. Mỗi nhóm vạch tượng trưng cho một chữ hoặc số. Các vạch hẹp có giá trị bit bằng 0 và các vạch rộng có giá trị bit bằng 1, do vậy trong mã hóa của Plessey thì mỗi ký tự có giá trị 4 bit. Mã vạch Plessey có thể mã hóa các ký tự số từ 0 đến 9 và các ký tự chữ từ A đến F. Tổng cộng là 16 ký tự khác nhau.
+
+Kiểu biểu đạt tượng trưng này nguyên thủy là không tự kiểm tra (không có số kiểm tra), mặc dù các số kiểm tra theo phép chia cho 10 hay 11 (phụ thuộc vào các ứng dụng) sau này thông thường được thêm vào, lấy theo tỷ trọng xác định trước của từng ký tự có mặt trong mã vạch, tùy theo vị trí của chúng trong mã vạch và lặp lại theo một chu kỳ nhất định.
+
+Bảng dưới đây liệt kê các ký tự có thể mã hóa trong dạng 4 bit và giá trị bit của chúng.
+
+Nó sẽ là một khối mã 8 bit và có thể xác định bằng hai số 4 bit sử dụng cùng một cách thức biểu diễn như phần dữ liệu.
+
+Mã kiểm tra sẽ được tiếp theo bởi 2 giá trị nhị phân 'l' trong trường hợp mã vạch được đọc từ trái qua phải.
+
+Trong trường hợp mã vạch được đọc hoặc từ trái qua phải hoặc từ phải qua trái, mã kiểm tra sẽ được tiếp theo bởi một vạch đơn rộng duy nhất.
+
+Trong trường hợp đọc mã vạch theo hai chiều ngược nhau, vạch ngắt được tiếp theo là mã bắt đầu ngược giá trị 4 bit, vì thế 1100 được sinh ra nếu mã vạch được quét từ phải qua trái.
+
+Các lề trắng có độ rộng tương đương với ít nhất 4 bit nằm ở hai đầu của mã vạch để ngăn không cho thiết bị đọc nhầm sang mã vạch khác nằm kề bên.
+
+Tạo ra một số mới trên cơ sở số đã cho. Nếu số đã cho có chiều dài chuỗi là một số chẵn, số mới tạo ra từ các số ở các vị trí chẵn; nếu chiều dài chuỗi là lẻ, số mới tạo ra lấy ở các vị trí lẻ. Ví dụ, số nguyên thủy là 523746, số mới sẽ là 276; nếu số gốc là 41852, số mới sẽ là 482.
+
+Nếu số kiểm tra thứ hai cần có thì coi số mới tạo thành (trong ví dụ là 5237466) như là số gốc để tính toán theo các bước nói trên.

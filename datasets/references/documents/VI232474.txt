@@ -1,0 +1,21 @@
+Quá trình ngẫu nhiên là ngược lại với một quá trình có xác định trước (hay hệ thống xác định) trong lý thuyết xác suất. Thay vì chỉ xem xét một khả năng 'thực tế' làm thế nào mà một quá trình có thể diễn tiến theo thời gian (như là trong trường hợp, ví dụ như, các nghiệm của một phương trình vi phân thường), trong một quá trình ngẫu nhiên có một số bất định nào đó trong diễn tiến tương lai miêu tả bởi các phân bố xác suất. Điều này nghĩa là ngay cả nếu như điều kiện đầu (hay điểm bắt đầu) là biết trước, có nhiều khả năng có thể xảy ra, nhưng một số quỹ đạo có nhiều khả năng xảy ra hơn các quỹ đạo khác.
+
+Trong trường hợp đơn giản nhất (thời gian rời rạc), một quá trình ngẫu nhiên chỉ là một chuỗi của các biến thời gian gọi là chuỗi thời gian (time series) (ví dụ, xem xích Markov). Một dạng cơ sở khác của một quá trình ngẫu nhiên là một trường ngẫu nhiên, với tập miền là một miền của không gian, nói một cách khác, một hàm số ngẫu nhiên mà biến được chọn ra từ một khoảng của các giá trị thay đổi một cách liên tục. Một tiếp cận quá trình ngẫu nhiên xem chúng như hàm số với một hay nhiều biến xác định (các 'đầu vào', đa số được xem như là 'thời gian') mà các giá trị (các 'đầu ra') là các biến ngẫu nhiên: các giá trị không xác định có những phân bố xác suất nào đó. Những biến ngẫu nhiên tương ứng với các thời gian khác nhau (hay các điểm, trong trường hợp trường ngẫu nhiên) có thể hoàn toàn khác nhau. Yêu cầu chính là những đại lượng ngẫu nhiên này đều có cùng một kiểu. Mặc dù các giá trị ngẫu nhiên của một quá trình ngẫu nhiên tại các thời điểm khác nhau có thể là các biến ngẫu nhiên độc lập, trong hầu hết các tình huống xem xét đến chúng đều có những liên hệ hỗ tương phức tạp về mặc thống kê.
+
+Các ví dụ quen thuộc của các quá trình được mô phỏng như là các chuỗi ngẫu nhiên bao gồm thị trường chứng khoán và thay đổi của tỷ giá ngoại tệ, các tín hiệu như là lời nói, âm thanh và hình ảnh, dữ liệu y khoa như là EKG, EEG, huyết áp hay nhiệt độ, và các chuyển động ngẫu nhiên như chuyển động Brown hay là các bước ngẫu nhiên (random walk). Ví dụ của các trường ngẫu nhiên bao gồm các ảnh tĩnh, địa hình ngẫu nhiên, hay là hỗn hợp của các vật liệu không đồng nhất.
+
+Dưới những giới hạn tôpô thích hợp, một tập thích hợp của các phân bố hữu hạn chiều có thể được sử dụng để định nghĩa một quá trình ngẫu nhiên (xem mở rộng Kolmogorov trong mục kế tiếp).
+
+của không gian các hàm số, và đặt lên đó một độ đo hữu hạn. Với mục đích này theo truyền thống người ta sử dụng một phương pháp gọi là mở rộng Kolmogorov.
+
+Có một cách tiên đề hóa lý thuyết xác suất khác thông qua các giá trị mong đợi trên đại số C-sao của các biến ngẫu nhiên. Trong trường hợp này phương pháp đó được gọi là xây dựng Gelfand-Naimark-Segal.
+
+Điều này giống như là hai cách tiếp cận lý thuyết độ đo và tích phân, khi người ta có chọn lựa xây dựng độ đo trên các tập hợp trước và định nghĩa tích phân sau đó, hay là xây dựng các tích phân trước và định nghĩa độ đo tập hợp như là tích phân của các hàm số đặc trưng.
+
+Định lý mở rộng Kolmogorov bảo đảm sự tồn tại của một quá trình ngẫu nhiên với một họ của các phân bố xác suất hữu hạn chiều thỏa mãn điều kiện tương thích Chapman-Kolmogorov.
+
+Nhớ lại rằng, trong hệ tiên đề Kolmogorov, các tập hợp đo được là các tập có xác suất, hay nói các khác, là các tập hợp liên quan tới các câu hỏi có/không có một câu trả lời mang tính xác suất.
+
+Trong lý thuyết độ đo, nếu chúng ta có một họ vô hạn đếm được của các tập hợp đo được, thì hợp và giao của chúng là một tập đo được. Cho mục đích của chúng ta, điều này nghĩa là các câu hỏi có/không phụ thuộc vào bao nhiêu tọa độ đếm được mà chúng ta có câu trả lời xác suất.
+
+Điều khả quan là phép mở rộng Kolmogorov làm chúng ta có thể xây dựng một quá trình ngẫu nhiên với các phân bố hữu hạn chiều khá là tùy ý..

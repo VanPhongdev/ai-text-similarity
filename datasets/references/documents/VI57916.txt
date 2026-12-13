@@ -1,0 +1,37 @@
+Trong kinh tế vĩ mô, tổng cầu (Tiếng Anh: Aggregate Demand), AD hay cầu cuối cùng nội địa (DFD) là lượng hàng hóa và dịch vụ được tạo ra trên lãnh thổ một nước mà các tác nhân kinh tế sẵn sàng và có khả năng mua tại mỗi mức giá. Tổng cầu thường được gọi là nhu cầu có khả năng thanh toán, dù trong một số trường hợp khác thì thuật ngữ này lại mang ý nghĩa khác. Tổng cầu là lượng cầu hàng hóa nội địa của một quốc gia. Nó xác định lượng hàng hóa và dịch vụ sẽ được mua ở các mức giá khác nhau. Chi tiêu của người tiêu dùng, doanh nghiệp, Chính phủ; các khoản đầu tư và xuất khẩu ròng tạo tên tổng cầu.
+
+Đường cầu là một đường cong với sản lượng thực nằm trên trục hoành và mức giá nằm trên trục tung. Mặc dù theo lý thuyết, đường cầu là một đường dốc xuống, kết quả nghiên cứu Sonnenschein - Mantel - Debreu lại cho rằng theo toán học, độ dốc của đường cầu không thể xuất phát từ các giả định về hành vi trên cơ sở lý trí của cá nhân. Thay vào đó, đường cầu dốc là kết quả của ba giả định kinh tế vĩ mô về chức năng của thị trường: hiệu ứng Pigo, hiệu ứng lãi suất Keynes và hiệu ứng tỷ giá hối đoái Mundell - Fleming. Hiệu ứng Pigo chỉ ra rằng mức giá cao hơn mang lại ít hàng hóa hơn, từ đó chi tiêu của người tiêu dùng giảm dần, tạo nên lượng cầu hàng hóa ít hơn. Hiệu ứng Keynes cho rằng mức giá cao hơn khiến lượng cung tiền thực tế giảm, do đó lãi suất cao hơn do cân bằng thị trường tài chính, làm cho các khoản đầu tư vào vốn hiện vật mới giảm và tổng lượng cầu hàng hóa thấp hơn.
+
+Hiệu ứng tỷ giá hối đoái Mundell - Fleming là một giả định mở rộng của mô hình IS - LM. Trong khi mô hình IS - LM giải quyết vấn đề của nền kinh tế đóng, mô hình Mundell - Fleming miêu tả một nền kinh tế mở ở quy mô nhỏ. Mô hình Mundell - Fleming phác họa mối quan hệ ngắn hạn giữa tỷ giá hối đoái danh nghĩa, lãi suất và sản lượng của một nền kinh tế (trái với sơ đồ IS - LM của nền kinh tế đóng chỉ tập trung vào mối quan hệ giữa lãi suất và sản lượng).
+
+Đường cầu mô tả mối quan hệ giữa hai yếu tố: sản lượng hàng hóa mà người tiêu dùng có nhu cầu cũng như khả năng thanh toán và mức giá. Tổng cầu được biểu thị dựa trên một mức cung tiền danh nghĩa cố định. Có rất nhiều yếu tố có thể làm dịch chuyển đường tổng cầu. Sự dịch chuyển sang phải được gây ra bởi sự tăng lên của lượng cung tiền, chi tiêu Chính phủ, các yếu tố độc lập cấu thành đầu tư, chi tiêu người tiêu dùng hoặc sự giảm thuế.
+
+Theo mô hình tổng cầu - tổng cung, khi tổng cầu tăng, đường cầu sẽ dịch chuyển lên trên và làm tăng giá cả.
+
+Đường tổng cầu là tổng hợp của các đường cầu riêng lẻ của từng khu vực trong nền kinh tế. Đường tổng cầu thường được mô tả là một đường thẳng gồm bốn nguồn cầu khác nhau.
+
+Tổng đầu tư trong nước của các khu vực tư nhân (I), ví dụ như chi của doanh nghiệp vào xây dựng nhà máy. Nó được coi là chi tiêu của khu vực tư nhân nhằm tạo ra sản phẩm trong tương lai.
+
+Đầu tư bị ảnh hưởng bởi sản lượng và lãi suất (i). Bởi vậy, ta có thể viết hàm I (Y, i), với tổng thu nhập và lãi suất là tham số. Đầu tư có mối quan hệ tỷ lệ thuận với sản lượng và tỷ lệ nghịch với lãi suất. Do vậy, lãi suất tăng sẽ khiến tổng cầu giảm. Chi phí lãi vay là một phần của chi phí đi vay và khi nó tăng, cả doanh nghiệp và hộ gia đình đều phải cắt giảm chi tiêu. Điều này khiến đường tổng cầu dịch sang trái và giảm GDP cân bằng xuống dưới mức GDP tiềm năng.
+
+Tổng chi tiêu và đầu tư của Chính phủ về hàng hóa và dịch vụ (G), còn được xác định là G - T, là khoảng chênh lệch giữa chi tiêu của Chính phủ và thuế. Chi tiêu Chính phủ tăng và thuế giảm đi sẽ dẫn tới sự tăng lên của GDP bởi chi tiêu Chính phủ là một phần của tổng cầu.
+
+Xuất khẩu ròng (NX, đôi khi là (X - M)), là lượng cầu ròng từ nước ngoài đối với hàng hóa và dịch vụ nội địa. Xuất khẩu ròng là một phần của tài khoản vãng lai.
+
+Nói tóm lại, đối với mỗi quốc gia tại một thời điểm nhất định, tổng cầu (D hoặc AD) được cho bởi công thức C + IP + G + (X – M).
+
+Các biến số trong kinh tế vĩ mô này được xây dựng từ các biến số kinh tế vi mô khác nhau dựa trên giá cả của mỗi biến số, vì vậy các biến số này được đặt tên theo thuật ngữ tiền tệ (thực hoặc danh nghĩa).
+
+Những lý thuyết về đường tổng cầu dựa trên việc nó được nghiên cứu dựa trên những thay đổi của cầu khi thu nhập hoặc giá cả thay đổi.
+
+Xem xét cẩn thận lý thuyết về cung và cầu, tổng cầu có thể góp phần xác định sự tăng lên của tổng cầu ảnh hưởng như thế nào tới sự tăng lên của sản lượng thực tế hoặc giá cả (lạm phát). Theo biểu đồ, bất kỳ yếu tố nào của tổng cầu tăng lên (tại bất kỳ mức giá nào) cũng làm dịch chuyển đường tổng cầu sang phải, khiến mức sản lượng thực tế (Y) và mức giá trung bình (P) tăng.
+
+Tuy nhiên, các hoạt động kinh tế khác nhau là kết quả của sự kết hợp giữa sản lượng và giá cả. Như đã đề cập, với mức tổng sản phẩm quốc nội thực tế rất thấp, dẫn đến lượng lớn lao động thất nghiệp, hầu hết các nhà kinh tế theo trường phái Keynes cho rằng phần lớn sự thay đổi sẽ diễn ra dưới hình thức tăng lên của sản lượng và tỷ lệ có việc làm. Khi nền kinh tế tiến gần hơn tới mức sản lượng tiềm năng (Y*), ta thấy được khi AD tăng, giá sẽ tăng nhiều hơn mức tăng của sản lượng.
+
+Nằm ngoài đường Y*, tình trạng này càng diễn ra nhiều hơn nên giá cả ngày càng cao hơn so với sản lượng. Tệ hơn, mức sản lượng lớn hơn sản lượng tiềm năng Y* không thể duy trì trong thời gian dài. Đường tổng cầu có quan hệ ngắn hạn. Nếu nền kinh tế luôn vận hành trên mức sản lượng tiềm năng, đường tổng cầu sẽ dịch chuyển sang trái, làm cho sự tăng lên của sản lượng chi mang tính tạm thời.
+
+Tại mức sản lượng (Y) thấp, thế giới trở nên phức tạp hơn. Đầu tiên, hầu hết các nền kinh tế công nghiệp hiện đại đều sẽ phải trải qua khó khăn nếu giá cả giảm đi. Bởi vậy, đường tổng cầu sẽ khó có thể dịch chuyển sang phải hoặc dịch xuống. Thứ hai, khi chúng chịu sự cắt giảm về giá (như tại Nhật Bản), giảm phát có thể diễn ra trên quy mô lớn.
+
+Lượng tiền ta dùng để chi tiêu là tiền ta kiếm được, cộng thêm lượng tiền đi mượn. Nếu ta chi 110$ và kiếm được 100$ thì 10$ là số tiền đi vay mượn. Ngược lại, nếu tiêu 90$ và kiếm được 100$ thì tiết kiệm ròng là 10$, hoặc nợ giảm đi 10$, tức tổng nợ phải trả thay đổi một khoản -10$.
+
+Tương tự, sự tăng giảm trong tỷ lệ trả nợ (người đi vay trả nợ theo thời gian) tác động đến tổng cầu một khoảng bằng mức thay đổi của nợ. Bởi vậy, khi mức nợ của một nền kinh tế tăng lên, nền kinh té đó sẽ trở nên nhạy cảm hơn trước động lực trả nợ, bong bóng tín dụng và các lo ngại mang tầm vĩ mô. Do tỷ lệ xóa sổ và tỷ lệ tiết kiệm đều tăng đột biến trong các cuộc suy thoái, cả hai yếu tố đều dẫn tới sự thu hẹp tín dụng, từ đó, sự giảm đi của tổng cầu có thể làm trầm trọng hơn và kéo dài tình trạng suy thoái trong một vòng luẩn quẩn.

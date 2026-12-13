@@ -1,0 +1,57 @@
+Chất dẻo, hay còn gọi là nhựa hoặc mủ, là các hợp chất cao phân tử, được dùng làm vật liệu để sản xuất nhiều loại vật dụng trong đời sống hằng ngày như là: áo mưa, ống dẫn điện... cho đến những sản phẩm công nghiệp, gắn với đời sống hiện đại của con người. Chúng là những vật liệu có khả năng bị biến dạng khi chịu tác dụng của nhiệt, áp suất và vẫn giữ được sự biến dạng đó khi thôi tác dụng. Chất dẻo còn được sử dụng rộng rãi để thay thế cho các sản phẩm làm bằng: vải, gỗ, da, kim loại, thủy tinh. Vì chúng bền, nhẹ, khó vỡ, nhiều màu sắc đẹp.
+
+Hầu hết chất dẻo chứa các polyme hữu cơ. Phần lớn các polyme này có nguồn gốc từ các chuỗi chỉ có các nguyên tử cacbon hoặc kết hợp với oxy, lưu huỳnh hoặc nitơ. Để tạo ra các đặc điểm của chất dẻo, các nhóm phân tử khác nhau được liên kết vào mạch cacbon tại những vị trí thích hợp. Cấu trúc của các chuỗi như thế này ảnh hưởng đến tính chất của các polyme. Việc can thiệp một cách tinh vi như thế này vào tạo thành nhiều tính chất của polymer bằng cách lặp lại cấu trúc phân tử đơn vị cho phép chất dẻo trở thành một bộ phận không thể thiếu của thế kỷ 21.
+
+Nhựa nhiệt dẻo: Là loại nhựa khi nung nóng đến nhiệt độ chảy mềm thì nó chảy mềm ra và khi hạ nhiệt độ thì nó đóng rắn lại. Thường tổng hợp bằng phương pháp trùng hợp. Các mạch đại phân tử của nhựa nhiệt dẻo liên kết bằng các liên kết yếu (liên kết hydro, vanderwall). Tính chất cơ học không cao khi so sánh với nhựa nhiệt rắn. Nhựa nhiệt dẻo có khả năng tái sinh được nhiều lần, ví dụ như: polyetylen (PE), polypropylen (PP), polystyren (PS), poly metyl metacrylat (PMMA), poly butadien (PB), poly etylen tere phtalat (PET),...
+
+Nhựa nhiệt rắn: là hợp chất cao phân tử có khả năng chuyển sang trạng thái không gian 3 chiều dưới tác dụng của nhiệt độ hoặc phản ứng hóa học và sau đó không nóng chảy hay hòa tan trở lại được nữa, không có khả năng tái sinh. Một số loại nhựa nhiệt rắn: ure focmadehyt [UF], nhựa epoxy, phenol formaldehyde (PF), nhựa melamin, poly este không no...
+
+Nhựa thông dụng: là loại nhựa được sử dụng số lượng lớn, giá rẻ, dùng nhiều trong những vật dụng thường ngày, như: PP, PE, PS, PVC, PET, ABS,...
+
+Nhựa kỹ thuật: Là loại nhựa có tính chất cơ lý trội hơn so với các loại nhựa thông dụng, thường dùng trong các mặt hàng công nghiệp, như: PC, PA,......
+
+Nhựa chuyên dụng: Là các loại nhựa tổng hợp chỉ sử dụng riêng biệt cho từng trường hợp.
+
+Danh mục này bao gồm cả chất dẻo thông dụng, chất dẻo tiêu chuẩn và chất dẻo kỹ thuật.
+
+Polymethyl methacrylate (PMMA) (acrylic) - kính áp tròng, kính dán (được biết đến nhiều nhất ở dạng này với nhiều tên thương mại khác nhau trên thế giới; ví dụ như Perspex, Plexiglas, Oroglas), aglets, bộ khuếch tán ánh sáng huỳnh quang, viền đèn hậu cho xe. Nó tạo thành nền tảng của sơn acrylic nghệ thuật và thương mại vì không tan trong nước khi sử dụng các tác nhân khác.
+
+Phenolics hoặc phenol formaldehyde (PF) - mô đun cao, chịu nhiệt tương đối và polyme chống cháy tuyệt vời. Được sử dụng để cách điện các bộ phận trong đồ điện, các sản phẩm nhiều lớp giấy (ví dụ: Formica), bọt cách nhiệt. Đây là một loại nhựa nhiệt rắn, có tên thương mại quen thuộc là Bakelite, có thể được tạo khuôn bằng nhiệt và áp suất khi trộn với bột gỗ giống như chất độn hoặc có thể được đúc ở dạng lỏng chưa được lấp đầy hoặc đúc dưới dạng bọt (ví dụ: Oasis). Tuy nhiên có nhiều vấn đề bao gồm xác suất khuôn tự nhiên có màu tối (đỏ, xanh lá cây, nâu) và vì nhiệt rắn rất khó tái chế.
+
+Urê-fomanđehit (UF) - một trong những nguyên tố amin, được sử dụng như một chất thay thế nhiều màu cho phenol: được sử dụng làm chất kết dính gỗ (cho ván ép, ván dăm, bìa cứng) và vỏ công tắc điện.
+
+Polyete ete keton(PEEK) - nhựa nhiệt dẻo chịu nhiệt, bền với hóa chất và nhiệt, tương thích sinh học cho phép sử dụng trong các ứng dụng cấy ghép y tế, khuôn đúc hàng không vũ trụ. Là một trong những loại polyme thương mại đắt tiền nhất.
+
+Polydiketoenamine (PDK) - một loại nhựa mới có thể ngâm trong axit và định hình lại vô tận, hiện đang được thử nghiệm trong phòng thí nghiệm.
+
+Sự phát triển của chất dẻo bắt nguồn từ việc sử dụng các vật liệu nhựa tự nhiên (ví dụ: cao su tự nhiên) sang việc sử dụng các vật liệu tự nhiên, biến đổi về mặt hóa học (ví dụ: kẹo cao su, nitrocellulose, collagen, galalit) và cuối cùng là các phân tử tổng hợp hoàn toàn (ví dụ, bakelite, epoxy, polyvinyl chloride). Chất dẻo ban đầu là vật liệu có nguồn gốc sinh học như trứng và protein trong máu, là các polyme hữu cơ.
+
+Năm 1600 TCN, người Trung Mỹ đã sử dụng cao su thiên nhiên làm banh, dây, và các bức tượng nhỏ.. Sừng gia súc được xử lý được dùng làm cửa cho những chiếc lồng đèn thời Trung Cổ. Vật liệu mô phỏng các đặc tính của sừng được làm bằng cách xử lý protein sữa (casein) với dung dịch kiềm.
+
+Vào thế kỷ 19, khi công nghiệp hóa học phát triển trong cuộc Cách mạng Công nghiệp, nhiều vật liệu đã được phát hiện. Sự phát triển của chất dẻo cũng tăng tốc khi Charles Goodyear phát hiện ra khả năng lưu hóa đối với vật liệu nhiệt rắn có nguồn gốc từ cao su tự nhiên.
+
+Năm 1897, Wilhelm Krische, chủ cơ sở in ấn hàng loạt ở Hanover, Đức, được giao nhiệm vụ phát triển một giải pháp thay thế cho bảng đen. Kết quả là chất dẻo giống sừng làm từ casein protein sữa được phát triển với sự hợp tác của nhà hóa học người Áo (Friedrich) Adolph Spitteler (1846–1940). Kết quả cuối cùng là không phù hợp với mục đích ban đầu. Vào năm 1893, nhà hóa học người Pháp Auguste Trillat đã khám phá ra phương pháp để làm mất hòa tan casein bằng cách ngâm trong formaldehyde, tạo ra vật liệu được bán trên thị trường là galalith.
+
+Chất dẻo đầu tiên được làm ra vào năm 1838 là vinyl chloride. Tiếp theo đó là chất styrene vào năm 1839, acrylic vào năm 1843 và polyeste vào năm 1847. Năm 1869, trong khi tìm kiếm một chất thay thế cho ngà voi, nhà phát minh John Hyatt đã phát hiện ra celluloid với đặc điểm dai và dễ uốn. Chất này đã mở đầu cho cuộc đột phá trong việc triển khai chất tổng hợp mới.
+
+Tuy nhiên, chất dẻo được phát triển mạnh nhất bởi nhà hóa học người Mỹ Leo Baekeland, ông đã khám phá ra phenol formaldehyd vào năm 1909. Chất này có thể đổ khuôn thành bất kỳ hình dạng nào và có giá thành rẻ để sản xuất. Sản phẩm này được Baekeland gọi là Bakelite, là chất tổng hợp đầu tiên được sản xuất với số lượng lớn để sử dụng một cách rộng rãi.
+
+Năm 1933, polyethylene được các nhà nghiên cứu của Imperial Chemical Industries (ICI) gồm Reginald Gibson và Eric Fawcett phát hiện.
+
+Chất dẻo parkesine được cấp bằng sách chế cho Alexander Parkes, ở Birmingham, UK năm 1856. Nó đã được công bố tại Triển lãm quốc tế năm 1862 ở Luân Đôn. Parkesine đã giành được huy chương đồng trong hội chợ thế giới năm 1862 ở Luân Đôn (Anh). Parkesine được làm từ cellulose (thành phần chính của thành tế bào thực vật) được xử lý bằng dung môi axit nitric. Sản phẩm đầu ra của quá trình này (thường được gọi là cellulose nitrat hay pyroxilin) có thể hoàn tan trong cồn và được hóa cứng thành loại vật liệu trong suốt và đàn hồi có thể đúc được khi đun nóng. Khi được nhuộm vào màu nó có thể tạo thành dạng giống như Ngà voi.
+
+Sản xuất nhựa là một phần quan trọng của ngành công nghiệp hóa chất, và một số công ty hóa chất lớn nhất thế giới đã tham gia từ những ngày đầu tiên, chẳng hạn như các công ty hàng đầu trong ngành BASF và Dow Chemical.
+
+Các hiệp hội thương mại đại diện cho ngành công nghiệp ở Hoa Kỳ bao gồm Hội đồng Hóa học Hoa Kỳ.
+
+Hầu hết chất dẻo chứa các chất hữu cơ hoặc hợp chất vô cơ khác. Số lượng chất phụ gia từ 0% đối với các polymer dùng trong thực phẩm đến hơn 50% dùng trong các ứng dụng điện tử. Thành phần chất phụ gia trung bình khoảng 20% theo khối lượng polymer. Một số chất độn có độ hoạt động cao hơn và được gọi là các tăng độ bền. Nhiều tranh cãi liên quan đến nhựa được kết hợp với phụ gia. Các hợp chất gốc hữu cơ đặc biệt độc hại.
+
+Chất ổn định polyme kéo dài tuổi thọ của polyme bằng cách ngăn chặn sự xuống cấp do tia UV, quá trình oxy hóa và các hiện tượng khác. Các chất ổn định điển hình hấp thụ tia UV hoặc hoạt động như chất chống oxy hóa.
+
+Nhiều loại nhựa có chứa chất độn để cải thiện hiệu suất hoặc giảm chi phí sản xuất. Thông thường, chất độn có nguồn gốc khoáng chất, ví dụ như phấn. Các chất độn khác bao gồm: tinh bột, cellulose, bột gỗ, bụi ngà và oxit kẽm.
+
+Hầu hết các chất độn là vật liệu tương đối trơ và rẻ tiền, làm cho sản phẩm rẻ hơn theo trọng lượng.
+
+Nhựa nguyên chất có độc tính thấp do không hòa tan trong nước và vì chúng trơ ​​về mặt hóa sinh, do trọng lượng phân tử lớn.
+
+Các sản phẩm nhựa chứa nhiều loại phụ gia, một số chất phụ gia có thể gây độc. Ví dụ, chất làm dẻo như adipat và phthalate thường được thêm vào nhựa giòn như polyvinyl chloride để sử dụng trong bao bì thực phẩm, đồ chơi và nhiều mặt hàng khác. Các hợp chất này có thể rò rỉ ra khỏi sản phẩm. Do lo ngại về ảnh hưởng của các chất rò rỉ như vậy, Liên minh Châu Âu đã hạn chế việc sử dụng DEHP (di-2-ethylhexyl phthalate) và các phthalate khác trong một số ứng dụng và Hoa Kỳ đã hạn chế việc sử dụng DEHP, DPB, BBP, DINP, DIDP và DnOP trong các bài viết về đồ chơi trẻ em và chăm sóc trẻ em với Đạo luật Cải thiện An toàn Sản phẩm Tiêu dùng.

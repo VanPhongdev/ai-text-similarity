@@ -1,0 +1,25 @@
+Tu-204 được thiết kế như một dòng máy bay hiện đại mới với các biến thể chở khách, chở hàng, hỗn hợp và cả phiên bản có thể chuyển đổi nhanh chóng. Đặc điểm của chiếc máy bay này là chi phí hoạt động thấp, tiếng ồn thấp, và tiêu thụ nhiên liệu ít. Tupolev Tu-204 có thể sử dụng cả động cơ Aviadvigatel PS-90 hay Rolls Royce RB.211. Nó được chế tạo tại hai trong số các nhà máy sản xuất máy bay lớn nhất của Nga tại Ulianovsk (Tu-204 series) và Kazan (Tu-214).
+
+Cabin của Tu-204 có thể bố trí theo nhiều khách, gồm kiểu một hạng căn bản với 210 ghế; kiểu hai hay ba hạng với 164-193 ghế, theo yêu cầu của khách hàng. Một phiên bản vận tải Tu-204 đang được nhiều hãng hàng không ở châu Âu và Ai Cập sử dụng thành công.
+
+Các khoang hạng thông thường và hạng thương gia đều có ghế hành khách với thiết kế bố trí cải tiến 3+3 và 2+2. Cabin hạng thương gia có khoảng cách ghế 810 mm. Cabin hành khách có thể được chia thành các khoang theo hạng với vách ngăn và rèm di chuyển. Các khoang được chiếu sáng bằng đèn phản chiếu. Các đèn phát quang ẩn được bố trí phía trên và dưới khoang hành lý phía trên dọc theo máy bay tạo ra ánh sáng đồng nhất và dễ chịu. Các khoang hành lý phía trên được thiết kế kín. Khối lượng hành lý ở khoang trên cho mỗi hành khách ở mức 0.052 m³.
+
+Năm 1994, chiếc Tu-204 (với động cơ PS-90A) nhận được giấy chứng nhận đầu tiên. Sau đó các giấy chứng nhận khác đã cho phép mở rộng điều kiện hoạt động và cải tiến kiểu thiết kế tổng thể máy bay. Biến thể Tu-204-120, được chứng nhận với động cơ Rolls-Royce RB211-535E4, tương thích với các tiêu chuẩn tiếng ồn được miêu tả trong Chapter 3 của Supplement 16 của ICAO, vì thế tương thích với mọi quy định hiện tại của châu Âu và ICAO. Nó hiện đang trải qua quá trình cấp giấy chứng nhận của JAA.
+
+Chiếc máy bay được chứng nhận theo các tiêu chuẩn AP-25 của Nga (đã được kết hợp với FAR-25 và JAR-25).
+
+Tu-204 là model máy bay chở khách căn bản, và Tu-204C là model chở hàng hoá căn bản. Các model được sử dụng nhiều nhất là -100C và -120C.
+
+Aviadvigatel) PS90 với lực đẩy 157 kN (35,300 lbf). Nó sử dụng động cơ và hệ thống điện tử Nga. Nó được chứng nhận tháng 1 năm 1995. Tu-204-200 là phiên bản nặng hơn với bình nhiên liệu phụ để tăng tầm hoạt động. Chỉ một chiếc được Aviastar-SP chế tạo tại Ulyanovsk nhưng vẫn chưa được giao hàng (RA64036). Hiện nay phiên bản này chỉ được chế tạo bởi KAPO tại Kazan và được đưa ra thị trường với tên định danh Tu-214. Tu-204-100C và Tu-204-200C là các phiên bản chở hàng với số đuôi -100 và -200, được trang bị cửa chất hàng chính phía trước. Hiện nay Tu-204-100/200 thường được cung cấp với động cơ phản lực cánh quạt đẩy cải tiến của Aviadvigatel PS90-A2, với giai đoạn sử dụng tăng 40% giữa các lần đại tu.
+
+Đây là một biến thể được rút ngắn với tầm hoạt động và hiệu năng lớn hơn của Tu-204. Nó ngắn hơn loại Tu-204 căn bản 6 mét (24 feet). Nó được sản xuất theo hai phiên bản; phiên bản nặng và có tầm hoạt động lớn hơn sử dụng động cơ phản lực cánh quạt đẩy Aviadvigatel PS90-A2 với trọng lượng cất cánh tối đa 103 mét tấn và tầm hoạt động với 166 hành khách lên tới 9,300 km (5,000 hải lý) và phiên bản nhẹ với tầm hoạt động nhỏ hơn có trọng lượng cất cánh tối đa 89 mét tấn và tầm hoạt động với 166 hành khách là 3,500 km (1,900 hải lý). Hãng hàng không Nga Vladivostok Air là bên sử dụng đầu tiên. Những chiếc máy bay của hãng này bố trí hai hạng ghế với 142 hành khách. Air Koryo cũng sử dụng loại máy bay này và hiện điều hành một chiếc Tu-204-300 và đã đặt hàng một chiếc nữa với lựa chọn thay thế 5 chiếc Tu-154 và 4 chiếc Il-62M, những chiếc Tu-204 hoạt động trên tuyến Bình Nhưỡng-Bắc Kinh, Bangkok, Singapore, Vladivostok và Thẩm Dương.
+
+Đây là một phiên bản của Tu-204-300 được chuyên biệt cho các chặng đường ngắn, với cánh nhỏ hơn, tăng tốc bay tiết kiệm nhiên liệu lên Mach 0.84, khiến nó trở thành một đối thủ cạnh tranh của thế hệ Boeing 737 tiếp theo. Nó được xếp hạng ETOPS và được trang bị APU Honeywell 331-200ER.
+
+Biến thể này là một máy bay thí nghiệm của công ty về các loại nhiên liệu thay thế, bay bằng khí tự nhiên hoá lỏng.
+
+Khác biệt chính là một cửa chính rộng hết cỡ ở phía trái thân chính ngay trước cánh. Tu-204 có hai cửa chính và 2 cửa thoát hiểm. Tu-214 có 3 cửa và một cửa thoát hiểm.
+
+Tháng 6 năm 2007 tổng cộng 10 máy bay Tupolev Tu-214 đang hoạt động hàng không với 14 chiếc đang được đặt hàng. Các bên sử dụng Tu-214 là: Dalavia (5), KrasAir (1) và Rossiya (3). Transaero có đơn hàng 10 chiếc nữa cho loại này. Hãng này hiện điều hành hai chiếc Tu-214.
+
+Một số máy bay trắc đạc địa hình Tu-214-ON của Liên bang Nga đang được chuyển đổi thành máy bay trinh sát quân sự sau khi Mỹ tuyên bố rút khỏi Hiệp ước bầu trời mở.

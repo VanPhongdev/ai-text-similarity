@@ -1,0 +1,29 @@
+Các trình duyệt web nhận tài liệu HTML từ một web server hoặc một kho lưu trữ cục bộ và render tài liệu đó thành các trang web đa phương tiện. HTML mô tả cấu trúc của một trang web về mặt ngữ nghĩa và các dấu hiệu ban đầu được bao gồm cho sự xuất hiện của tài liệu.
+
+Các phần tử HTML là các khối xây dựng của các trang HTML. Với cấu trúc HTML, hình ảnh và các đối tượng khác như biểu mẫu tương tác có thể được nhúng vào trang được hiển thị. HTML cung cấp một phương tiện để tạo tài liệu có cấu trúc bằng cách biểu thị ngữ nghĩa cấu trúc cho văn bản như headings, paragraphs, lists, links, quotes và các mục khác. Các phần tử HTML được phân định bằng các thẻ, được viết bằng dấu ngoặc nhọn. Các thẻ như và giới thiệu trực tiếp nội dung vào trang. Các thẻ khác như bao quanh và cung cấp thông tin về văn bản tài liệu và có thể bao gồm các thẻ khác làm phần tử phụ. Các trình duyệt không hiển thị các thẻ HTML, nhưng sử dụng chúng để diễn tả nội dung của trang.
+
+HTML là một ngôn ngữ đánh dấu mà các trình duyệt web sử dụng để giải thích và soạn văn bản, hình ảnh và các tài liệu khác thành các trang web trực quan hoặc nghe được. Các đặc điểm mặc định cho mọi mục của đánh dấu HTML được xác định trong trình duyệt và các đặc điểm này có thể được thay đổi hoặc nâng cao bằng cách sử dụng thêm CSS của nhà thiết kế trang web. Nhiều thành phần văn bản được tìm thấy trong báo cáo kỹ thuật 1988 ISO TR 9537 Techniques for using SGML, lần lượt đề cập đến các tính năng của các ngôn ngữ định dạng văn bản ban đầu, chẳng hạn như được sử dụng bởi lệnh RUNOFF được phát triển vào đầu những năm 1960 cho hệ điều hành CTSS (Compatible Time-Sharing System): các lệnh định dạng này bắt nguồn từ các lệnh được sử dụng bởi các bộ sắp chữ để định dạng tài liệu theo cách thủ công. Tuy nhiên, khái niệm SGML về đánh dấu tổng quát dựa trên các phần tử (các phạm vi được chú thích lồng nhau với các thuộc tính) chứ không chỉ đơn thuần là các hiệu ứng in, với sự phân tách của cấu trúc và đánh dấu, HTML đã được chuyển dần theo hướng này với CSS.
+
+Sự phát triển hơn nữa dưới sự bảo trợ của IETF đã bị đình trệ bởi các lợi ích cạnh tranh. các đặc tả ký thuật HTML đã được duy trì, với đầu vào từ các nhà cung cấp phần mềm thương mại, bởi World Wide Web Consortium (W3C). Tuy nhiên, vào năm 2000, HTML cũng đã trở thành tiêu chuẩn quốc tế (ISO/IEC 15445:2000). HTML 4.01 được xuất bản vào cuối năm 1999, với các bản tiếp theo được xuất bản đến năm 2001. Năm 2004, sự phát triển bắt đầu trên HTML5 trong Web Hypertext Application Technology Working Group (WHATWG), nhóm này đã trở thành một nhóm có thể phân phối chung với W3C vào năm 2008, và được hoàn thiện và chuẩn hóa trên Ngày 28 tháng 10 năm 2014.
+
+Mặc dù HTML 1 rất đơn giản và hạn chế so với các phiên bản sau này, nhưng nó đã đóng một vai trò quan trọng trong việc khởi đầu sự phát triển của World Wide Web. Nó cho phép người sáng tạo tạo ra những trang web đầu tiên để chia sẻ thông tin và tạo liên kết trên Internet. Các trình duyệt đầu tiên như NCSA Mosaic và Lynx đã hỗ trợ HTML 1, mở cửa sổ cho việc trình bày thông tin trực tuyến.
+
+14 tháng 1 năm 1997 HTML 3.2 được phát hành như một W3C Recommendation. Đây là phiên bản đầu tiên được phát triển và chuẩn hóa độc quyền bởi W3C, vì IETF đã đóng cửa HTML Working Group vào 12 tháng 9 năm 1996.
+
+24 tháng 4 năm 1998 HTML 4.0 đã được phát hành lại với các chỉnh sửa nhỏ mà không tăng số hiệu phiên bản.
+
+24 tháng 12 năm 1999 HTML 4.01 được phát hành như một W3C Recommendation. Nó cung cấp ba biến thể giống như HTML 4.0 và errata cuối cùng của nó được xuất bản vào ngày 12 tháng 5 năm 2001.
+
+Sau HTML 4.01, không có phiên bản HTML mới nào trong nhiều năm vì sự phát triển của ngôn ngữ song song, dựa trên XML XHTML đã chiếm lĩnh HTML Working Group của W3C từ đầu và giữa những năm 2000.
+
+Tháng 10 năm 1991 HTML Tags, một tài liệu CERN không chính thức liệt kê 18 thẻ HTML, lần đầu tiên được đề cập trước công chúng.
+
+Tháng 6 năm 1993 Hypertext Markup Language được phát hành bởi IETF IIIR Working Group như một Dự thảo Internet (một đề xuất thô cho một tiêu chuẩn). Nó đã được thay thế bằng một phiên bản thứ hai một tháng sau đó.
+
+Tháng 11 năm 1993 HTML+ được phát hành bởi IETF như một Dự thảo Internet và là một đề xuất cạnh tranh với dự thảo Hypertext Markup Language. Nó hết hạn vào tháng 7 năm 1994.
+
+Tháng 4 năm 1995 (tác giả tháng 3 năm 1995) HTML 3.0 đã được đề xuất như một tiêu chuẩn cho IETF, nhưng đề xuất này đã hết hạn sau năm tháng (28 tháng 9 năm 1995) mà không có thêm hành động nào. Nó bao gồm nhiều khả năng có trong đề xuất HTML+ của Raggett, chẳng hạn như hỗ trợ các bảng, dòng văn bản xung quanh các số liệu và hiển thị các công thức toán học phức tạp.
+
+Ngày 28 tháng 10 năm 2014, HTML5 đã được phát hành dưới dạng W3C Recommendation ổn định, có nghĩa là quá trình đặc tả đã hoàn tất.
+
+Các phần tử thành phần điều khiển giúp tạo ra các đối tượng (ví dụ, các nút và các danh sách).

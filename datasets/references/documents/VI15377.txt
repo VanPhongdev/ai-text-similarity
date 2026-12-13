@@ -1,0 +1,27 @@
+Dược lý học hay dược học (pharmacology) là một môn khoa học liên quan đến thuốc hay tác động của dược phẩm. Cụ thể hơn, nó là môn nghiên cứu về tương tác xảy ra giữa cơ thể sống và các hóa chất tác động tới chức năng hóa sinh bình thường và bất thường. Nếu một chất có các đặc tính thảo dược, chúng được gọi là có dược tính.
+
+Lĩnh vực này bao trùm đặc tính và cấu thành của thuốc, thiết kế thuốc và chất tổng hợp, các cơ chế tế bào và phân tử, các cơ chế cơ quan/hệ cơ quan, dẫn truyền tín hiệu, chẩn đoán phân tử, tương tác thuốc, sinh hóa, trị liệu, và các ứng dụng y học và khả năng chống tác nhân gây bệnh. Hai phạm trù chính của dược học là dược động học (PK) và dược lực học (PD). Dược lực học nghiên cứu về các tác động của thuốc trên hệ cơ quan, còn dược động học nghiên cứu các tác động của cơ thể trên thuốc. Nói nghĩa rộng, dược lực học bàn về các hóa chất và thụ thể sinh học, còn dược động học bàn về sự hấp thu, phân phối, trao đổi chất, và đào thải của các hóa chất khi ở trong hệ sinh học.
+
+Dược lý cơ bản: nghiên cứu mối liên quan giữa thuốc và cơ thể, gồm có dược động học (pharmacokinetics), dược lực học (pharmacodynamics) và độc chất dược học (pharmacotoxicology).
+
+Dược lý áp dụng: nghiên cứu cách vận dụng dược lý cơ bản trong điều trị, gồm có dược đồ (pharmacography) và dược trị liệu (pharmacotherapeutics).
+
+Thuốc chống ung thư: tác nhân alkyl hoá, thuốc kháng chuyển hoá, thuốc chống phân bào, kháng sinh trị ung thư,…
+
+Ngay từ đầu thế kỷ 19, các thử nghiệm về dược lý đã được tiến hành: thí nghiệm trên chó của François Magendie về tác động của nux-vomica và phát hiện ra tuỷ sống là vị trí gây ra sự co giật, phát hiện của Claude Bernard nhựa độc curare (tẩm trên các mũi tên) gây giãn cơ vào năm 1842. Cũng vào thời gian này, song song với sự phát triển của ngành hoá học, sinh lý học và bệnh học, quá trình tinh chế các chất từ cây cỏ thiên nhiên diễn ra ngày càng phổ biến hơn như morphin được phân lập từ nhựa thuốc phiện (Papaver somniferum), thuốc chống sốt rét quinidin được phân lập từ vỏ cây Canh-ki-na (Cinchona officinalis). Các sự kiện trên tạo động lực to lớn cho sự phát triển của dược liệu học truyền thống từ chỗ chỉ nghiên cứu nguồn gốc và áp dụng điều trị của hợp chất chữa bệnh thành một ngành khoa học thực nghiệm mới nghiên cứu tác động sinh lý của các hợp chất này.
+
+Ở Hoa Kỳ, đội ngũ giảng viên dược lý đầu tiên được thiết lập tại trường đại học Michigan vào năm 1890 do John Jacob Abel là một học trò của Schmiedeberg. Các thành tựu trong nghiên cứu của Abel là phân lập epinephrine từ tuyến thượng thận, phân lập histamine từ tuyến yên (1919) và tinh chế insulin kết tinh (1926).
+
+Các thử nghiệm dược lý học trong thời gian đầu chủ yếu được thực hiện trên động vật thí nghiệm. Thử nghiệm trên người đầu tiên được thực hiện bởi một dược sĩ người Đức Friedrich Serturner khi ông và ba người bạn tự nguyện uống liều lớn morphin (100 mg) phân lập từ nhựa thuốc phiện. Cả bốn người đều bị xuất hiện các triệu chứng ngộ độc thuốc phiện trong vài ngày.
+
+Ngày nay các thử nghiệm dược lý trên người chỉ được phép ở giai đoạn 1 thử nghiệm lâm sàng nhằm tìm hiểu cơ chế tác dụng của thuốc trên cơ thể người, phạm vi liều an toàn trên người và để loại bỏ bất kỳ một phản ứng độc tính thông thường nào ở mức cao nhất. Thử nghiệm dược lý lâm sàng chỉ được thực hiện sau khi đã qua giai đoạn thử nghiệm tiền lâm sàng, có đầy đủ các tài liệu chứng minh tính hiệu quả, an toàn, nghiên cứu về độc tính trường diễn,… do một hội đồng khoa học có thẩm quyền xác nhận. Tiêu chuẩn quan trọng cho thử lâm sàng trên người là phải thực hiện theo mô hình thử nghiệm lâm sàng ngẫu nhiên có kiểm soát (RCT - Randomized Clinical Trial) trong đó các người tình nguyện dùng thuốc cần được kiểm soát chặt chẽ.
+
+Vào năm 1897, nhà hoá học Felix Hoffmann tổng hợp thành công acid acetyl salicylic và được hãng Bayer đăng ký sở hữu công nghiệp với thương hiệu aspirin với chỉ định hạ sốt, giảm đau. Aspirin sau đó đã trở thành một thuốc sử dụng phổ biến trên toàn thế giới. Hơn một thế kỷ kể từ sự kiện trên, ngành dược lý học đã có những bước tiến to lớn và đã phát hiện ra nhiều tác dụng của nhiều thuốc mới quan trọng góp phần quan trọng cải thiện cuộc sống con người.
+
+Các bệnh nhiễm khuẩn được đẩy lùi nhờ phát hiện ra tác dụng kiềm khuẩn của các sulphamid và tác dụng kháng khuẩn của kháng sinh...
+
+Chất lượng sức khoẻ con người nâng cao do sự phát triển không ngừng của các nhóm thuốc điều trị bệnh mạn tính như tăng huyết áp, tiểu đường, viêm khớp dạng thấp,...
+
+Một số thành công trong điều trị bằng phương pháp hoá trị liệu đem lại những hy vọng mới với các bệnh nhân ung thư...
+
+Tuy nhiên, ngành dược lý học còn phải đối mặt với những thử thách to lớn như sự hạn chế trong việc ngăn chặn sự phát triển của đại dịch HIV/AIDS, sự tăng nhanh của các bệnh ung thư, tỷ lệ kháng kháng sinh tăng cao,... Đây là các thử thách khó khăn đồng thời cũng là các cơ hội cho các nghiên cứu nhằm phát triển, hoàn thiện không ngừng ngành khoa học này.

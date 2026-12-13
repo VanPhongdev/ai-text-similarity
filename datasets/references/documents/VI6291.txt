@@ -1,0 +1,31 @@
+Hệ tuần hoàn là hệ cơ quan có chức năng tuần hoàn máu trong cơ thể của hầu hết các động vật. Hệ tuần hoàn vận chuyển chất dinh dưỡng, oxy, cacbon đioxide, hormone, tế bào máu ra và vào các tế bào trong cơ thể để nuôi dưỡng nó và giúp chống lại bệnh tật, ổn định nhiệt độ cơ thể và độ pH, và để duy trì cân bằng nội môi. Bên cạnh đó, hệ tuần hoàn tiếp nhận sản phẩm phân huỷ (chất thải, CO2,..) do tế bào thải ra qua nước mô rồi theo máu đến các cơ quan bài tiết để thải ra ngoài.
+
+Diện tích bề mặt cơ thể rất nhỏ so với thể tích cho nên sự khuếch tán của các chất qua bề mặt cơ thể không đáp ứng được yêu cầu của cơ thể.
+
+Phần lớn bề mặt cơ thể của động vật sống trên cạn không thấm nước vì vậy có tác dụng giữ nước.
+
+Các cơ quan chuyên biệt như hệ tiêu hóa, hệ bài tiết,... có trách nhiệm khắc phục các khó khăn trên. Hệ thống tuần hoàn mang các chất từ nơi này đến nơi khác, giúp các cơ quan thực hiện tốt chức năng của chúng.
+
+Dịch tuần hoàn: còn gọi là máu, dùng để vận chuyển oxygen và chất dinh dưỡng, khí O2 đến các tế bào cũng như mang chất thải từ tế bào trở về và thoát ra ngoài bằng các cơ quan bài tiết. Máu bao gồm: 45% tế bào máu (hồng cầu, bạch cầu, tiểu cầu) và 55% huyết tương (90% nước, 10% các chất khác: vitamin, muối khoáng,..)
+
+Hệ thống tuần hoàn kín là hệ thống tuần hoàn ở đó máu lưu thông liên tục trong mạng lưới mạch máu. Trong hệ tuần hoàn này, máu được lưu thông dưới áp lực cao, và do đó, tốc độ chảy của máu sẽ nhanh hơn. Các tế bào của mô không tiếp xúc trực tiếp với máu nhưng tắm trong dịch mô. Dịch mô được hình thành từ máu nhờ quá trình lọc qua thành mao mạch. Ở động vật có xương sống, đa số dịch mô quay trở lại mao mạch với áp suất thấp hơn nhưng một số lại được gom lại vào một hệ thống dẫn riêng biệt gọi là các mạch bạch huyết. Chúng sẽ đem dịch mô trở lại vòng tuần hoàn với áp lực thấp hơn áp lực của dịch mô. Hệ thống tuần hoàn kiểu này hoạt động rất có hiệu quả và là nhân tố quan trọng trong quá trình tiến hóa của các loài động vật có xương sống cỡ lớn.
+
+Hệ thống tuần hoàn đơn là hệ thống tuần hoàn mà máu chỉ đi qua tim một lần trước khi đến các mô của cơ thể. Các loài cá thường có hệ thống tuần hoàn như thế này vì chúng có được đệm đỡ từ môi trường xung quanh và thân nhiệt thay đổi theo nhiệt độ môi trường. Trong hệ tuần hoàn đơn, máu từ tim đi ra dưới áp lực thấp và chảy đến mang qua động mạch vào mang. Sau khi được oxi hóa, máu được tập trung vào động mạch ra mang, chúng gom lại để thành một mạch máu lớn duy nhất gọi là động mạch lưng chảy dọc theo thân cá. Các nhánh của động mạch chủ lưng trực tiếp đi đến các cơ quan trong cơ thể. Sau khi được khử oxi, máu được tập trung dưới áp suất thấp vào một khoang chứa máu lớn gọi là xoang tĩnh mạch. Các xoang chứa máu có thể tích lớn, từ đó máu chảy đến tim.
+
+Hệ thống tuần hoàn kép là hệ thống tuần hoàn trong đó máu sau khi được oxy hóa sẽ trở lại tim lần thứ hai trước khi được phân phối đến các mô trong cơ thể. Do đi qua tim hai lần nên áp lực của máu và tốc độ dòng chảy rất cao. Hệ thống tuần hoàn kép gồm hai vòng tuần hoàn nhỏ hơn là vòng tuần hoàn phổi và vòng tuần hoàn hệ thống. Lưỡng cư, Bò sát, Chim và Thú có hệ thống tuần hoàn kép như thế này.
+
+Vòng tuần hoàn phổi: Máu sau khi bị khử oxy được đưa vào tâm nhĩ phải ở trong tim, từ đây máu được chuyển sang tâm thất phải và được bơm lên phổi qua động mạch phổi. Ở phổi, máu giải thoát khí CO2 và hấp thụ oxy rồi quay trở lại tim qua tĩnh mạch phổi.
+
+Vòng tuần hoàn hệ thống: máu chảy dưới áp lực cao từ tâm thất trái qua động mạch chủ để phân phối đi khắp cơ thể. Sau khi trao đổi chất với các tế bào trong mô, máu trở lại tâm nhĩ phải qua tĩnh mạch chủ trên và tĩnh mạch chủ dưới kết thúc vòng tuần hoàn.
+
+Động mạch là mạch máu thuộc hệ tuần hoàn trong cơ thể, dẫn máu từ tim đến các cơ quan. Máu trong động mạch có lượng oxy cao, ngoại trừ ở động mạch phổi và động mạch rốn.
+
+Tĩnh mạch hay ven, ven là mạch máu thuộc hệ tuần hoàn trong cơ thể, dẫn máu trở về tim (đối ngược với động mạch đưa máu từ tim ra). Thường thì máu trong tĩnh mạch có lượng oxy thấp khi đưa máu từ các mô trong cơ thể về tim. Hai ngoại lệ là tĩnh mạch rốn và tĩnh mạch phổi. Trong hai trường hợp này máu tĩnh mạch có lượng dưỡng khí cao.
+
+Mao mạch là các mạch máu và mạch bạch huyết (lymph vessel) nhỏ nhất của một cơ thể. Các mao mạch là nơi đảm bảo chức năng chính của hệ mạch, đó là nơi xảy ra sự trao đổi nước, O2, CO2, chất dinh dưỡng và các chất thải giữa máu và các mô xung quanh chúng.[3]. Mao mạch bạch huyết kết nối với các mạch bạch huyết lớn hơn để thoát bạch huyết thu thập được trong vi tuần hoàn.
+
+Động mạch chủ là loại động mach lớn nhất của cơ thể. Động mạch chủ có hình dạng nhìn giống như cây gậy, được uốn cong kéo dài từ tim phân nhánh thành các nhánh mạch máu cung cấp máu cho đầu và cánh tay. Sau đó, động mạch chủ đi xuống ngực và bụng phấn thành các mạch cung cấp máu cho phần bụng và chân. Động mạch chủ đóng vai trò rất quan trọng trong việc duy trì sự tuần hoàn của máu trong thời kỳ tâm trương sau khi máu được đẩy vào động mạch bởi tâm thất trái trong thời kỳ tâm thu.
+
+Hạch bạch huyết là một phần của hệ bạch huyết, có hình bầu dục dẹp, rải rác dọc theo các mạch bạch huyết. Các hạch bạch huyết có các kích thước khác nhau, từ vài mm đến 1-2 cm. Trong cơ thể con người có 500-600 hạch nằm chặn đường đi của các hạch bạch huyết, đứng thành nhóm và nhận bạch huyết của cơ thể. Những vị trí tập trung nhiều hạch bạch huyết là cổ, bẹn và nách nhưng thường thì nó xuất hiện ở khắp cơ thể.
+
+Hạch bạch huyết của chức năng cực kì quan trọng cho hệ miễn dịch. Nó có chức năng làm bộ lọc giúp bẫy và giữ lại các phần tử ngoại lai có hại cho cơ thể.

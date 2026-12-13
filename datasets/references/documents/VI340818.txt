@@ -1,0 +1,35 @@
+Khả năng hiểu hàm ý của một người khác được gọi là Ngữ năng ngữ dụng (pragmatic competence).
+
+Tuy là một ngành mới xuất hiện trong hệ thống ngôn ngữ học nhưng những vấn đề của ngữ dụng học đã được quan tâm từ rất lâu. Ngay từ thời Hi Lạp cổ đại, Aristote đã phát triển môn tu từ học cổ điển, trong đó nhấn mạnh đến việc vận dụng từ ngữ trong những tương tác thực tế để đạt đến những hiệu quả giao tiếp.
+
+Năm 1913, nhà tín hiệu học Ch.S. Peirce khẳng định rằng khi nghiên cứu một tín hiệu, cần phải quan tâm đến cả ba bình diện gồm kết học, nghĩa học và dụng học.
+
+Ngữ dụng học hiện đại được xem là một phản ứng của giới ngôn ngữ học trước những luận điểm cấu trúc luận cực đoan của Ferdinand de Saussure. Saussure nêu ra những cặp lưỡng phân nổi tiếng trong ngôn ngữ, trong đó phải kể đến là ngôn ngữ/lời nói; nội tại/ngoại tại. Ông đề cao ngôn ngữ, tập trung sự chú ý vào ngôn ngữ học nội tại và sao lãng những thứ thuộc về ngoại tại.
+
+Vào đầu thập niên 1960, cùng với sự xuất hiện của lý thuyết hành động ngôn từ(speech act theory) do J.L. Austin và J.Searle khởi xướng, ngữ dụng học bắt đầu bước vào thời kì phát triển mạnh mẽ, giải đáp và khám phá rất nhiều những địa hạt mới mẻ của ngôn ngữ học. Từ đây, ngôn ngữ học đã được mở rộng phạm vi quan tâm, bao quát đến từng lời nói cụ thể, từng giao tiếp cụ thể của con người.
+
+Nghiên cứu về ý của người nói, không tập trung vào ngữ âm hay hình thái ngữ pháp của phát ngôn, mà tập trung tìm hiểu mục đích và niềm tin của người nói là gì.
+
+Nghiên cứu về nghĩa trong ngữ cảnh và những ảnh hưởng của ngữ cảnh đó tới thông điệp. Nó yêu cầu những hiểu biết về danh tính của người nói, địa điểm, thời gian phát ngôn.
+
+Nghiên cứu về hàm ngôn, cụ thể như những thứ được truyền đạt ngay cả khi chúng không được nhắc tới trực tiếp.
+
+Nghiên cứu về quan hệ khoảng cách, cả về xã hội và vật chất giữa những người nói, để hiểu xem yếu tố nào xác định sự lựa chọn giữa cái được nói và cái không được nói.
+
+Nghiên cứu về cái không được hàm ý, đối lập với cái được hàm ý, cụ thể như cái không được nói và không dự tính trước, hoặc không có ý đồ trước.
+
+Ngữ dụng học hình thức, nghiên cứu về những yếu tố của nghĩa và cách sử dụng, với ngữ cảnh đóng vai trò quan trọng, bằng cách sử dụng những phương pháp và mục tiêu của ngữ nghĩa học.
+
+Khi ta nói đến cách sử dụng sở chỉ trong ngôn ngữ (referential uses of language) là ta đang nói đến cách ta dùng các tín hiệu để tham chiếu tới các sự vật nhất định. Dưới đây là cách giải thích cho: 1) tín hiệu là gì, 2) nghĩa được hoàn thiện như thế nào dựa cách sử dụng chúng.
+
+Ngữ dụng học giúp các nhà nhân chủng học liên hệ yếu tố ngôn ngữ tới các hiện tượng xã hội bao quát hơn; vì vậy nó ảnh hưởng tới cả bộ môn ngôn ngữ học nhân học. Vì ngữ dụng học chủ yếu miêu tả những yếu tố tác động trong một phát ngôn cụ thể, bao gồm cả những nghiên cứu về quyền lực, giới tính, danh tính, và sự tương tác của chúng với những hành vi ngôn từ cụ thể. Ví dụ, nghiên cứu về sự chuyển mã (code switching)có liên quan trực tiếp tới ngữ dụng học, vì một sự chuyển mã có tác động làm thay đổi lực ngữ dụng.
+
+Theo Charles W. Morris, ngữ dụng học tìm hiểu mối quan hệ giữa các tín hiệu và người sử dụng nó, còn ngữ nghĩa học có xu hướng tập trung tới những thực thể hoặc ý tưởng mà một từ qui chiếu tới, và cú pháp học (Syntax) xác định mối quan hệ giữa các tín hiệu và biểu tượng. Ngữ nghĩa học là ý nghĩa trực kiện (hay nghĩa đen) của một ý tưởng còn ngữ dụng học là nghĩa hàm ẩn của ý tưởng đó.
+
+Lý thuyết hành vi ngôn từ (Speech act Theory) mà tiên phong là J.L. Austin và sau đó được John Searle tiếp tục phát triển, xoay quanh ý tưởng về Ngôn hành (performative), một dạng của phát ngôn thực hiện chính hành động mà nó mô tả. Lý thuyết hành vi ngôn từ nghiên cứu về Hành động ngôn trung (Illocutionary Acts) có rất nhiều mục tiêu chung với ngữ dụng học, như đã phác họa ở trên.
+
+Đã từng có rất nhiều tranh luận về ranh giới giữa Ngữ nghĩa học và Ngữ dụng học và đã có rất nhiều những cách thức hình thức hóa khác nhau về những khía cạnh của Ngữ dụng học có liên quan trực tiếp tới ngữ cảnh. Những trường hợp tiêu biểu là những tranh luận về Ngữ nghĩa học chỉ hiệu (Semantics of indexicals) và vấn đề về mô tả sở chỉ, một chủ đề được mở ra sau những học thuyết của Keith Donnellan. Một lý thuyết logic thông dụng về hình thức hóa Ngữ dụng học đã được Cảllo Dalla Pozza phát triển, mà theo ông, có thể liên kết Ngữ nghĩa học cổ điển (gán giá trị cho nội dung các mệnh đề là đúng hoặc sai) và Ngữ nghĩa học trực giác (gán với Lực ngôn trung). Cách biểu diễn ngữ dụng học hình thức được bắt nguồn từ ý tưởng của Frege về tín hiệu khẳng định như hình thức của hành vi khẳng định.
+
+Trong cuốn Exciteable speech bà mở rộng thêm lý thuyết ngôn hành sang cả Phát ngôn thù ghét và Sự kiểm duyệt ngôn từ, bà tranh luận rằng sự kiểm duyệt ngôn từ tất yếu sẽ làm tăng sức mạnh cho bất cứ diễn ngôn nào nó cố kìm hãm và từ đó, vì Nhà nước là cơ quan nắm toàn bộ quyền lức để định nghĩa Phát ngôn thù ghét, chính Nhà nước khiến cho nó trở thành ngôn hành.
+
+Jacques Derrida nhận thấy rằng một số công trình Ngữ dụng học cũng phù hợp với chương trình ông đã phác thảo trong cuốn Of Grammatology.

@@ -1,0 +1,25 @@
+Có một số họ penicillin tăng cường có hiệu quả chống lại các vi khuẩn khác; chúng bao gồm penicillin chống tụ cầu khuẩn, aminopenicillin và penicillin kháng giả khuẩn. Chúng có nguồn gốc từ nấm Penicillium. Fleming đã nhận chung giải Nobel Sinh lý và Y khoa năm 1945 cho khám phá của ông, cùng với các nhà khoa học Đại học Oxford Howard Florey và Ernst Boris Chain (người đã phát triển các cách cải tiến để sản xuất và tập trung thuốc và chứng minh tác dụng kháng khuẩn của nó).
+
+Khoảng 10% số người ghi nhận rằng họ bị dị ứng với penicillin; tuy nhiên, đến 90% nhóm này có thể không thực sự bị dị ứng. Dị ứng nghiêm trọng chỉ xảy ra trong khoảng 0,03%. Những người bị dị ứng với penicillin thường được dùng cephalosporin C vì các nhóm chức năng của nó. Tất cả các penicillin đều là kháng sinh β-lactam, là một số thành tựu mạnh mẽ và thành công nhất trong khoa học hiện đại.
+
+Procaine penicillin và benzathine penicillin có cùng đặc tính kháng khuẩn như benzylpenicillin nhưng nó có tác dụng trong thời gian dài hơn. Phenoxymethylpenicillin thì có ít tác dụng chống vi khuẩn gam âm hơn so với benzylpenicillin. Benzylpenicillin, procaine penicillin và benzathine penicillin dùng theo cách tiêm, còn phenoxymethylpenicillin theo đường uống.
+
+Nhìn chung, có 3 bước chính và quan trọng trong việc sinh tổng hợp ra penicillin G (benzylpenicillin).
+
+Bức thứ nhất là trùng ngưng 3 amino acid—L-α-aminoadipic axit, L-cysteine, L-valine thành tripeptit. Trước khi trùng ngưng thành tripeptit, amino acid L-valine phải trải qua epimer (đồng phân không gian) hóa để tạo thành D-valine. tripeptit được trùng ngưng được đặt tên là δ-(L-α-aminoadipyl)-L-cysteine-D-valine (ACV). Phản ứng trùng ngưng và epimer hóa được xúc tác bởi enzym δ-(L-α-aminoadipyl)-L-cysteine-D-valine synthetase (ACVS).
+
+Bước thứ 2 trong sinh tổng hợp penicillin G là chuyển đổi oxy hóa ACV mạch thẳng thành isopenicillin N trung gian có 2 vòng bởi enzym isopenicillin N synthase (IPNS), được mã hóa bởi gen pcbC. Isopenicillin N là một chất trung gian rất yếu, do nó không thể hiện hoạt động kháng khuẩn mạnh.
+
+Bước cuối cùng là sự chuyển hóa amin bởi enzym isopenicillin N N-acyltransferase, trong đó gốc α-aminoadipyl bênh cạnh chuỗi của isopenicillin N bị loại bỏ và thay cho chuỗi phenylacetyl. Phản ứng này được điều khiển bởi gen penDE, là duy nhất trong quá trình tạo penicillin.
+
+Nhà sinh học người Scotland, Alexander Fleming là một nhà khoa học đam mê nghiên cứu và kỹ lưỡng trong việc xem xét lại các phần thí nghiệm của mình. Ông thường rất do dự khi ném đi những mẻ cấy vi khuẩn cũ cho đến khi hoàn toàn chắc rằng không nghiên cứu được gì hơn từ chúng.
+
+Trước khi chuẩn bị nghỉ hè trong vòng 2 tuần (1928), thông thường phòng thí nghiệm sẽ được vệ sinh thật sạch, Alexander Fleming đã quên không dọn dẹp. Khi trở về sau kỳ nghỉ, vào buổi sáng thứ sáu ngày 28 tháng 9 năm 1928, ông thấy một vài đĩa dùng để nuôi cấy vi khuẩn đã bị mốc. Trước khi vứt bỏ chúng, ông phát hiện thấy mốc ở trên một chiếc đĩa đã tiêu diệt mẻ vi khuẩn mà ông nuôi cấy tại đó. Mốc đó là một loại nấm, Penicillium chrysogenum, phát triển trên bánh mì. Fleming viết báo cáo khoa học về phát hiện của ông, nhưng chưa thực sự bám sát vào tính thực tiễn của nó. Tuy Alexander Fleming là người đầu tiên tìm ra tính năng của penicillin nhưng ông không có công nghệ để nuôi cấy hàng loạt ở quy mô công nghiệp.
+
+Trong Chiến tranh thế giới II, một nhóm các nhà khoa học tìm kiếm cách chữa trị cho những vết thương bị nhiễm trùng của binh sĩ, tình cờ phát hiện ra khám phá của Fleming và thử nghiệm với một dạng của nấm mốc đó. Chúng như có sức mạnh thần kỳ. Ngay sau đó, nó được sản xuất với số lượng không thể tin nổi và được đưa ra mặt trận.
+
+Hơn 50 năm sau, penicillin vẫn là chất kháng sinh được sử dụng nhiều nhất thế giới. Đó là nhờ sự phát hiện tình cờ của nhà khoa học không thích dọn dẹp. Hơn 21 công ty hoá chất tham gia vào chương trình sản xuất cấp tốc penicillin trong suốt Chiến tranh thế giới II. Cho đến khi kết thúc cuộc chiến họ đã sản xuất 650 tỉ đơn vị mỗi tháng.
+
+Penicillin sát trùng bằng cách giết vi khuẩn và hạn chế sự sinh trưởng của chúng. Chất này không giết các phần tử trong trạng thái nghỉ mà chỉ tiêu diệt các phần tử đang sinh trưởng và sinh sản. Penicillin tiêu diệt nhiều loài vi khuẩn gây bệnh khác nhau như pneumococci, streptococci, gonococci, meningococci, clostridium và syphilis spirochete. Penicillin được sử dụng làm dược phẩm trị các căn bệnh chết người như viêm nội tâm mạc, nhiễm trùng máu, gas gangrene, lậu mủ, và sốt vàng da, giang mai, viêm loét lưỡi cấp...
+
+Penicillin có thể làm dị ứng như: phát ban, tiêu chảy. Một người đã dị ứng với một loại Penicillin thường sẽ không được dùng bất cứ loại Penicillin nào. Lượng penicillin làm thay đổi hàm lượng histamine trong cơ thể, gây ra chứng Aquagenic Urticaria(dị ứng với nước).

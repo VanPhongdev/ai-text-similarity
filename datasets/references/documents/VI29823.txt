@@ -1,0 +1,23 @@
+Website, còn gọi là trang web hoặc trang mạng, và nội dung liên quan được xác định bằng một tên miền chung và được xuất bản trên ít nhất một máy chủ web. Các ví dụ đáng chú ý là các website wikipedia.org, google.com và amazon.com.
+
+Tất cả các trang web có thể truy cập công khai đều tạo thành World Wide Web. Cũng có những trang web riêng tư chỉ có thể được truy cập trên mạng riêng, chẳng hạn như trang web nội bộ của công ty dành cho nhân viên của công ty.
+
+Các trang web thường dành riêng cho một chủ đề hoặc mục đích cụ thể, chẳng hạn như tin tức, giáo dục, thương mại, giải trí hoặc mạng xã hội. Siêu liên kết giữa các trang web hướng dẫn điều hướng của trang web, thường bắt đầu với trang chủ.
+
+Người dùng có thể truy cập các trang web trên nhiều loại thiết bị, bao gồm máy tính để bàn, máy tính xách tay, máy tính bảng và điện thoại thông minh. Ứng dụng được sử dụng trên các thiết bị này được gọi là trình duyệt web.
+
+Các trang web có thể được sử dụng theo nhiều kiểu khác nhau: trang web cá nhân, trang web công ty cho công ty, trang web chính phủ, trang web tổ chức,... Các trang web có thể là sản phẩm của một cá nhân, một doanh nghiệp hoặc tổ chức khác và thường dành riêng cho một chủ đề hoặc mục đích cụ thể. Bất kỳ trang web nào cũng có thể chứa một siêu liên kết đến bất kỳ trang web nào khác, do đó, sự phân biệt giữa các trang web riêng lẻ, theo nhận thức của người dùng, có thể không rõ ràng.
+
+Một số trang web yêu cầu người dùng đăng nhập hoặc đăng ký để truy cập nội dung. Ví dụ về các trang web đăng ký bao gồm nhiều trang web kinh doanh, trang web tin tức, trang web tạp chí học thuật, trang web trò chơi, trang web chia sẻ tập tin, bảng tin, email dựa trên web, trang web mạng xã hội, trang web cung cấp dữ liệu thị trường chứng khoán theo thời gian thực, cũng như các trang web cung cấp nhiều dịch vụ khác.
+
+Các trang web tĩnh vẫn có thể sử dụng Server Side Includes (SSI) như một tiện ích chỉnh sửa, chẳng hạn như chia sẻ một thanh menu chung trên nhiều trang. Vì hành vi của trang web đối với người đọc vẫn là tĩnh nên đây không được coi là trang web động.
+
+Một trang web có thể hiển thị trạng thái hiện tại của cuộc đối thoại giữa những người dùng, theo dõi tình hình thay đổi hoặc cung cấp thông tin theo một cách nào đó được cá nhân hóa theo yêu cầu của từng người dùng. Ví dụ: khi trang đầu của một trang tin tức được yêu cầu, mã chạy trên máy chủ web có thể kết hợp các đoạn HTML được lưu trữ với các tin bài được truy xuất từ cơ sở dữ liệu hoặc một trang web khác qua RSS để tạo ra một trang bao gồm thông tin mới nhất. Các trang web động có thể tương tác bằng cách sử dụng các biểu mẫu HTML, lưu trữ và đọc lại cookie của trình duyệt hoặc bằng cách tạo một loạt các trang phản ánh lịch sử các lần nhấp trước đó. Một ví dụ khác về nội dung động là khi một trang web bán lẻ có cơ sở dữ liệu về các sản phẩm truyền thông cho phép người dùng nhập một yêu cầu tìm kiếm, ví dụ như đối với từ khóa Beatles. Đáp lại, nội dung của trang web sẽ thay đổi một cách tự nhiên như trước đây, và sau đó sẽ hiển thị danh sách các sản phẩm của Beatles như CD, DVD và sách. HTML động sử dụng mã JavaScript để hướng dẫn trình duyệt web cách sửa đổi nội dung trang một cách tương tác. Một cách khác để mô phỏng một loại trang web động nhất định trong khi tránh mất hiệu suất khi khởi chạy động cơ trên cơ sở mỗi người dùng hoặc mỗi kết nối là việc tự động tạo lại một loạt lớn các trang tĩnh theo định kỳ.
+
+Các trang web ban đầu chỉ có văn bản và ngay sau đó là hình ảnh. Các plug-in của trình duyệt web sau đó được sử dụng để thêm âm thanh, video và tương tác (chẳng hạn như cho một ứng dụng web phong phú phản ánh sự phức tạp của một ứng dụng máy tính để bàn như trình xử lý văn bản). Ví dụ về các trình cắm như vậy là Microsoft Silverlight, Adobe Flash, Adobe Shockwave và Applet được viết bằng Java. HTML 5 bao gồm các mục dành cho âm thanh và video không có plugin. JavaScript cũng được tích hợp vào hầu hết các trình duyệt web hiện đại và cho phép người tạo trang web gửi mã đến trình duyệt web để hướng dẫn nó cách tương tác sửa đổi nội dung trang và giao tiếp với máy chủ web nếu cần. Biểu diễn nội dung của trình duyệt được gọi là Document Object Model (DOM).
+
+WebGL (Web Graphics Library) là một API JavaScript hiện đại để hiển thị đồ họa 3D tương tác mà không cần sử dụng plug-in. Nó cho phép các nội dung tương tác như hình ảnh động 3D, hình ảnh trực quan và phần giải thích video cho người dùng được trình bày theo cách trực quan nhất.
+
+Đăng nội dung thú vị và bán quảng cáo theo ngữ cảnh thông qua bán hàng trực tiếp hoặc thông qua mạng quảng cáo.
+
+Freemium: nội dung cơ bản có sẵn miễn phí nhưng nội dung cao cấp yêu cầu thanh toán (ví dụ: trang web WordPress, nó là một nền tảng mã nguồn mở để xây dựng blog hoặc trang web.)

@@ -1,0 +1,15 @@
+Trong toán học, một hàm liên tục hay hàm số liên tục là một hàm số không có sự thay đổi đột ngột trong giá trị của nó, gọi là những điểm gián đoạn. Chính xác hơn, thay đổi rất ít đầu vào của hàm liên tục thì sự chênh lệch của đầu ra cũng nhỏ tùy ý. Một hàm số không liên tục còn gọi là hàm gián đoạn. Đến trước thế kỷ 19, các nhà toán học phần lớn sử dụng những khái niệm liên tục cảm tính, dẫn đến những nỗ lực chặt chẽ hóa nó như là định nghĩa epsilon–delta.
+
+Tính liên tục của hàm số là một khái niệm quan trọng trong tô pô học. Phần mở đầu của bài viết này tập trung vào trường hợp đặc biệt khi đầu vào và đầu ra của hàm số là những số thực. Một dạng mạnh hơn của tính liên tục là liên tục đều. Ngoài ra, bài viết này cũng có định nghĩa cho những trường hợp hàm số giữa hai không gian mêtric. Trong lý thuyết thứ tự, đặc biệt là lý thuyết miền, ta có khái niệm liên tục gọi là tính liên tục Scott.
+
+Định nghĩa chính thức và phân biệt giữa liên tục điểm và liên tục đều được đưa ra đầu tiên bởi Bolzano vào năm 1830 nhưng điều đó không được công bố mãi đến năm 1930. Eduard Heine công bố lần đầu tiên định nghĩa liên tục đều năm 1872, nhưng dựa trên những ý tưởng từ bài giảng của Peter Gustav Lejeune Dirichlet năm 1854.
+
+Một hàm số thực, ở đây nghĩa là hàm số từ tập số thực đến tập số thực, có thể được biểu diễn bằng đồ thị trong mặt phẳng tọa độ; một hàm số như thế là liên tục nếu, nói đại khái, đồ thị của nó là một đường cong duy nhất không bị đứt gãy chạy trên toàn tập số thực. Một định nghĩa chính xác hơn được đưa ở dưới.
+
+Hàm số liên tục tại mọi số thực. Theo nghĩa này, hai hàm số nêu trên không liên tục, còn các hàm đa thức, hàm sin, cosin, và hàm mũ đều liên tục.
+
+Sử dụng ký hiệu toán học, có vài cách để định nghĩa hàm liên tục theo một trong ba cách hiểu nói trên.
+
+Nếu là tập con bất kì của không gian tô pô sao cho cả và phần bù của trù mật trong sẽ không liên tục mọi nơi. Hàm này được nghiên cứu đầu tiên bởi Peter Gustav Lejeune Dirichlet.
+
+Nghiên cứu về không gian Tô pô, ta có nhiều khái niệm khác nhau về quan hệ giữa các không gian tô pô với nhau và giữa các không gian con của chúng. Ta muốn xem xét hàm đưa một không gian tô pô vào không gian tô pô khác, Tính liên tục của là một trong những khái niệm cốt lõi của không gian tô pô, được mô tả trực quan tính sinh động trong không gian hình học.

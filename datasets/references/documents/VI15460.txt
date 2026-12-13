@@ -1,0 +1,39 @@
+RAM (viết tắt của Random Access Memory) là một loại bộ nhớ khả biến cho phép truy xuất đọc-ghi ngẫu nhiên đến bất kỳ vị trí nào trong bộ nhớ dựa theo địa chỉ bộ nhớ. Thông tin lưu trên RAM chỉ là tạm thời, chúng sẽ mất đi khi mất nguồn điện cung cấp.
+
+RAM là bộ nhớ chính của máy tính và các hệ thống điều khiển, để lưu trữ các thông tin thay đổi đang sử dụng. Các hệ thống điều khiển còn sử dụng SRAM như làm một thiết bị lưu trữ thứ cấp (secondary storage). Khi cần thiết thì bố trí một pin nhỏ làm nguồn điện phụ để duy trì dữ liệu trong RAM. RAM có một đặc tính là thời gian thực hiện thao tác đọc hoặc ghi đối với mỗi ô nhớ là như nhau, cho dù đang ở bất kỳ vị trí nào trong bộ nhớ. Mỗi ô nhớ của RAM đều có một địa chỉ. Thông thường, mỗi ô nhớ là một byte (8 bit); tuy nhiên hệ thống lại có thể đọc ra hay ghi vào nhiều byte (2, 4, 8 byte) một lúc.
+
+RAM khác biệt với các thiết bị bộ nhớ tuần tự (sequential memory device) chẳng hạn như các băng từ, CD-RW, DVD-RW, ổ đĩa cứng, trong đó bắt buộc phải tìm đến sector và đọc/ghi cả khối dữ liệu ở đó để truy xuất. RAM là thuật ngữ phân biệt tương đối theo ý nghĩa sử dụng, với các chip nhớ truy xuất ngẫu nhiên là EEPROM (read-only memory) cấm hoặc hạn chế chiều ghi, và bộ nhớ flash được phép đọc/ghi.
+
+Chip RAM có mặt trên thị trường vào cuối những năm 1960, với sản phẩm DRAM là Intel 1103 công bố vào tháng 10 năm 1970.
+
+Vào năm 2007 cùng với sự ra đời của các hệ điều hành mới như Windows Vista, Mac OS X Leopard, người ta bắt đầu sản xuất thế hệ RAM tiếp theo của DDR2 là DDR3 với tốc độ rất nhanh và bộ nhớ lớn đồng thời tiết kiệm năng lượng hơn 30% so với thế hệ DDR2. Đây cũng là loại RAM được sử dụng rộng rãi, phổ biến trên Laptop hiện nay với bộ nhớ lớn lên đến 16GB/thanh. Tuy xuất hiện sớm nhưng mãi đến cuối năm 2009 thì DDR3 mới bắt đầu xuất hiện rộng rãi trên Laptop. Bên cạnh sự xuất hiện của DDR3 người ta còn thấy DDR3L. Đây là kết quả hợp tác của Kingston và Intel trong việc phát triển dòng bộ nhớ tiết kiệm điện năng. Chữ L ở đây có nghĩa là Low ám chỉ đây là loại RAM DDR3 nhưng sử dụng ít năng lượng hơn. Loại RAM này thường được sản xuất cho các thiết bị cụ thể vì chúng sử dụng điện thế 1,35V thay vì 1,5V như các loại RAM thông thường. Đây là loại RAM đặc biệt được thiết kế cho các hệ thống máy chủ, các trung tâm dữ liệu và trên một số dòng Laptop cao cấp nhằm tăng thời gian sử dụng pin.
+
+Khi RAM DDR3 vừa tròn 8 năm tuổi đời thì DDR4 cũng được ra mắt. Những thay đổi đáng chú ý nhất của DDR4 so với người tiền nhiệm DDR3 gồm: gia tăng số tuỳ chọn xung nhịp (clock) và chu kỳ (timing), giảm điện năng tiêu thụ (power saving) và giảm độ trễ (latency). Hiện tại, DDR3 đang được giới hạn chủ yếu ở 4 mức xung nhịp 1333, 1600 và 1866 MHz. Mức 2133 MHz đang là mức giới hạn xung nhịp về lý thuyết cho DDR3, trong khi các mức 800 MHz và 1066 MHz giờ đã không còn được tiếp tục sản xuất.
+
+Tháng 11 năm 2018, SK Hynix đã trình làng module DDR5 16GB đầu tiên trên thế giới, hứa hẹn về sự xuất hiện của loại DRAM đang trong quá trình nghiên cứu này.
+
+Dung lượng bộ nhớ: Tổng số byte của bộ nhớ (nếu tính theo byte) hoặc là tổng số bit trong bộ nhớ nếu tính theo bit.
+
+Thời gian thâm nhập: Thời gian từ lúc đưa ra địa chỉ của ô nhớ đến lúc đọc được nội dung của ô nhớ đó.
+
+Máy vi tính sử dụng RAM để lưu trữ mã chương trình và dữ liệu trong suốt quá trình thực thi. Đặc trưng tiêu biểu của RAM là có thể truy cập vào những vị trí khác nhau trong bộ nhớ và hoàn tất trong khoảng thời gian tương tự, ngược lại với một số kỹ thuật khác, đòi hỏi phải có một khoảng thời gian trì hoãn nhất định.
+
+RAM tĩnh - SRAM (Static Random Access Memory) được chế tạo theo công nghệ ECL (dùng trong CMOS và BiCMOS). Mỗi bit nhớ gồm có các cổng logic với 6 transistor MOS. SRAM là bộ nhớ nhanh, việc đọc không làm hủy nội dung của ô nhớ và thời gian thâm nhập bằng chu kỳ của bộ nhớ. Nhưng SRAM là một nơi lưu trữ các tập tin của CMOS dùng cho việc khởi động máy.
+
+RAM động - DRAM (Dynamic Random Access Memory) dùng kỹ thuật MOS. Mỗi bit nhớ gồm một transistor và một tụ điện. Việc ghi nhớ dữ liệu dựa vào việc duy trì điện tích nạp vào tụ điện và như vậy việc đọc một bit nhớ làm nội dung bit này bị hủy. Do vậy sau mỗi lần đọc một ô nhớ, bộ phận điều khiển bộ nhớ phải viết lại nội dung ô nhớ đó. Chu kỳ bộ nhớ cũng theo đó mà ít nhất là gấp đôi thời gian thâm nhập ô nhớ.
+
+Việc lưu giữ thông tin trong bit nhớ chỉ là tạm thời vì tụ điện sẽ phóng hết điện tích đã nạp và như vậy phải làm tươi bộ nhớ sau khoảng thời gian 2μs. Việc làm tươi được thực hiện với tất cả các ô nhớ trong bộ nhớ. Công việc này được thực hiện tự động bởi một vi mạch bộ nhớ.
+
+LPDDR (Low Power Double Data Rate SDRAM), là loại DRAM có điện năng thấp. Được đóng gói dưới dạng BGA (chân bi), loại DRAM này thường được sử dụng trên các loại điện thoại thông minh, máy tính bảng, laptop siêu mỏng...
+
+Dung lượng RAM được tính bằng MB và GB, thông thường RAM được thiết kế với các dung lượng 256mb,512 mb,1gb,2gb,3gb,4gb,8gb...
+
+Dung lượng của RAM càng lớn càng tốt cho hệ thống, tuy nhiên không phải tất cả các hệ thống phần cứng và hệ điều hành đều hỗ trợ các loại RAM có dung lượng lớn, một số hệ thống phần cứng của máy tính cá nhân chỉ hỗ trợ đến tối đa 4 GB và một số hệ điều hành (như phiên bản 32 bit của Windows XP) chỉ hỗ trợ đến 32 GB.
+
+Trước đây, các loại RAM được các hãng sản xuất thiết kế cắm các chip nhớ trên bo mạch chủ thông qua các đế cắm (có dạng DIP theo hình minh hoạ trên), điều này thường không thuận tiện cho sự nâng cấp hệ thống. Cùng với sự phát triển chung của công nghệ máy tính, các RAM được thiết kế thành các module như SIMM, DIMM (như hình minh hoạ trên) để thuận tiện cho thiết kế và nâng cấp hệ thống máy tính.
+
+SO-DIMM: (Small Outline Dual In-line Memory Module): Thường sử dụng trong các máy tính xách tay.
+
+Không phải các RAM khác nhau đều sử dụng được trên tất cả các bo mạch chủ. Mỗi loại bo mạch chủ lại sử dụng với một loại RAM khác nhau tuỳ thuộc vào chipset của bo mạch chủ.Đó là các bo mạch chủ sử dụng CPU Intel (trước đời Core i) bởi vì trong chipset đó có tích hợp điều khiển bộ nhớ(memory controller). Còn đối hệ thống sử dụng CPU AMD thì việc quản lý bộ nhớ Ram phụ thuộc vào chính CPU. Bởi trong CPU AMD tích hợp điều khiển bộ nhớ (trình điều khiển bộ nhớ) trong chính CPU.
+
+Đặc biệt sau này trình điều khiển bộ nhớ đã được tích hợp trong hệ thống Core i của Intel.

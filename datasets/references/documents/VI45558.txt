@@ -1,0 +1,35 @@
+µTorrent là một phần mềm dùng để download file (tải file qua mạng chia sẻ ngang hàng P2P), còn gọi là một trình khách BitTorrent, miễn phí(viết là uTorrent). µTorrent (hiện tại) chạy trên hệ điều hành Windows và Mac (Leopard 10.5). Kích thước của toàn bộ chương trình µTorrent phiên bản 1.5 đo được vào tháng 3 năm 2006 chỉ có 154,44KB. µTorrent có kích thước nhỏ gọn như vậy nhờ nó sử dụng phương thức nén tệp thực thi và khi chương trình được khởi động nó lại tự giải nén để hoạt động. µTorrent được thiết kế nhằm mục đích sử dụng tối thiểu tài nguyên hệ thống, nhưng có đầy đủ các tính năng của trình khách BitTorrent. Do rất khó đánh ký tự Hy Lạp µ trên bàn phím thông thường, nên tên chương trình µTorrent có thể được viết là uTorrent. µTorrent được viết bằng ngôn ngữ lập trình C++.
+
+Mặc dù có kích thước rất nhỏ và chiếm rất ít tài nguyên hệ thống nhưng µTorrent lại có rất nhiều tính năng mạnh mẽ như các trình khách BitTorrent có kích thước lớn hơn, ví dụ trình khách Azureus, BitComet và BitTornado. Toàn bộ chương trình µTorrent khi chạy chỉ chiếm không quá 6 MB bộ nhớ hệ thống và µTorrent yêu cầu tốc độ CPU rất thấp, nó hoạt động được trên cả các máy tính thế hệ 486. Đối với người sử dụng các hệ điều hành Windows 95/98/ME, do µTorrent đã hỗ trợ sẵn Unicode nên người dùng không cần phải cài đặt thêm Microsoft Layer for Unicode.
+
+Có nhiều quả trứng phục sinh —một tính năng ẩn và phải qua một số thao tác đặc biệt mới mở được tính năng này)— ví dụ trò chơi xếp gạch.
+
+µTorrent không cần phải cài đặt, nó chỉ cần một tệp duy nhất để khởi động chương trình, kích thước của tệp này rất nhỏ, chỉ có 170 KB (đối với phiên bản 1.6). µTorrent có kích thước nhỏ như vậy là do nó tránh dùng các thư viện nặng nề, đặc biệt là các thư viện chuẩn của C++ và luồng, tác giả đã tự viết mã thay thế cho chức năng tương ứng của các thư viện này. Chương trình thực thi µTorrent được nén lại bằng chương trình PECompact2.
+
+Bất mãn vì các phần mềm ngày càng có xu hướng chiếm nhiều tài nguyên hệ thống, Serge Paquet gợi ý Ludvig Strigeus nên phát triển một trình khách BitTorrent có kích thước nhỏ, chiếm ít tài nguyên hệ thống mà hiệu quả. Strigeus bắt đầu thiết kế phần mềm dựa trên sự gợi ý này, vào thời gian đó bản thiết kế trình khách BitTorrent của Strigeus chưa bao gồm nhiều tính năng. Sau khi đã thiết kế xong chương trình, trong vòng một năm kể từ mùa thu năm 2004, Strigeus dành hết thời gian rỗi ngoài giờ làm việc để lập trình µTorrent. Ngày 18 tháng 9 năm 2005 phiên bản 1.1 beta đầu tiên được phát hành công khai.
+
+Sự ra đời của µTorrent đã làm nảy ra cuộc tranh luận gay gắt giữa cộng đồng người sử dụng mạng đồng đẳng, ngay cả đối với những người không ưa tranh luận cũng tham gia. Cộng đồng người dùng nghi ngờ tính phi lợi nhuận của trình khách µTorrent và cho rằng việc gạt bỏ lợi nhuận, không thu phí của phần mềm là một điều hoang tưởng. Hiện nay cộng đồng người dùng vẫn tiếp tục xác định mục đích của phần mềm.
+
+Những người chỉ trích µTorrent lập luận rằng việc mã nguồn của phần mềm đóng nên không thể xác định được phần mềm có chứa mã gián điệp hay không. Người phát triển µTorrent phủ nhận việc chương trình có chứa mã gián điệp, và khẳng định rằng đến nay vẫn chưa có bất kỳ một chứng cứ nào chứng minh µTorrent theo dõi hoạt động của người dùng. Việc tìm chứng cứ là có thể thực hiện được —người dùng bình thường khó thực hiện được—bằng các công cụ giám sát cách thức hoạt động của chương trình mà không cần mã nguồn, các công ty diệt virus thực hiện phương thức tìm và diệt virus, trojans, rootkit và worms bằng cách quan sát và phân tích cách thức hoạt động của các chương trình.
+
+Không có bất kỳ một phương thức tập hợp thông tin nào trong phần mềm µTorrent. Việc hiển thị một khung trong cửa sổ trình duyệt chỉ nhằm mục đích quảng cáo cho một từ khóa nhất định (ví dụ khi tìm kiếm từ sex, công cụ tìm kiếm sẽ cố gắng tìm từ liên quan như porn, để tập hợp thông tin cần thiết cho người dùng muốn tìm kiếm). Các trường hợp khác công cụ tìm kiếm sẽ thực hiện việc tìm kiếm bình thường, không có bất kỳ một thông tin nào của người dùng được tập hợp và lưu trữ cả.
+
+Tính năng tìm kiếm từ liên quan chỉ sử dụng cho máy chủ tên miền chứ không sử dụng trong phiên bản trình khách. Vì vậy trong các phiên bản sắp tới tính năng này có thể sẽ bị loại bỏ nếu nhiều người phản đối. Tuy nhiên tính năng này vẫn có thể được sử dụng trong tương lai để cung cấp tính năng tìm kiếm tất cả các trang web cung cấp tệp torrent cùng lúc.
+
+Dự đoán của Firon đã đúng, trong phiên bản mới nhất của µTorrent không có quảng cáo nhưng tính năng tìm kiếm kết hợp tất cả các trang web (có cung cấp tệp torrent) sẽ hiển thị một khung quảng cáo (phía máy chủ) khi nó được sử dụng, nhưng trong bản thân chương trình sẽ không có quảng cáo.
+
+Firon đồng thời còn dự đoán rằng trong các phiên bản tới Ludde sẽ thêm một lựa chọn cho phép bỏ qua hoàn toàn đổi hướng từ trang nanotorrent.com.
+
+Giờ đây Ludde thực sự muốn đặt quảng cáo cho công cụ tìm kiếm, nhưng lại không muốn có quảng cáo/adware/spyware trong trình khách của mình (ngay cả đặt quảng cáo/adware/spyware trong trình khách thông qua hãng thứ 3), và Ludde muốn có một cách tắt quảng cáo với bất cứ lý do gì, cho phép người dùng thực hiện tìm kiếm mà không cần đi qua trang nanotorrent, không bắt buộc người dùng xem quảng cáo ở trang này.
+
+Ludde sẽ đặt nhiều quảng cáo hơn, hoặc bất cứ thứ gì tương tự như vậy, quảng cáo chứa trong trang tìm kiếm là một xu hướng cho thấy điều gì sẽ xảy ra trong tương lai.
+
+µTorrent phiên bản số 463 cho phép người dùng lựa chọn bỏ qua quảng cáo trong thiết lập nâng cao.
+
+µTorrent phiên bản 1.3 trở về trước sẽ hiển thị một tấm thiệp chúc mừng giáng sinh khi chương trình được chạy vào ngày giáng sinh.
+
+Mở menu Help -> About … nhắp chuột vào logo sẽ chơi một âm thanh tổng hợp (synthesizer'') tương tự âm thanh logo THX Deep Note.
+
+Trong cửa sổ About (thuộc menu trợ giúp) nhấn phím T sẽ thấy trò chơi xếp gạch Tetris, (chỉ hiển thị kể từ phiên bản 1.4.2 build 432). Nhấn phím P để dừng tạm thời trò chơi (trong phiên bản 1.5.1 beta), nếu nhấn P trước khi chơi sẽ tạm dừng trò chơi tại trạng thái bắt đầu.
+
+Vào ngày 7 tháng 10 năm 2006, µTorrent đã được mua lại bởi tập đoàn BitTorrent, Inc. nó đã được thông báo trên diễn đàn.µTorrent sẽ vẫn tiếp tục có trang web của riêng nó và cộng đồng cho đến bây giờ, và mã của µTorrent sẽ vẫn là mã đóng. Ludvig Strigeus, tác giả của µTorrent, sẽ phục vụ tư vấn kỹ thuật, nhưng BitTorrent, Inc. sẽ làm hầu như các công việc phát triển.

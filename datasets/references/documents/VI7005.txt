@@ -1,0 +1,39 @@
+Trong toán học, một tập hợp là một bộ các phần tử. Các phần tử tạo nên một tập hợp có thể là bất kỳ loại đối tượng toán học nào: số, ký hiệu, điểm trong không gian, đường thẳng, các hình dạng hình học khác, các biến hoặc thậm chí các tập hợp khác. Tập hợp không có phần tử nào là tập hợp rỗng; một tập hợp với một phần tử duy nhất là một đơn điểm. Một tập hợp có thể có một số phần tử hữu hạn hoặc là một tập hợp vô hạn. Hai tập hợp bằng nhau khi và chỉ khi chúng có chính xác các phần tử giống nhau.
+
+Tập hợp có mặt khắp nơi trong toán học hiện đại. Thật vậy, lý thuyết tập hợp, cụ thể hơn là lý thuyết tập hợp Zermelo-Fraenkel, đã là phương pháp tiêu chuẩn để cung cấp nền tảng chặt chẽ cho tất cả các phân nhánh của toán học kể từ nửa đầu thế kỷ 20.
+
+Khái niệm tập hợp xuất hiện trong toán học vào cuối thế kỷ 19. Từ tập hợp trong tiếng Đức, Menge, được Bernard Bolzano đặt ra trong tác phẩm Paradoxes of the Infinite.
+
+Lý thuyết tập hợp ngây thơ định nghĩa một tập hợp là bất kỳ tập hợp được xác định rõ ràng của các phần tử riêng biệt, nhưng các vấn đề nảy sinh từ sự mơ hồ của thuật ngữ được xác định rõ ràng.
+
+Trong những nỗ lực tiếp theo để giải quyết những nghịch lý này kể từ thời điểm hình thành lý thuyết tập hợp sơ khai ban đầu, các tính chất của tập hợp đã được xác định bởi các tiên đề. Thuyết tập hợp tiên đề lấy khái niệm tập hợp làm khái niệm sơ khai. Mục đích của tiên đề là cung cấp một khuôn khổ cơ bản để từ đó suy ra tính đúng hay sai của các mệnh đề toán học cụ thể (phát biểu) về tập hợp, sử dụng logic bậc nhất. Tuy nhiên, theo các định lý về tính không đầy đủ của Gödel, không thể sử dụng logic bậc nhất để chứng minh bất kỳ lý thuyết tập tiên đề cụ thể nào mà không có nghịch lý.
+
+Trong một tập hợp, tất cả những gì quan trọng là liệu mỗi phần tử có nằm trong đó hay không, vì vậy thứ tự của các phần tử trong ký hiệu danh sách là không liên quan (ngược lại, trong một chuỗi, một bộ hoặc một hoán vị của một tập hợp, thứ tự của các phần tử là quan trọng).
+
+Tập hợp rỗng là tập hợp duy nhất không có phần tử nào. Nó được ký hiệu là hoặc hoặc hoặc (hoặc ).
+
+Nếu A là tập con của B mà A không bằng B thì A được gọi là tập con thực sự của B. Điều này có thể được viết A ⊊ B. Tương tự như vậy, B ⊋ A có nghĩa là B là một tập hợp chứa thực sự của A, tức là B chứa A, và không bằng A.
+
+Cặp toán tử thứ ba ⊂ và ⊃ được các tác giả khác nhau sử dụng khác nhau: một số tác giả sử dụng A ⊂ B và B ⊃ A có nghĩa là A là bất kỳ tập con nào của B (và không nhất thiết phải là tập hợp con thực sự), trong khi những người khác chỉ viết A ⊂ B và B ⊃ A khi mà A là một tập hợp con thực sự của B.
+
+Có những tập hợp có tầm quan trọng toán học, mà các nhà toán học đề cập đến thường xuyên, đến nỗi chúng có được những cái tên đặc biệt và các quy ước ký hiệu để xác định chúng.
+
+Mỗi tập hợp số trên có vô số phần tử. Mỗi tập hợp là một tập hợp con của các tập hợp được liệt kê bên dưới nó.
+
+Tập hợp các số dương hoặc âm đôi khi được biểu thị bằng dấu cộng và dấu trừ tương ứng. Ví dụ, biểu thị tập hợp các số hữu tỉ dương.
+
+Phát biểu: giao hoặc hợp của một tập hợp với chính nó cho kết quả là chính nó. Mặt khác, hợp của một tập với phần bù của nó cũng là chính nó nhưng giao của một tập với phần bù của nó lại là một tập rỗng.
+
+Một tập hợp mới có thể được xây dựng bằng cách liên kết mọi phần tử của một tập hợp với mọi phần tử của một tập hợp khác. Tích Descartes của hai tập A và B, ký hiệu là A × B, là tập hợp của tất cả các cặp có thứ tự (a, b) sao cho a là phần tử của A và b là phần tử của B.
+
+Khái quát hoá khái niệm số lượng phần tử của các tập hợp hữu hạn là khái niệm lực lượng của tập hợp (Cardinality).
+
+Hai tập hợp được gọi là có cùng lực lượng nếu có một song ánh giữa chúng. Các tập hợp hữu hạn có cùng lực lượng khi và chỉ khi chúng có cùng số phần tử theo nghĩa thông thường.
+
+Tập hợp có mặt khắp nơi trong toán học hiện đại. Ví dụ, các cấu trúc trong đại số trừu tượng, chẳng hạn như nhóm, trường và vòng, là các tập hợp được đóng dưới một hoặc nhiều phép toán.
+
+Ta đã thấy là lực lượng đếm được nhỏ hơn lực lượng Continuum. Tuy nhiên, có hay không một tập hợp có lực lượng lớn hơn lực lượng đếm được và nhỏ hơn lực lượng continuum lại là một vấn đề khác, Cantor giả thiết rằng không có điều đó (giả thiết continuum - tiếng Anh: continuum hypothesis).
+
+Cantor phát biểu giả thuyết Continuum năm 1878, và năm 1900 nó là bài toán đầu tiên trong 23 bài toán Hilbert đưa ra. Kết luận cuối cùng là giả thuyết này độc lập với ZFC, tức là ta có thể khẳng định hay phủ định giả thuyết Continuum, và thêm nó vào như một tiên đề độc lập với ZFC, theo nghĩa nếu ZFC nhất quán thì lý thuyết mới cũng nhất quán. Sự độc lập này được chứng minh năm 1963 bởi Paul Cohen, dựa trên những công trình năm 1940 của Kurt Gödel. Cohen được trao giải thưởng Fields năm 1966 cho chứng minh này.
+
+Tiên đề chọn, định lý bất toàn Godel và giả thuyết Continuum là vài trong số những khẳng định đầu tiên được chứng minh là độc lập với ZF. Sau này, nhiều khẳng định khác trong giải tích, tô-pô và lý thuyết độ đo cũng được chứng minh là độc lập với ZF.

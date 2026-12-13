@@ -1,6 +1,10 @@
 """Authorized business operations for the reference-document corpus."""
 
 import hashlib
+
+from plagiarism_checker.matching.profiles import enabled, H0, IndexUnavailable
+from plagiarism_checker.matching.passage_cache import cached, materialize
+from plagiarism_checker.repositories.passage_repository import active_documents
 from pathlib import Path
 
 from plagiarism_checker.repositories import reference_repository as repository
@@ -88,6 +92,32 @@ def _embedding_blobs(texts: list[str], embedder=None) -> list[bytes]:
         raise ReferenceServiceError("Không thể tạo embedding hợp lệ cho tài liệu.") from error
 
 
+def _prepare_version(text: str, embedder=None) -> bytes | None:
+    if not enabled():
+        return _embedding_blobs([text], embedder)[0]
+    try:
+        materialize(text, H0)
+    except Exception as exc:
+        raise IndexUnavailable("Không thể lập chỉ mục E5 cho phiên bản này.") from exc
+    return None
+
+
+def _derived_status() -> tuple[int, int, list[dict]]:
+    documents = active_documents()
+    pending = []
+    vectors = 0
+    for doc in documents:
+        text = normalize_text(doc.text)
+        item = cached(text, H0)
+        if item is None:
+            pending.append(dict(ma_doan=doc.parents[0][0], ma_tai_lieu=doc.document_id,
+                                tieu_de=doc.title.removeprefix("manual:"), thu_tu_doan=0,
+                                noi_dung_chuan_hoa=text))
+        else:
+            vectors += len(item[1])
+    return len(documents), vectors, pending
+
+
 def _hash(normalized_text: str) -> str:
     return hashlib.sha256(normalized_text.encode("utf-8")).hexdigest()
 
@@ -118,7 +148,7 @@ def add_reference_document(
     if source_type not in ("manual", "upload"):
         raise ReferenceServiceError("Loại nguồn tài liệu không hợp lệ.")
     original, normalized = _validate_content(content)
-    embedding_blob = _embedding_blobs([normalized], embedder)[0]
+    embedding_blob = _prepare_version(normalized, embedder)
     result = repository.add_reference_document(
         # CSV uses document titles as stable `dataset:<id>` keys. Keep manual
         # identifiers in their own namespace so future CSV syncs cannot attach
@@ -201,6 +231,8 @@ def import_reference_batch(preview, acting_user_id: int, *, active: bool = True,
 
 def list_pending_embeddings(acting_user_id: int) -> list[dict]:
     _require_admin(acting_user_id)
+    if enabled():
+        return _derived_status()[2]
     return list_pending_reference_segments()
 
 
@@ -212,16 +244,20 @@ def sync_pending_embeddings(acting_user_id: int, segment_ids, *, progress=None, 
     ]
     if not pending:
         return []
-    matcher = SentenceBertMatcher() if embedder is None else embedder
+    matcher = SentenceBertMatcher() if embedder is None and not enabled() else embedder
     results = []
     for index, segment in enumerate(pending, start=1):
         segment_id = segment["ma_doan"]
         result = {key: segment[key] for key in ("ma_doan", "ma_tai_lieu", "tieu_de")}
         try:
-            embeddings = matcher.encode([segment["noi_dung_chuan_hoa"]])
-            if len(embeddings) != 1:
-                raise ReferenceServiceError("Model trả về số embedding không khớp.")
-            saved = save_reference_embedding(segment_id, embeddings[0], only_if_pending=True)
+            if enabled():
+                materialize(segment["noi_dung_chuan_hoa"], H0)
+                saved = True
+            else:
+                embeddings = matcher.encode([segment["noi_dung_chuan_hoa"]])
+                if len(embeddings) != 1:
+                    raise ReferenceServiceError("Model trả về số embedding không khớp.")
+                saved = save_reference_embedding(segment_id, embeddings[0], only_if_pending=True)
         except Exception as error:
             result.update(status="Lỗi đồng bộ", message=str(error))
         else:
@@ -269,7 +305,7 @@ def create_reference_version(
     if source_type not in ("manual", "upload"):
         raise ReferenceServiceError("Loại nguồn phiên bản không hợp lệ.")
     original, normalized = _validate_content(content)
-    embedding_blob = _embedding_blobs([normalized], embedder)[0]
+    embedding_blob = _prepare_version(normalized, embedder)
     return repository.create_reference_version(
         document_id=document_id,
         original_text=original,
@@ -292,6 +328,18 @@ def activate_reference_document(document_id: int, acting_user_id: int, embedder=
         document_id = int(document_id)
     except (TypeError, ValueError) as error:
         raise ReferenceServiceError("Mã tài liệu không hợp lệ.") from error
+    if enabled():
+        detail = repository.get_reference_document_detail(document_id)
+        if not detail:
+            raise repository.ReferenceDocumentNotFound(f"Không tìm thấy tài liệu #{document_id}.")
+        version = detail["latest_version"]
+        if not version or not version["is_valid"]:
+            raise repository.ReferenceDocumentStateError("Phiên bản mới nhất chưa hợp lệ.")
+        _prepare_version(normalize_text(version["van_ban_goc"]))
+        return repository.activate_reference_document(
+            document_id, version["ma_phien_ban_tai_lieu"], {}, H0.model, H0.revision,
+            H0.dimension, derived_index=True,
+        )
     state = repository.get_latest_version_embedding_state(
         document_id, MODEL_NAME, MODEL_REVISION, EMBEDDING_DIMENSION
     )
@@ -368,29 +416,44 @@ def get_reference_document_detail(document_id: int, acting_user_id: int) -> dict
     detail = repository.get_reference_document_detail(document_id)
     if detail and detail["tieu_de"].startswith("manual:"):
         detail["tieu_de"] = detail["tieu_de"][len("manual:"):]
+    if enabled() and detail:
+        for version in detail["versions"]:
+            ready = cached(normalize_text(version["van_ban_goc"]), H0) is not None
+            for segment in version["segments"]:
+                segment["has_vector"] = ready
     return detail
 
 
 def get_warehouse_overview_stats(acting_user_id: int) -> dict:
     _require_admin(acting_user_id)
-    return repository.get_warehouse_overview_stats(
+    stats = repository.get_warehouse_overview_stats(
         MODEL_NAME, MODEL_REVISION, EMBEDDING_DIMENSION
     )
+    if enabled():
+        stats["indexed_active_segments"] = _derived_status()[1]
+    return stats
 
 
 def get_warehouse_chart_data(acting_user_id: int) -> dict:
     _require_admin(acting_user_id)
-    return repository.get_warehouse_chart_data(
+    charts = repository.get_warehouse_chart_data(
         MODEL_NAME, MODEL_REVISION, EMBEDDING_DIMENSION, VECTOR_FORMAT
     )
+    if enabled():
+        count, _, pending = _derived_status()
+        charts.update(required=count, ready=count - len(pending))
+    return charts
 
 
 def get_warehouse_overview(acting_user_id: int) -> dict:
     _require_admin(acting_user_id)
-    return {
-        "stats": repository.get_warehouse_overview_stats(MODEL_NAME, MODEL_REVISION, EMBEDDING_DIMENSION),
-        **repository.get_warehouse_chart_data(MODEL_NAME, MODEL_REVISION, EMBEDDING_DIMENSION, VECTOR_FORMAT),
-    }
+    stats = repository.get_warehouse_overview_stats(MODEL_NAME, MODEL_REVISION, EMBEDDING_DIMENSION)
+    charts = repository.get_warehouse_chart_data(MODEL_NAME, MODEL_REVISION, EMBEDDING_DIMENSION, VECTOR_FORMAT)
+    if enabled():
+        count, vectors, pending = _derived_status()
+        charts.update(required=count, ready=count - len(pending))
+        stats.update(indexed_active_segments=vectors, derived_index=1)
+    return {"stats": stats, **charts}
 
 
 def create_reference_document(

@@ -1,0 +1,67 @@
+Avast Antivirus là tên một phần mềm diệt virus miễn phí, được phát triển bởi hãng phần mềm Avast Software ở Praha, Cộng hoà Séc. Đây là một trong những phần mềm diệt virus tốt nhất thế giới. Chương trình được phát hành lần đầu tiên vào năm 1988.
+
+Công ty phát triển phần mềm Avast Antivirus, Avast Software (trước đây gọi là ALWIL Software), có trụ sở tại Prague, Cộng hòa Séc, có văn phòng tại Linz (Áo), Friedrichshafen (Đức), Redwood (California), Moskva (Nga),...
+
+Avast cạnh tranh trong ngành công nghiệp phần mềm diệt virus cùng với Avira, F-Secure, Kaspersky, McAfee, Panda Security, Sophos, Bitdefender,...
+
+Phần mềm này đã nhận được giải thưởng từ Virus Bulletin vì đã phát hiện gần 100% các loại virus, và cũng giành được giải thưởng phần mềm giúp máy tính an toàn.
+
+Tính đến năm 2017, Avast là nhà cung cấp phần mềm chống virus phổ biến nhất trên thị trường và có thị phần lớn nhất trên thị trường ứng dụng chống virus.
+
+Avast có các sản phẩm như: Avast Free Antivirus, Avast Internet Security, Avast Professional Edition, Avast Pro Antivirus, Avast Windows Home Server Edition, Avast Free Mobile Security, Avast File Server Security, Avast Business Protection, Avast Email Server Security, Avast Business Protection Plus,...
+
+Các sản phẩm Avast dùng cho gia đình thường có các chức năng bảo vệ như: diệt virus, mã độc, chương trình nguy hiểm.
+
+File System Shield - bảo vệ thời gian thực chống lại virus và các mối đe dọa phần mềm độc hại khác. Quét các tập tin khi họ chạy trên máy tính của bạn để ngăn chặn virus.
+
+Web Shield - bảo vệ khỏi virus khi duyệt web. Phiên bản 4.8 cũng cho phép chặn các URL. Quét URL để phát hiện virus và hủy bỏ kết nối đên trang web nếu tìm thấy virus.
+
+Script Shield - Quét các trang web đẻ tìm các script độc hại, và vô hiệu hóa chúng lây nhiễm máy tính của bạn.
+
+Tự bảo vệ - Ngăn chặn phần mềm độc hại chấm dứt quy trình Avast và gây tổn hại đến tập tin của Avast.
+
+Tự động cập nhật - thông tin cập nhật của phần mềm và cơ sở dữ liệu virus được sử dụng để xác định các mối đe dọa tiềm năng - được cập nhật thường xuyên và tự động.
+
+Quét lúc khởi động - Người dùng có thể sắp xếp thời gian quét các tập tin trong quá trình khởi động máy tính.
+
+FileRep - Tính năng cho phép xác định mối đe dọa nhanh hơn bằng cách phân loại các tập tin nguy hiểm tiềm tàng từ các tập tin an toàn được biết đến.
+
+Hỗ trợ từ xa - Một người dùng có thể kết nối với máy tính của một người khác, cho phép giúp đỡ bạn khi gặp vấn đề về máy tính.
+
+Năm 2006, Avast Antivirus giành độc giả Tạp chí SC của giải thưởng ủy thác chống virus tốt nhất.
+
+Tháng 4 năm 2010, Avast Server Edition đã giành giải thưởng Sự lựa chọn của độc giả từ WindowSecurity.com.
+
+Tháng 3 năm 2013, AV-Test.org xem xét và xác nhận Avast Free Antivirus 7.0 cho Windows 8 (RTM, 64 bit).
+
+Tháng 11 năm 2013, AVAST Software đã được chọn là nhà tuyển dụng tốt nhất của năm 2013, trong danh mục của công ty có quy mô lớn.
+
+1988 - Pavel Baudiš, một nhà nghiên cứu tại Viện Nghiên cứu Khoa học máy tính Prague, đã gặp phải mẫu virus Vienna và do bị hấp dẫn bởi nó, ông đã viết một chương trình có thể loại bỏ virus Vienna. Sau đó ông đã cho đồng nghiệp Eduard Kucera xem, và cùng nhau, họ bắt đầu công ty ALWIL Software, và phát hành phiên bản Avast đầu tiên. Do luật pháp, tại thời điểm đó họ đã không thể tạo một công ty.
+
+1991 - Pavel Baudiš và Eduard Kucera đã thoát khỏi các khó khăn từ chế độ cũ để thành lập công ty ALWIL Software.
+
+1995 - Ondrej Vlček (hiện tại là CTO của Avast Software) tham gia ALWIL Software trong khi hoàn thành chương trình đại học. Ông đã viết ra chương trình chống virus đầu tiên cho Windows 95.
+
+1996 - Avast Antivirus là một trong ba chương trình chống virus đầu tiên trên thế giới giành chiến thắng giải thưởng VB100 của Virus Bulletin trong tất cả các thử nghiệm.
+
+2001 - Đồng sáng lập Eduard Kucera thực hiện một chiến lược phát triển cộng đồng người sử dụng dựa trên nguyên tắc rằng tất cả người dùng máy tính đáng được bảo vệ khỏi các mối nguy hại, và an toàn máy tính không phải là thứ không thể mua được. Do đó, vào ngày 1 tháng 6, ALWIL Software đưa ra một giải pháp chống virus miễn phí cho gia đình (phi thương mại). 6 tháng sau (tháng 1 năm 2002), Avast antivirus Home Edition được phát hành miễn phí.
+
+2003 -Avast phát triển cơ sở người dùng tạo ra nhu cầu cung cấp các giải pháp trả tiền cho những tính năng hiệu quả hơn. ALWIL Software giới thiệu sản phẩm mới bao gồm Avast Antivirus & Recovery Tool CD và Avast 4 Home Edition miễn phí (dưới sự giám sát R & D của Ondrej Vlček).
+
+2004 - Chỉ 30 tháng sau khi phát hành phiên bản Avast Free Antivirus, nó đã đạt đến một triệu người dùng. Con số này đã bắt đầu khẳng định được sự thành công và tầm nhìn của công ty. ALWIL cũng thành lập một kênh đại lý bán lẻ quốc tế cho các giải pháp bảo mật trả tiền. Công ty cũng giới thiệu sản phẩm mới bao gồm Avast Phiên bản Linux, Avast 4.5 Home Professional, Avast Network Manager, và Avast BART CD 2.0.
+
+2005 - Như một cách để Avast tiếp cận người dùng mới tại một thời điểm khi internet không có sự thâm nhập cao như vậy, ALWIL đã bắt đầu hợp tác với SanDisk. Nhờ vào sự hợp tác này, Avast nội địa hóa ngôn ngữ cần thiết cho tất cả các thị trường SanDisk. Như vậy, ALWIL thuê những người đầu tiên thực hiện nội địa và hỗ trợ trong nhà, đó là bước đầu tiên hướng tới Avast hỗ trợ một loạt các ngôn ngữ. Giới thiệu sản phẩm mới bao gồm Avast U3 Edition (cho SanDisk) và Avast 4.6.
+
+2006 - Cơ sở người dùng tăng gấp đôi, lần đầu tiên đạt đến 10 triệu USD và sau đó lên 20 triệu USD vào cuối năm, phần lớn do sự phát triển của các phiên bản ngôn ngữ và một số giải thưởng trong ngành về chất lượng. Avast đạt được giải thưởng SC Awards với danh mục Antivirus hay nhất, cũng như Anti-Malware (châu Âu) và lựa chọn của đoc giả (Hoa Kỳ). Giới thiệu sản phẩm mới bao gồm Avast Linux Home Edition.
+
+2007 - Công ty đạt 40 triệu người sử dụng Avast và chỉ có 38 nhân viên. ALWIL Software chuyển đổi thành công ty cổ phần. Giới thiệu sản phẩm mới bao gồm Avast Mac Edition và Avast Windows Home Server Edition.
+
+2008 - ALWIL đặt trọng tâm chính vào việc mua bán hàng và hỗ trợ nhóm đa quốc gia và địa phương hóa Avast Antivirus và Avast.com. Công ty đạt 50 triệu người dùng và 60 nhân viên. Giới thiệu sản phẩm mới Avast 4.8.
+
+2009 - Để tăng cường đội ngũ, ALWIL thuê Vincent Steckler (trước đây làm việc cho Symantec) làm ở vị trí Giám đốc điều hành. Avast đã tăng giá trị từ 68 triệu lên đến hơn 100 triệu USD, và công ty đạt 100 nhân viên. Giới thiệu sản phẩm mới bao gồm dòng 5.0 của Avast Free Antivirus, Avast Pro Antivirus và Avast Internet Security.
+
+2011 - Giữa năm, Avast đã có hơn và hơn 165 triệu người sử dụng - chỉ với hơn 150 nhân viên. Giới thiệu sản phẩm mới bao gồm Avast Antivirus dành cho doanh nghiệp; Avast 6.0 series, với sáng kiến mới bao gồm: WebRep (một công cụ xếp hạng trang web), SafeZone ™ (tích hợp sẵn trong trình duyệt, an toàn với giao dịch trực tuyến nhạy cảm), và AutoSandbox (tính năng ảo hóa tự động đầu tiên cung cấp trong một phần mềm antivirus miễn phí).
+
+2012 – Avast kết thúc năm 2012 với hơn 170 triệu máy tính, và các thiết bị Android sử dụng phần mềm, cùng hơn 200 nhân viên. Avast Mobile Security được đánh giá là ứng dụng bảo mật tốt nhất trên Google Play, và Avast Free Antivirus đã đạt được vị trí hàng đầu trên download.com. Giới thiệu sản phẩm mới bao gồm: Avast Free Antivirus cho Mac; Avast 7.0 series. Phát minh mới bao gồm hỗ trợ từ xa (nhận được sự giúp đỡ đến từ một người bạn) và FileRep.
+
+2020 - Avast bị cáo buộc bán thông tin người dùng cho công ty con Jumpshot và họ đã quyết định đóng cửa công ty này.

@@ -29,6 +29,11 @@ if (-not (Test-Path -LiteralPath (Join-Path $frontendDir 'node_modules\vite\bin\
     throw 'Frontend dependencies are missing. Run npm ci in frontend first.'
 }
 
+& $python -B (Join-Path $PSScriptRoot 'scripts\download_model.py') --if-enabled
+if ($LASTEXITCODE -ne 0) {
+    throw 'E5 verification failed. See scripts/download_model.py --help.'
+}
+
 # A Windows job owns both process trees, including workers replaced by Uvicorn reload.
 # Children start suspended so they cannot create descendants before joining the job.
 # Separate console process groups let this script handle Ctrl+C and close the job.
@@ -177,6 +182,21 @@ $job = [SimilarityDevJob]::new()
 try {
     $backend = $job.Start($python, '-m uvicorn main:app --reload --host 127.0.0.1 --port 8000', $backendDir)
     $frontend = $job.Start($env:ComSpec, '/d /c npm.cmd run dev -- --host 127.0.0.1 --port 5173 --strictPort', $frontendDir)
+    Write-Host 'Waiting for API readiness and Vite...'
+    $deadline = (Get-Date).AddMinutes(5)
+    while (-not $backend.HasExited -and -not $frontend.HasExited) {
+        try {
+            $health = Invoke-RestMethod -Uri 'http://127.0.0.1:8000/api/health' -TimeoutSec 5
+            $null = Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:5173/' -TimeoutSec 5
+            if ($health.status -eq 'ok') { break }
+        } catch {
+            if ((Get-Date) -ge $deadline) {
+                throw 'API not ready. Check PostgreSQL, model and backend log.'
+            }
+        }
+        if ((Get-Date) -ge $deadline) { throw 'API readiness timeout.' }
+        Start-Sleep -Seconds 1
+    }
     Write-Host 'Frontend: http://127.0.0.1:5173'
     Write-Host 'Backend:  http://127.0.0.1:8000/docs'
     Write-Host 'Press Ctrl+C to stop both servers.'

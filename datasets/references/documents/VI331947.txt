@@ -1,0 +1,37 @@
+Sự cố máy tính năm 2000 (còn được gọi là sự cố Y2K, lỗi thiên niên kỷ, hay đơn giản là Y2K) là sự cố máy tính diễn ra vào thời khắc đầu tiên bước sang năm 2000. Nguyên nhân là do các máy tính thế hệ cũ, các vi mạch đồng hồ điện tử cũ không thể nhận biết được sự khác biệt giữa các năm 2000 và 1900, bởi vì chúng được lập trình với 2 chữ số cuối cùng của năm nhằm tiết kiệm dung lượng lưu trữ khi mà giá cả sản xuất phần cứng máy tính trong giai đoạn đầu còn đắt đỏ. Khi những máy này cộng thêm một con số vào sau 99 (Ví dụ 1), BIOS sẽ đặt lại số đếm thành 00. Vấn đề này là do máy tính nhận dạng ngày 01/01/00 (ngày 1 tháng 1 năm 2000) như là ngày 1 tháng 1 năm 1900.
+
+Vì sự cố này, công ty và các tổ chức trên toàn thế giới đã kiểm tra, sửa chữa, và nâng cấp hệ thống máy tính của họ.
+
+Mặc dù đã có các nỗ lực khắc phục hậu quả, số lượng các lỗi máy tính đã xảy ra khi đồng hồ của chúng chuyển sang năm 2000 vẫn là một ẩn số; một trong các lý do là do sự ngần ngại của các tổ chức khi báo cáo về vấn đề này.
+
+Ngày nay, các máy tính đời mới đã khắc phục được sự cố Y2K có thể xảy ra trong khi hết thế kỉ.
+
+Sự cố năm 2000 là tên của một cuốn sách được viết trước đó, Computers in Crisis, của Jerome và Marilyn Murray (Petrocelli, 1984; được McGraw-Hill tái bản dưới tựa đề The Year 2000 Computing Crisis vào năm 1996).
+
+Nhiều chương trình máy tính lưu năm dưới dạng hai chữ số; ví dụ, năm 1980 được lưu là 80. một vài chương trình như vậy không thể phân biệt năm 2000 và năm 1900. Các chương trình khác cố gắng đặt tạm năm 1900 làm đại diện cho năm 2000. Điều này có thể gây ra sự sụp đổ hoàn toàn và dẫn đến các phép so so sánh ngày cho kết quả sai. Một số hệ thống nhúng cũng sử dụng logic ngày tương tự, đã được dự kiến là thất bại và sẽ làm tê liệt các tiện ích cũng như các cơ sở hạ tầng khác.
+
+Việc sử dụng định dạng ngày 2 chữ số của các máy tính thế hệ trước nhằm tiết kiệm chi phí và nâng cao sự tiện lợi sẽ không làm phát sinh vấn đề cho đến khi ngày tháng được lưu trữ trong chúng được sử dụng trong việc tính toán.
+
+Việc tiết kiệm hai chữ số cho mỗi trường ngày đã được chú ý đến vào thập niên 1960. Các nhà lập trình ở thời điểm đó đã không chú ý đến lập trình thời gian mà họ chỉ quan tâm đến giải quyết các vấn đề chương trình, phần cứng dẫn đến việc sai số ở hai chữ số của năm rất đáng kể.
+
+Tất nhiên sẽ có trường hợp ngoại lệ. Người đầu tiên biết được sự cố này là nhà khoa học máy tính nổi tiếng Bob Bemer, người đã nhận ra vào năm 1958 khi làm việc trên phần mềm phả hệ. Ông đã trải qua hai mươi năm đèn sách để trở thành nhà lập trình viên IBM, chính phủ Mỹ và ISO đã tham gia vào nhưng kết quả đem lại không đáng là bao. Điều này đã thúc đẩy ngôn ngữ lập trình COBOL ra đời vào năm 1961 để xác định bốn chữ số của năm cho chính xác. Mặc dù sự cố này được thông báo trên các tạp chí từ năm 1970 trở đi nhưng phần lớn các lập trình viên mới công nhận sự cố lớn Y2K này trong giữa thập niên 1990, thậm chí kéo dài đến gần cuối thập niên này mới được giải quyết thoả đáng.
+
+Người đầu tiên được biết là giải quyết công khai vấn đề này là Bob Bemer, người đã nhận thấy nó vào năm 1958 do kết quả của công việc trên phần mềm phả hệ. Ông đã dành hai mươi năm tiếp theo để cố gắng làm cho các lập trình viên, IBM, chính phủ Hoa Kỳ và Tổ chức Tiêu chuẩn hóa Quốc tế nhận thức được vấn đề, với rất ít kết quả. Điều này bao gồm khuyến nghị rằng mệnh đề hình ảnh COBOL nên được sử dụng để chỉ định bốn năm chữ số cho ngày.
+
+Trong khi sử dụng 3 chữ số năm và 3 chữ số trong năm đó đã được một số người sử dụng, những người khác đã chọn sử dụng số ngày kể từ ngày cố định, chẳng hạn như ngày 1 tháng 1 năm 1900. Không hành động không phải là một lựa chọn và có nguy cơ thất bại lớn. Các hệ thống nhúng có logic ngày tương tự dự kiến sẽ gặp trục trặc và khiến các tiện ích và cơ sở hạ tầng quan trọng khác bị hỏng.
+
+Vào ngày 1 tháng 1 năm 1999, đồng hồ taxi ở Singapore ngừng hoạt động, trong khi ở Thụy Điển, giá vé taxi được đưa ra không chính xác.
+
+Vào ngày 28 tháng 12 năm 1999, 10.000 thẻ của ngân hàng HSBC được sản xuất bởi công ty Racal ngưng hoạt động các giao dịch nhận và rút tiền, do vậy các giao dịch phải chuyển sang giao dịch trên giấy.
+
+Tại Sheffield, Anh, các đánh giá rủi ro không chính xác về hội chứng Down đã được gửi tới 154 phụ nữ mang thai và hai lần phá thai được thực hiện do kết quả trực tiếp của lỗi Y2K gây ra tính toán sai tuổi của các bà mẹ. Bốn em bé mắc hội chứng Down cũng được sinh ra từ những bà mẹ được cho biết chúng thuộc nhóm nguy cơ thấp.
+
+Ở Ishikawa, Nhật Bản, thiết bị theo dõi bức xạ không hoạt động vào nửa đêm, nhưng không gây rủi ro nào.
+
+Ở cảng Osaka Media, Nhật Bản, một thiết bị viễn thông bị lỗi vì xử lý dữ liệu, lỗi được sửa kịp thời và không gây nguy hại.
+
+Tại Nhật Bản, Mạng truyền thông di động NTT (NTT DoCoMo), nhà điều hành di động lớn nhất của Nhật Bản, đã báo cáo vào ngày 1 tháng 1 năm 2000, rằng một số kiểu điện thoại di động đã xóa các tin nhắn mới nhận được, thay vì các tin nhắn cũ hơn, khi bộ nhớ bị lấp đầy.
+
+Một số phần mềm chưa nhận chính xác năm 2000 là một năm nhuận và do đó hoạt động trên cơ sở năm có 365 ngày. Vào ngày cuối cùng của năm 2000 (ngày 366), các hệ thống này đã xuất hiện nhiều lỗi khác nhau. Đây thường là nhỏ, ngoài các báo cáo về một số chuyến tàu Na Uy đã bị trì hoãn cho đến khi đồng hồ của họ được đưa trở lại một tháng.
+
+Một số phần mềm đã sử dụng một quy trình gọi là windowing để khắc phục sự cố bằng cách diễn giải các năm 00-19 là 2000-2019 và 20-99 là 1920-1999. Do đó, một làn sóng trục trặc mới bắt đầu xuất hiện vào năm 2020, bao gồm cả đồng hồ đỗ xe ở thành phố New York từ chối nhận thẻ tín dụng vì sai ngày, các vấn đề với các đơn vị bán hàng Novitus, một số công ty tiện ích in hóa đơn niêm yết năm 1920 và trò chơi điện tử WWE 2K20 gặp sự cố.

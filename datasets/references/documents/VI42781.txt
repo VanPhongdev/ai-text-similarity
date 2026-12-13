@@ -1,0 +1,45 @@
+Mô hình tân cổ điển là sự mở rộng của mô hình Harrod-Domar năm 1946, được thêm vào một nhân tố mới: tăng trưởng năng suất. Những đóng góp quan trọng đối với mô hình là nhờ vào công trình của Solow và Swan năm 1956, những người đã độc lập phát triển các mô hình tăng trưởng tương đối đơn giản. Mô hình của Solow khá phù hợp với số liệu về tăng trưởng của nền kinh tế Mỹ. Năm 1987, Solow đã được trao giải Nobel về Kinh tế nhờ vào đóng góp của ông. Ngày nay, các nhà kinh tế sử dụng cách tính toán các nguồn gốc của sự tăng trưởng của Solow để ước lượng các ảnh hưởng riêng biệt lên tăng trưởng kinh tế của sự thay đổi công nghệ, nguồn vốn và lao động.
+
+Tỷ lệ lao động-nguồn vốn không được cố định như trong mô hình Harrod-Domar. Những cải tiến này cho phép gia tăng cường độ của nguồn vốn để có thể tách biệt ra so với tiến bộ công nghệ.
+
+Trong ngắn hạn, tăng trưởng được xác định bằng sự dịch chuyển đến trạng thái dừng mới, trạng thái mà chỉ được tạo ra từ sự thay đổi trong nguồn vốn đầu tư, lực lượng lao động và tỷ lệ khấu hao. Sự thay đổi trong nguồn vốn đầu tư bắt nguồn từ sự thay đổi trong tỷ lệ tiết kiệm.
+
+Mô hình Solow tiêu chuẩn dự đoán rằng trong dài hạn, tăng trưởng chỉ có thể đạt được thông qua tiến bộ công nghệ. Mô hình Solow được sử dụng để cho phép một điều kiện tăng trưởng được tiếp diễn trong dài hạn.
+
+Với lượng lao động cố định cho trước, tác động lên sản phẩm đầu ra của đơn vị cuối cùng của tích lũy tư bản sẽ luôn ít hơn đơn vị trước đó.
+
+Để cho đơn giản, giả định rằng không có tiến bộ công nghệ hay sự gia tăng lưc lượng lao động, quy luật hiệu suất giảm dần ám chỉ rằng tại một vài thời điểm nào đó, lượng tư bản mới được tạo ra chỉ vừa đủ để bù lại phần tư bản đã mất vì khấu hao. Tại điểm này, bởi vì không có sự tiến bộ công nghệ hay gia tăng lực lượng lao động nên ta có thể thấy rằng nền kinh tế ngừng tăng trưởng.
+
+Trong mô hình Solow-Swan, sự thay đổi không thể giải thích được trong sự tăng trưởng của sản lượng đầu ra sau khi đã tính đến tác động của tích lũy tư bản được gọi là phần dư Solow. Phần dư này đo lường sự gia tăng ngoại sinh trong năng suất nhân tố tổng hợp (Total Factor Productivity – TFP) trong một khoảng thời gian nhất định. Sự gia tăng trong TFP thường được chuyển toàn bộ vào tiến bộ công nghệ. Sự gia tăng TFP ngụý bao gồm bất kì sự cải tiến năng suất lâu dài bắt nguồn từ việc cải thiện các hoạt động quản lý trong lĩnh vực tư nhân hay công cộng của nền kinh tế. Nghịch lý thay, mặc dù sự tăng trưởng TFP là biến ngoại sinh trong mô hình này, nó không thể quan sát được, nên nó chỉ có thể ước lượng được khi kết hợp đồng thời vớiước lượng về sự hiệu quả của tích lũy tư bản đối vớităng trưởng trong một khoảng thời gian nhất định.
+
+Năng suất lao động trung bình (Avarage Labor Productivity – ALP) là sản lượng kinh tế trên mỗi giờ lao động.
+
+Năng suất đa nhân tố (Multifactor Productivity – MFP) là thương của phép chia giữa trọng số trung bình nguồn vốn và lao động. Tỷ lệ này thường là 33% thu hồi từ vốn và 67% thu hồi từ lao động (ở các quốc gia phương Tây).
+
+Mô hình Solow-Swan nguyên mẫu được thiết lập trong một thế giới với thời gian liên tục, không có sự tham gia của chính phủ hay thương mại quốc tế. Một hàng hóa (đầu ra) duy nhất được sản xuất từ hai yếu tố sản xuất là lao động (L) và vốn (K) trong một hàm tổng sản xuất thỏa mãn điều kiện Inada, ám chỉ rằng độ co giãn của sự thay thế phải tiệm cận bằng 1.
+
+Tại đó, trữ lượng vốn K và lao động hiệu quả AL tăng trưởng với tốc độ (n + g). Với giả định hiệu suất không đổi theo quy mô, sản lượng Y cũng tăng với tốc độ đấy. Về bản chất, mô hình Solow-Swan dự đoán rằng nền kinh tế sẽ hội tụ về một trạng thái cân bằng tăng trưởng, bất kểđiểm khởi đầu của nó ở đâu. Trong trường hợp này, sự tăng trưởng của sản lượng trên mỗi đơn vị nhân công được xác định duy nhất bởi tốc độ tăng trưởng của tiến bộ công nghệ.
+
+Do vậy, tại điểm cân bằng, tỷ lệ vốn trên đầu ra chỉ phụ thuộc vào tiết kiệm, tăng trưởng và tỷ lệ khấu hao. Đây là phiên bản mô hình Solow-Swan với tỷ lệ tiết kiệm vàng.
+
+Vì α < 1 nên tại bất kì thời điểm t nào thì sản phẩm cận biên của vốn K(t) trong mô hình Solow-Swan cũng tỷ lệ nghịch với tỷ lệ vốn trên lao động.
+
+Nếu năng suất A là giống nhau ở các quốc gia, thì các quốc gia với tỷ lệ vốn trên lao động K/L thấp hơn sẽ có sản phẩm cận biên cao hơn, dẫn đếnlợi nhuận trên vốn đầu tư sẽ cao hơn. Như một hệ quả, mô hình dự đoán rằng trong thế giới với các nền kinh tế thị trường mở và vốn tài chính toàn cầu, dòng vốn đầu tư sẽ chảy từ các quốc gia giàu đến các nước nghèo hơn, đơn vị vốn trên lao động K/L và thu nhập trên lao động Y/L sẽ bằng nhau ở tất cả các quốc gia.
+
+Sản phẩm cận biên của nguồn vốnở các quốc gia nghèo không cao hơn so với các quốc gia giàu, điều này ám chỉ rằng năng suất ở các quốc gia nghèo kém hơn. Mô hình Solow cơ bản không thể giải thích được điều trên. Lucas đã cho rằng nguồn nhân lực trình độ thấp ở các quốc gia nghèo là lý do vì sao năng suất lao động ở các quốc gia này thấp.
+
+Do đó α là phần thu nhập chiếm dụng vốn. Như vậy, Solow-Swan mô hình giả định ngay từ đầu rằng sự phân chia lao động vốn của thu nhập vẫn không đổi.
+
+N. Gregory Mankiw, David Romer, và David Weil đã tạo ra vốn lao động thêm vào mô hình của Solow Swan để giải thích sự thất bại của đầu tư quốc tế vào các nước nghèo. Trong mô hình này, sản lượng và sản phẩm biên của vốn K thì thấp hơn ở các nước nghèo bởi vì họ có ít vốn lao động hơn các nước giàu.
+
+Mặc dù mô hình ước lượng giải thích 78% sự thay đổi trong thu nhập giữa các nước, dự toán của β ngụ ý rằng tác động bên ngoài nguồn nhân lực về thu nhập quốc gia lớn hơn ảnh hưởng trực tiếp của nó trên tiền lương của người lao động.
+
+Ông đã cho thấy rằng các ước tính lớn về hiệu quả của nguồn vốn con người trong dự toán xuyên quốc gia của các mô hình phù hợp với các hiệu ứng nhỏ hơn thường được tìm thấy trên tiền lương của người lao động khi các tác động bên ngoài của nguồn nhân lực về vốn vật chất và lao động được đưa vào tài khoản. Sự thấu hiểu này tăng cường đáng kể các trường hợp cho phiên bản Mankiw, Romer và Weil của mô hình Solow-Swan. Hầu hết các phân tích phê phán mô hình này không chiếm các tác động bên ngoài của cả hai loại vốn cố hữu trong mô hình.
+
+Tỷ lệ ngoại sinh của TFP (nhân tố tổng hợp) tăng trưởng trong mô hình Solow-Swan là còn sót lại sau khi tính toán tích lũy vốn. Các Mankiw, Romer và Weil mô hình cung cấp một ước tính thấp hơn của TFP (còn lại) so với mô hình Solow-Swan cơ bản bởi vì việc bổ sung nguồn nhân lực cho các mô hình cho phép tích lũy vốn để giải thích thêm về sự thay đổi trong thu nhập giữa các nước. Trong mô hình cơ bản dư TFP bao gồm ảnh hưởng của vốn con người, vì con người vốn không được bao gồm như là một yếu tố sản xuất.
+
+Mô hình Solow-Swan tăng cường với vốn con người dự đoán rằng mức thu nhập của các nước nghèo sẽ có xu hướng để bắt kịp với hoặc hội tụ hướng về mức thu nhập của các nước giàu nếu các nước nghèo có tỷ lệ tiết kiệm tương tự cho cả hai vốn vật chất và vốn con người như một phần sản lượng, một quá trình được gọi là hội tụ điều kiện. Tuy nhiên, tỷ lệ tiết kiệm rất khác nhau giữa các nước. Đặc biệt, kể từ khi chế tài chính đáng kể cho đầu tư trong trường học, tỷ lệ tiết kiệm cho nguồn vốn con người có nhiều khả năng khác nhau như là một hàm của các đặc điểm văn hóa và tư tưởng ở mỗi nước.
+
+Từ những năm 1950, sản lượng / công nhân ở các nước giàu và nghèo nói chung đã không hội tụ, nhưng những nước nghèo đã tăng đáng kể tỷ lệ tiết kiệm của họ đã trải qua sự hội tụ thu nhập dự đoán bởi mô hình Solow-Swan. Như một ví dụ, sản lượng / công nhân tại Nhật Bản, một đất nước đã từng là tương đối nghèo, đã hội tụ đến mức độ của các nước giàu. Nhật Bản có mức tăng trưởng cao sau khi tăng lãi suất tiết kiệm của mình trong những năm 1950 và 1960, và nó đã có kinh nghiệm làm chậm sự tăng trưởng của sản lượng / công nhân kể từ khi tỷ lệ tiết kiệm của nó ổn định khoảng năm 1970, theo dự báo của mô hình.
+
+Nếu tăng trưởng năng suất có liên quan chỉ với công nghệ cao thì sự ra đời của công nghệ thông tin nên đã dẫn đến một khả năng tăng tốc hiệu suất đáng chú ý hơn hai mươi năm qua; nhưng nó đã không: xem: Solow máy tính nghịch lý. Thay vào đó năng suất thế giới dường như đã tăng tương đối đều đặn kể từ thế kỷ XIX.

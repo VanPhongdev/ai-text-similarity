@@ -1,0 +1,41 @@
+Zing, Zing.vn hay Cổng thông tin điện tử Zing, Tạp chí điện tử Zing là hệ thống dịch vụ, game online, thanh toán trực tuyến và thông tin giải trí đồng bộ trên Internet được quản lý và vận hành bởi VNG. Zing.vn bao gồm một loạt các dịch vụ tích hợp như tin nhắn Zalo, âm nhạc trực tuyến Zing MP3, mạng xã hội Zing Me, tìm kiếm, tạp chí điện tử, phần mềm quản lý, Zing TV chia sẻ phim ảnh, karaoke, video và hình ảnh. Zing là hệ thống dịch vụ đồng bộ trên Internet, cung cấp cho thị trường trực tuyến Việt Nam các phương tiện giao tiếp, phong cách sống và nhận thức xã hội, đi cùng với dịch vụ giải trí số. Zing là đối tác của Vega về hệ thống quản lý nội dung thông tin.
+
+Website cộng đồng âm nhạc trực tuyến Zing MP3 được ra mắt đầu tiên từ ngày 1 tháng 8 năm 2007, nó tích hợp hệ thống tìm kiếm công nghệ hiện đại, các robot sẽ tự động tìm kiếm những đường link có chứa nội dung âm nhạc trên một số website âm nhạc phổ biến tại Việt Nam, giúp người dùng chỉ cần vào mục tìm kiếm nhạc là có thể tìm kiếm nhạc từ nhiều nguồn khác nhau. Đồng thời còn cho phép người nghe, tải, nhúng vào blog hay gửi cho bạn bè những bài hát mình yêu thích. Hiện nay Zing MP3 là một trong những trang web âm nhạc được mến mộ nhiều nhất ở Việt Nam.
+
+Zing Music Awards là Giải thưởng âm nhạc trực tuyến đầu tiên tại Việt Nam, được khởi động vào tháng 9/2010 bởi Zing, thuộc VNG (VinaGame cũ). Giải thưởng ra đời nhằm ghi nhận và vinh danh những nghệ sĩ đã có nhiều đóng góp trên thị trường âm nhạc trực tuyến. Giải thưởng được tổ chức thường niên từ năm 2010 đến năm 2022.
+
+Gần đây một vài nghệ sĩ V-pop đã quay lưng với Zing MP3 và chỉ đăng tải các bài hát của họ lên Spotify, Apple Music.
+
+Các hệ thống, giải pháp công nghệ thông minh dựa trên kết nối Internet và công nghệ đám mây.
+
+Sản phẩm: 123CS, Cloud server, IoT HUB, vCloudStack, vObjectStorage, Tape Backup, vCloudcam, Vending Machine,…
+
+123Go là trang web cung cấp dịch vụ thông tin giải trí về các hoạt động thể thao trong và ngoài nước.
+
+123Phim là dịch vụ cung cấp đặt vé online, ứng dụng tìm kiếm thông tin về phim cũng như các bài đánh giá, review phim cho người yêu điện ảnh.
+
+360live là trang web cung cấp dịch vụ truyền hình trực tiếp cá nhân, livestream cá nhân. Tương tự như TalkTV-ccTalk được ra mắt trước đó của VNG. Hiện tại 360live chủ yếu triển khai trên nền tảng di động dưới dạng app live stream qua điện thoại smartphone. Ngày 13/01/2020, 360live dừng hoạt động tất cả các máy chủ.
+
+360Game là trang web cung cấp các webgame, game online trên nền tảng web của VNG. Khác với game client đình đám như Võ Lâm Truyền Kỳ do VNG cung cấp khi còn mang tên Vinagame, VNG hiện nay chủ yếu cung cấp các webgame không cần cài đặt trên nền tảng web, tích hợp trong 360Game hay 360 Zing Play.
+
+Zing Me là mạng xã hội hỗ trợ ngành game lớn ở Việt Nam, bắt đầu hoạt động từ tháng 8 năm 2009 với nhiều game như Siêu thị bạn bè, Khu vườn trên mây, Nông trại vui vẻ, Nhà hàng vui vẻ, Hàng Rong, Đảo Rồng,... Thống kê ước tính đạt hơn 1 triệu người dùng/tháng.
+
+Cuối năm 2010: Ra mắt chiến lược Zing Open Platform giúp các ứng dụng/game tích hợp vào hệ sinh thái Zing Me.
+
+Tháng 12/2014: Ra mắt Zing Me Shop với nhiều quà tặng hấp dẫn như thú bông, điện thoại, code game, Zing Xu,... Hơn 1.000.000 thành viên vào shop hàng tháng.Mạng xã hội Zing Me được xem là nơi dễ các phần tử xấu lợi dụng để lừa đảo, phát tán mã độc hay đăng tải các nội dung tục tĩu, mất thuần phong mỹ tục. Đội ngũ quản trị của trang này được cho là thiếu năng lực, quản lý yếu kém với các quy định lỏng lẻo.Tuy nhiên với sự đổ bộ của các mạng xã hội nước ngoài như Facebook, Instagram, Twitter hay Youtube. Zing Me không thể cạnh tranh được và hiện chỉ còn sống lay lắt. Qua những sự cố máy chủ của VNG, thông tin của người dùng chia sẻ lên Zing Me lần lượt bị xóa sạch khỏi database của VNG.
+
+Từ tháng 1/2020, Zing Me chính thức khép lại sứ mệnh 10 năm phục vụ người dùng cả nước.
+
+Zing TV là trang tổng hợp video, show, hài kịch, phim truyền hình ra mắt năm 2012 cùng với Zalo trong dịp lễ kỷ niệm 5 năm thành lập Cổng thông tin điện tử Zing.
+
+Tháng 10/2022: Zing TV tạm dừng hoạt động trên mọi nền tảng, nhưng không có thông báo hay lí do rõ ràng.
+
+Tuy nhiên, ít ngày sau khi ra mắt, Zing Chat nhận được rất nhiều phàn nàn từ người dùng và bị hàng loạt những tin nhắn bêu xấu lưu chuyển liên tục trên chương trình. Dịch vụ đã bị Tuổi trẻ Online xem là một thất bại thảm hại so với Yahoo! Messenger. Tuy nhiên vào năm 2009, Zing Chat đã đánh bại Yahoo! Messenger để trở thành phần mềm nhắn tin nhanh có nhiều người sử dụng nhất trên thị trường Việt Nam.
+
+Zing Star là một trang mạng xã hội dành cho những người yêu thích ca hát, là một trong những dịch vụ của cổng thông tin điện tử Zing.vn. Zing Star cung cấp công cụ hát karaoke trực tuyến. Cho phép người dụng lựa chọn ca khúc và thu âm trực tiếp qua đường truyền internet. Mỗi thành viên khi tham gia Zing Star được cấp cho một trang cá nhân, được xem như một nhà ảo lưu trữ tất cả các bài hát, các ca khúc do thành viên thể hiện sẽ được thành viên khác thảo luận, đánh giá, bình chọn. Zing Star còn cung cấp các công cụ hỗ trợ các thành viên giao lưu, kết bạn với nhau. Zing Star từng trở thành trang web hát karaoke trực tuyến có lượng truy cập cao nhất tại Việt Nam thời điểm năm 2008.
+
+Website thương mại điện tử Zing Deal dành doanh nghiệp và người tiêu dùng Việt Nam, đã ngưng hoạt động từ ngày 8 tháng 2 năm 2012. Theo bà Trương Tố Linh, giám đốc một trang web kinh doanh hàng hoá thì Zing Deal không có thế mạnh về vận hành, quản lý đơn hàng, giao nhận, chăm sóc khách hàng.
+
+Talk TV - ccTalk là trang web cung cấp dịch vụ truyền hình trực tiếp cá nhân, livestream cá nhân. Ứng dụng thay thế Talk TV hiện nay của Zing là 360live.
+
+360live là trang web cung cấp dịch vụ truyền hình trực tiếp cá nhân, livestream cá nhân. Tương tự như TalkTV-ccTalk được ra mắt trước đó của VNG. 360live chủ yếu triển khai trên nền tảng di động dưới dạng app live stream qua điện thoại smartphone.

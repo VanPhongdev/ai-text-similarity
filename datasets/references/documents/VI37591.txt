@@ -1,0 +1,51 @@
+Bo mạch chủ của máy tính trong tiếng Anh là motherboard hay mainboard và thường được nhiều người gọi tắt là: mobo, main.
+
+Trong các thiết bị điện tử Bo mạch chủ là một bản mạch đóng vai trò là trung gian giao tiếp giữa các thiết bị với nhau. Một cách tổng quát, nó là mạch điện chính của một hệ thống hay thiết bị điện tử.
+
+Có rất nhiều các thiết bị gắn trên bo mạch chủ theo cách trực tiếp có mặt trên nó, thông qua các kết nối cắm vào hoặc dây dẫn liên kết, phần này trình bày sơ lược về các thiết bị đó, chi tiết về các thiết bị xin xem theo các liên kết đến bài viết cụ thể về chúng.
+
+Chipset: Các vi mạch phụ có chức năng liên kết CPU với bộ nhớ và các bộ phận ngoại vi khác.
+
+Chipset cầu nam nối với các bộ phận còn lại, bao gồm các thiết bị có tính năng nhập/xuất (I/O) của máy tính bao gồm: các khe mở rộng bằng bus PCI, ổ cứng, ổ quang, USB, Ethernet...
+
+Bản mạch in của bo mạch chủ có cấu tạo khác biệt một chút so với các bản mạch in của các thiết bị điện tử thường thấy khác. Đa số các bản mạch in ở các mạch điện đơn giản đều có cấu tạo hai mặt (mặt trước và mặt sau) để chứa các đường dẫn trên nó. Do có rất nhiều các đường dẫn hoạt động với tần số khác nhau nên (theo quy tắc chung) bản mạch phải được thiết kế với các đường dẫn không gây nhiễu sang nhau, đây là một điểm khác biệt khiến việc thiết kế bản mạch của bo mạch chủ khác với các bo mạch thông thường.
+
+Ở bo mạch chủ, do chứa nhiều linh kiện với các đường dẫn lớn nên chúng được thiết kế từ 3 đến 5 lớp (thậm chí nhiều hơn): Ngoài hai lớp mặt trước và mặt sau thì ở giữa của bo mạch cũng có các đường dẫn.
+
+Ngoài tác dụng để cắm và dán các linh kiện trên bề mặt nó, bo mạch chủ còn được thiết kế để truyền một phần nhiệt từ các thiết bị toả nhiệt trên nó và truyền nhiệt ra một diện tích rộng để được làm mát bằng không khí. ASUS là một hãng phần cứng của Đài Loan thường rất thành công trong việc thiết kế tản nhiệt ra bản mạch của bo mạch chủ.
+
+Do có nhiều linh kiện có thể phát nhiệt tại trực tiếp hoặc được cắm, gắn trên bo mạch chủ nên vấn đế tản nhiệt rất được coi trọng trong thiết kế.
+
+Sử dụng các tấm, phiến tản nhiệt bằng nhôm hoặc đồng độc lập với cách truyền nhiệt tự nhiên ra môi trường xung quanh hoặc tận dụng luồng gió từ quạt CPU thổi ra.
+
+Sử dụng quạt tạo sự tản nhiệt cưỡng bức, tuy nhiên cách dùng quạt hiện nay dần ít được dùng bởi sự rủi ro có thể xảy đến khi bo mạch chủ được sử dụng sau vài năm và quạt có thể bị hư hỏng dẫn đến thiết bị được tản nhiệt bằng quạt này sẽ bị hư hỏng.
+
+Sử dụng công nghệ ống truyền nhiệt để liên kết các cụm chi tiết cần tản nhiệt với nhau. Các cụm được gắn kết với nhau thường là: Chipset cầu bắc-Chipset cầu nam-Transistor điều tiết điện năng cho CPU và bo mạch chủ.
+
+Cho phép sự tản nhiệt bằng nước với các hệ thống tản nhiệt nước gắn ngoài bằng cách thiết kế các đầu cắm ống nước chờ sẵn.
+
+Chipset cầu bắc là thiết bị mà bất kỳ bo mạch chủ nào cũng phải tản nhiệt cho nó bởi sự phát nhiệt lớn tỏa ra bởi chúng là cầu nối quan trọng của hệ thống và làm việc liên tục. Nhiều bo mạch chủ tích hợp sẵn bo mạch đồ hoạ trong chipset cầu bắc khiến chúng càng toả nhiệt nhiều hơn.
+
+Chipset cầu nam mới được coi trọng sự tản nhiệt trong thời gian gần đây (trước đây chúng thường được để trần mà không được gắn bất kỳ một tấm tản nhiệt nào) bởi các tính năng và thiết năng mở rộng có thể làm nó hoạt động mạnh hơn và phát nhiệt nhiều hơn.
+
+Các transistor trường cho phần điều chế nguồn của bo mạch chủ và CPU: Nhiều bo mạch chủ thiết kế áp mặt lưng của các transistor này xuống trực tiếp bo mạch để tản nhiệt ra bo mạch, một số bo mạch chủ thiết kế các tấm phiến tản nhiệt riêng, số ít các bo mạch chủ cao cấp thiết kế ống truyền nhiệt liên kết chúng với các thiết bị tản nhiệt khác.
+
+Các nhà sản xuất phần cứng luôn tạo ra các sự thay đổi trong thiết kế cấu trúc của bo mạch chủ nên mỗi hãng khác nhau sẽ tạo ra một sự thay đổi nào đó so với các kiến trúc thông thường để hướng sự chú ý của khách hàng. Chính điều đó đã thúc đẩy công nghệ phát triển, tạo ra sự phát triển không ngừng.
+
+Tăng số khe cắm PCI-Express X16 lên 3-4 khe để có thể hoạt động với đồng thời 2-4 bo mạch đồ hoạ hỗ trợ công nghệ CrossFire.
+
+Thay đổi các loại linh kiện truyền thống bằng các linh kiện tốt hơn, bền hơn và chịu đựng được nhiệt độ cao hơn: Ví dụ việc sử dụng các tụ rắn thay cho tụ hoá thông thường.
+
+Đầu nối nguồn cho bo mạch chủ theo chuẩn ATX bao gồm hai loại đầu: 20 chân và 24 chân.
+
+Theo sự quy ước (như hình) thì các đầu nối 20 chân chỉ khác biệt 4 chân dưới cùng. Nếu bỏ các chân 11, 12, 23, 24 (theo quy ước như hình) thì đầu nối 24 chân trở thành đầu nối 20 chân. Chính vì điều này mà một số nguồn máy tính đã thiết kế loại đầu cắm 20+4 chân phù hợp cho cả hai loại bo mạch chủ.
+
+BTX là một chuẩn mới xuất hiện và thường chỉ dùng cho các hệ thống máy tính cá nhân cao cấp, điểm đặc biệt của bo mạch chủ theo chuẩn này là sự sắp xếp lại vị trí của các thiết bị trên bo mạch chủ nhằm tạo ra sự lưu thông không khí tối ưu trong thùng máy.
+
+CPU được chuyển gần ra phía trước của thùng máy cùng với quạt tản nhiệt CPU thiết kế kiểu thổi ngang (song song với bo mạch chủ) sẽ lấy gió từ phía mặt trước của vỏ máy (được thiết kế bắt buộc các lưới thoáng). Cách thiết kế này cải tiến so với chuẩn ATX bởi CPU theo chuẩn ATX có thể sử dụng luồng gió luẩn quẩn nếu không được thiết kế thông thoáng và định hướng gió hợp lý hoặc sử dụng vỏ máy tính theo chuẩn 38°.
+
+Luồng gió đầu vào sau khi làm mát CPU có thể tiếp tục làm mát bo mạch đồ hoạ, một phần thoát ra phía sau theo quạt thông gió của vỏ máy tính phía sau, một phần qua RAM để thoát ra ngoài thông qua nguồn máy tính.
+
+BTX hiện nay chưa trở thành thông dụng với đa số người dùng do đó các hãng sản xuất phần cứng cũng chưa cho ra đời nhiều loại bo mạch chủ theo chuẩn này.
+
+Kích thước của bo mạch chủ thường được chuẩn hoá để đảm bảo tương thích với các vỏ máy tính.

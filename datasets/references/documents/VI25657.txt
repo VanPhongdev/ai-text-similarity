@@ -1,0 +1,55 @@
+Bo mạch âm thanh (Tiếng Anh:sound card, Phiên âm: Saocạt) trong máy tính là một bo mạch mở rộng các chức năng về âm thanh (và một số chức năng khác về giải trí, kết nối...) trên máy tính, thông qua các phần mềm nó cho phép ghi lại âm thanh (đầu vào) hoặc trích xuất âm thanh (đầu ra) thông qua các thiết bị chuyên dụng khác.
+
+Với những máy Macintosh, ngay từ khi ra đời (khoảng năm 1984) chúng đã có các chức năng âm thanh có chất lượng khá tốt, nhưng với các dòng máy PC của IBM, chức năng mở rộng âm thanh chỉ được phát triển sau những năm 1980 bởi những công ty (và phòng thí nghiệm) như AdLib, Roland, Creative Lab. Chính sự cạnh tranh của các công ty này và các công ty phát triển phần cứng về sau này đã tạo ra sự phát triển của bo mạch âm thanh.
+
+Cho đến nay các bo mạch âm thanh đã được cải tiến rất nhiều với rất nhiều tính năng mở rộng, các bộ xử lý âm thanh còn có số transistor nhiều hơn các dòng CPU thời trước, chất lượng và các tính năng mở rộng của bo mạch âm thanh đã vượt khỏi chuẩn truyền thống khiến người sử dụng có một cách nhìn khác hơn về công nghệ giải trí trên máy tính.
+
+Trích xuất các tín hiệu âm thanh dạng tín hiệu tương tự (analog) hoặc tín hiệu số (digital) tới các loa để phát ra âm thanh mà con người nghe được.
+
+Ghi lại về âm thanh để lưu trữ (hoặc phục vụ xử lý) âm thanh trong: tiếng nói, âm thanh tự nhiên, âm nhạc, phim...thông qua các ngõ đầu vào.
+
+Xử lý và phát lại âm thanh từ các thiết bị khác: Phát âm thanh trực tiếp từ các ổ đĩa quang, thiết bị phát MIDI.
+
+Bo mạch âm thanh sử dụng bus ISA: Là loại bo mạch âm thanh cổ điển nhất, sử dụng các bus ISA thông qua các khe cắm ISA trên máy tính.
+
+Bo mạch âm thanh sử dụng bus PCI: Loại bo mạch âm thanh thông dụng hiện nay đang sử dụng, chúng sử dụng bus PCI thông qua các khe cắm PCI mở rộng trong máy tính.
+
+Cách phân loại này thông dụng hơn cách phân loại trên bởi nó phù hợp hơn đối với các loa sử dụng với bo mạch âm thanh hơn.
+
+Đường Line in: Đường nối tín hiệu đầu vào cho bo mạch âm thanh, sử dụng phi muốn phối trộn âm thanh (mix) hoặc ghi âm từ nguồn âm thanh của các bên ngoài (ti vi, radio, CD/DVD player...).
+
+Đường Speaker-out: Đường công suất cho loa hoặc các tai nghe (headphone). Trong một số bo mạch âm thanh đường Speaker-out được tích hợp chung với đường line-out.
+
+Đường Line out: Đường tín hiệu cho đầu ra cho loa (được gắn sẵn bộ khuếch đại công suất âm thanh) hoặc các thiết bị âm thanh khác. Đường line out có thể được sử dụng chung với nhiều đường khác nếu đầu ra cho các loại loa hỗ trợ X.1.
+
+Đường AUX: Đường tín hiệu đầu vào bo mạch âm thanh: Thường sử dụng với một nguồn âm thanh khác sẵn có trên máy tính, ví dụ bo mạch thu sóng ti vi/FM (khi sử dụng cần kết nối đầu ra audio với đường AUX hoặc Line in để phát âm thanh trên loa.
+
+Mọi bo mạch âm thanh thường đáp ứng các nhu cầu đơn giản nhất luôn có tối thiểu 2 đường tín hiệu âm thanh đầu ra; 01 đường line in; 01 đường micro. Với các mức độ tối thiểu này có thể đáp ứng hầu hết các như cầu của người sử dụng nhưng chất lượng chỉ đạt ở mức tối thiểu, với một số ứng dụng đòi hỏi cấu hình cao các bo mạch loại này có thể không được chấp nhận.
+
+Phải có các đường âm thanh phía sau (rear), tức là tối thiểu phải thuộc loại 4.0 để đảm bảo có thể phát đầy đủ âm thanh trong môi trường khi chơi game.
+
+Phần xử lý của bo mạch âm thanh hỗ trợ âm thanh ba chiều (3D sound); hỗ trợ tăng tốc âm thanh (audio acceleration) giúp hệ thống không cần xử lý nhiều trên CPU.
+
+Hỗ trợ tốt cho micro đầu vào (đây cũng là yêu cầu tối thiểu) để phục vụ việc hội thoại khi chơi game theo chế độ từng nhóm đội ở các vị trí khác nhau.
+
+Thiết lập chế độ làm việc của bo mạch âm thanh bao gồm hai phần, thiết lập phần cứng và các thiết lập khi sử dụng bằng phần mềm. Các chế độ thiết lập nhằm đảm bảo cho bo mạch âm thanh hoạt động đúng thiết kế và cho kết quả tốt nhất đối với người sử dụng.
+
+Thông dụng nhất là các cầu đấu chuyển mạch để chuyển chế độ tín hiệu đầu ra trong các bo mạch âm thanh sử dụng chung đường speaker-out và line-out. Thông thường mọi bo mạch âm thanh đều có thể đưa ra tín hiệu có công suất nhỏ để sẵn sàng sử dụng với các loại tai nghe (headphone) nên bo mạch âm thanh luôn có một IC khuếch đại công suất có công suất nhỏ (vài chục mW đến một vài W). Mạch khuếch đại công suất này thường gây nhiễu vào tín hiệu đầu ra tạo ra các tiếng sôi nhỏ làm giảm chất lượng âm thanh. Để đảm bảo chất lượng âm thanh tốt nhất với các loa công suất lớn có gắn liền công suất hoặc các hệ thống (dàn) âm thanh dân dụng, người sử dụng nên chọn đường line-out. Trên một số bo mạch âm thanh có các cầu đấu chuyển mạch cho phép chuyển đổi qua lại giữa các loại tín hiệu đầu ra (lựa chọn giữa thể loại tín hiệu đơn thuần và đường âm thanh công suất). Người sử dụng nên đọc kỹ hướng dẫn sử dụng của bo mạch âm thanh để thực hiện sự chuyển đổi này cho phù hợp.
+
+Đối với bo mạch âm thanh loại tích hợp trên bo mạch chủ cũng có thể có sự chuyển đổi này, người sử dụng nên đọc kỹ tài liệu về bo mạch chủ trước khi thực hiện.
+
+Khi hệ thống máy tính sử dụng một modem lắp trong (hoặc modem ngoài), các tính năng tự động trả lời, ghi âm cuộc thoại... nếu sử dụng mà modem đó không có chức năng điều hợp âm thanh thì có thể cắm các đường speaker hoặc line-out trên modem với đường AUX-in hoặc line-in của bo mạch âm thanh.
+
+Các vỏ máy tính hiện nay đa số đều có các ngõ xuất/nhập (I/O) để thuận tiện cho người sử dụng, các ngõ này thường bao gồm một đường speaker-out, một đường mic-in và hai giao tiếp USB, IEEE-1394.
+
+Để các ngõ xuất/nhập này hoạt động được, cần sử dụng các đầu cắm của chúng để cắm vào bo mạch chủ (đối với loại bo mạch âm thanh tích hợp) hoặc trên bo mạch âm thanh rời.
+
+Không có một hướng dẫn cụ thể nào phù hợp với mọi bo mạch âm thanh, cần đọc tài liệu kèm theo bo mạch âm thanh hoặc bo mạch chủ.
+
+Bo mạch âm thanh khi làm việc trên các hệ điều hành mới đây đều phải sử dụng các trình điều khiển (driver) cũng giống như các thiết bị khác. Để hệ thống làm việc đúng cần cài đặt trình điều khiển ngay sau khi lắp đặt bo mạch âm thanh vào hệ thống.
+
+Điều chỉnh âm sắc (equalizer), môi trường giả lập (enviroment, EAX...)...: Lựa chọn chế độ âm thanh theo sở thích của người sử dụng.
+
+Ti vi, đầu phát đĩa CD/DVD dùng để ghi lại âm thanh hoặc sử dụng vào các mục đích biên tập video, nén âm thanh...
+
+Tai nghe (headphone) dùng cho nghe âm thanh gọn nhẹ hoặc không làm ồn đến môi trường xung quanh.

@@ -1,0 +1,45 @@
+Flickr là một trang mạng và bộ dịch vụ web chia sẻ hình ảnh, và một nền tảng cộng đồng trực tuyến, được xem như một kiểu mẫu sớm nhất cho ứng dụng Web 2.0. Flickr được tạo bởi Ludicorp vào năm 2004. Qua vài lần thay đổi chủ sở hữu, trong đó nổi tiếng nhất là Yahoo! (từ tháng 3 năm 2005 - tháng 4 năm 2018), SmugMug đã mua lại Flickr vào ngày 20 tháng 4 năm 2018 từ Verizon's Oath, công ty chủ quản của Yahoo!.
+
+Ngoài ra là một trang mạng phổ biến để người dùng chia sẻ ảnh cá nhân, dịch vụ còn được các blogger biết tới rộng rãi như một kho hình. Sự phổ biến của nó được kích thích nhờ những công cụ cộng đồng trực tuyến sáng tạo của nó cho phép hình ảnh được ghi thẻ và duyệt qua bằng các hình thức folksonomy.
+
+Flickr có một kho hình có đến 6 tỷ hình ảnh (tính đến tháng 8 năm 2011). Tháng 3 năm 2013 đã có tổng số 87 triệu thành viên chính thức và hơn 3,5 triệu bức ảnh mới được tải lên mỗi ngày.
+
+Người dùng có thể sử dụng ứng dụng của Flickr trên iOS, Android, Windows Phone, và PlayStation Vita.
+
+Flickr được phát triển bởi Ludicorp, một công ty được thành lập vào năm 2002 ở Vancouver, British Columbia, Canada. Ludicorp phát hành Flickr vào tháng 2 năm 2004. Dịch vụ gốc chưa có công cụ ban đầu được tạo ra cho Game Neverending của Ludicorp, một trò chơi trực tuyến nhiều người chơi. Flickr đã thông qua một dự án khả thi hơn và dự án Game Neverending được xếp vào tủ.
+
+Hiện thân ban đầu của Flickr tập trung vào phòng chat tập thể có tên gọi là FlickrLive với khả năng trao đổi hình ảnh thời gian thực. Cũng có sự nhấn mạnh trong việc thu thập hình ảnh tìm thấy trên web chứ chưa phải là hình ảnh do người dùng chụp. Những thay đổi sau đó tập trung hơn vào việc tải hình lên và sắp xếp ở phía sau cho người dùng cá nhân và phòng chat lùi lại ở sơ đồ web. Nó đã bị được loại bỏ khi hệ thống phía sau của Flickr thay đổi để loại bỏ nền tảng mã của Game Neverending.
+
+Một số tính năng chủ chốt của Flickr không thuộc về bản ban đầu là thẻ ghi ảnh, đánh dấu ảnh làm ảnh ưa thích, nhóm các ảnh với nhau theo sở thích, đang chờ được cấp bằng sáng chế.
+
+Vào tháng 3 năm 2005, Công ty Yahoo! đã mua lại Ludicorp và Flickr. Trong suốt tuần lễ ngày 28 tháng 6 tất cả các nội dung đã được chuyển từ máy chủ ở Canada sang máy chủ ở Hoa Kỳ, dẫn đến tất cả các dữ liệu đã được chuyển sang luật liên bang của Hoa Kỳ.
+
+Vào ngày 29 tháng 12 năm 2006 giới hạn tải lên đã được tăng lên 100MB một tháng (từ 20MB) và bỏ Tài khoản cấp cao, cho phép tải lên không giới hạn dành cho những tài khoản này (lên tới 2GB mỗi tháng).
+
+Flickr sau đó đã thêm giới hạn là 3.000 địa chỉ liên lạc và 75 thẻ thông tin cho hình. Những tài khoản trước đây có trên 3.000 liên hệ sẽ không thể thêm được nữa cho đến khi loại bỏ bớt, giới hạn thẻ cũng được áp dụng tương tự. Giới hạn về liên hệ không còn tồn tại.
+
+Vào tháng 6 năm 2007 Flickr đổi dòng ghi chú trên logo, giờ là 'Flickr LOVES YOU' thay vì 'Flickr GAMMA'.
+
+Cuối cùng, Flickr cho phép một API dịch vụ web toàn diện cho phép lập trình viên tạo ra các ứng dụng có thể thực hiện hầu hết bất cứ chức năng nào mà người dùng có thể làm được trên trang Flickr.
+
+Organizr là một ứng dụng web để tổ chức hình ảnh với một tài khoản Flickr có thể tiếp cận thông qua giao diện Flickr. Nó cho phép người dùng chỉnh sửa thẻ, mô tả, và tạo nhóm, và đặt hình ảnh vào bản đồ thế giới (tính năng liên kết với Yahoo! Maps). Nó dùng Ajax để giả lập sao cho giao diện, cảm giác, và các chức năng nhanh chóng như các chương trình quản lý ảnh trên máy tính để bàn. Do điều này, Organizr đơn giản hóa tổ chức gói của ảnh rất nhiều, thứ rất kềnh càng với giao diện web thông thường.
+
+Nhiều thành viên cho phép mọi người xem ảnh, tạo thành một cơ sở dữ liệu cộng tác lớn gồm các hình được phân loại. Mặc định, những thành viên khác có thể để lại bình luận về bất cứ hình gì có quyền xem, và trong một số trường hợp thêm vào danh sách các thẻ ghi chú đi kèm với ảnh.
+
+Tính năng của Flickr bao gồm RSS và Atom feed và một API cho phép lập trình viên độc lập mở rộng dịch vụ.
+
+Hình có thể được đăng vào bộ sưu tập của người dùng thông qua đính kèm email, cho phép tải lên trực tiếp từ nhiều điện thoại chụp hình và ứng dụng tương thích email.
+
+Flickr đã được nhiều người dùng web xem là trang lưu trữ hình chính của họ, đặc biệt là thành viên của các cộng đồng weblog. Thêm vào đó, nó phổ biến với người dùng Linux và Macintosh, những người thường bị khóa khỏi các trang chia sẻ hình vì nó yêu cầu phải cài đặt Windows/Internet Explorer thì mới hoạt động được.
+
+Với tài khoản miễn phí, người dùng chỉ xem được 200 ảnh gần nhất mà họ đã truyền lên. Những hình cũ hơn không bị xóa, và vẫn có thể xem được qua URL (ví dụ liên kết từ trang web khác); tuy nhiên, họ sẽ không còn có thể tiếp cận vào thẻ hình hoặc sửa chữa nó từ tài khoản Flickr được nữa.
+
+Vào mùa xuân năm 2007 Flickr giới thiệu bộ lọc bắt buộc đối với tất cả các hình và sẽ được kiểm tra lại để thiết lập mức độ phù hợp. Mặc định tất cả các tài khoản Flickr được thiết lập trạng thái thích hợp cho thiểu sổ và người dùng phải đổi chúng trong tài khoản của họ.
+
+Bộ lọc của Flickr giả thiết rằng tất cả đều không an toàn và không nên đưa ra công cộng cho đến một người trong đội ngũ quản lý xác nhận rằng tài liệu đó là an toàn. Cho đến khi điều này xảy ra những người không có tài khoản Yahoo và Flickr tài liệu không thể xem được chúng. Không có cách nào vượt qua vấn đề ngoài việc nhận được sự đảm bảo từ quản lý Flickr. Vào thời điểm viết bài, điều này có thể kéo dài đến một tháng.
+
+Một trang Flickr không được đánh dấu an toàn chỉ có thể xem được bởi những người trong cộng đồng đã đặt bộ lọc của họ cao hơn mặc định.
+
+rằng họ sẽ đóng cửa Yahoo! Photos vào ngày 20 tháng 9 năm 2007, sau thời gian đó tất cả hình sẽ bị xóa. Trong giai đoạn chuyển tiếp, người dùng có thể chuyển hình của họ qua Flickr. Tất cả những ai chuyển qua Flickr sẽ được tặng ba tháng sử dụng tài khoản Flickr PRO cho đến tháng 9 đúng lúc họ chính thức đóng cửa Yahoo! Photos.
+
+Flickr cũng bị khóa bởi chính phủ một số nước. Người dùng ở Trung Hoa lục địa đã bị từ chối không cho truy cập Flickr bởi ISP Trung Quốc từ đầu tháng 6, năm 2007. Flickr cũng hoàn toàn bị khóa ở Các Tiểu vương quốc Ả rập Thống nhất, Iran, và những nước Hồi giáo khác (không có Thổ Nhĩ Kỳ). Những chi tiết để làm thế nào tránh khỏi sự ngăn chặn này đã được lan truyền trên các trang web.

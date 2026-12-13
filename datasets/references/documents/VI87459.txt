@@ -1,0 +1,23 @@
+Các vật liệu từ cứng thương phẩm dùng để chế tạo nam châm vĩnh cửu xuất hiện lần đầu tiên vào những năm từ 1740 đến 1750 ở châu Âu và thực sự phát triển mạnh từ cuối thế kỷ 19, đầu thế kỷ 20 đến nay.
+
+Vật liệu từ cứng có nhiều đặc trưng từ học, sự phụ thuộc của tính chất từ vào nhiệt độ, độ bền, độ chống mài mòn... Dưới đây liệt kê một số đặc trưng quan trọng.
+
+Lực kháng từ, ký hiệu là là đại lượng quan trọng đặc trưng cho tính từ cứng của vật liệu từ cứng. Vì vật liệu từ cứng là khó từ hóa và khó khử từ, nên ngược lại với vật liệu từ mềm, nó có lực kháng từ cao. Điều kiện tối thiểu là trên 100 Oe, nhưng vật liệu từ cứng phổ biến thường có lực kháng từ cỡ hàng ngàn Oe trở lên. Nguồn gốc của lực kháng từ lớn trong các vật liệu từ cứng chủ yếu liên quan đến đến dị hướng từ tinh thể lớn trong vật liệu. Các vật liệu từ cứng thường có cấu trúc tinh thể có tính đối xứng kém hơn so với các vật liệu từ mềm và chúng có dị hướng từ tinh thể rất lớn.
+
+Thành phần thứ nhất có đóng góp lớn nhất với là hằng số dị hướng từ tinh thể bậc 1, là từ độ bão hòa.
+
+Thành phần thứ 2, đóng góp nhỏ hơn một bậc với là thừa số khử từ đo theo hai phương khác nhau.
+
+Đây là nhiệt độ mà tại đó vật liệu bị mất từ tính, trở thành chất thuận từ. Một số vật liệu từ cứng được ứng dụng trong các nam châm hoạt động ở nhiệt độ cao nên nó đòi hỏi nhiệt độ Curie rất cao. Loại vật liệu từ cứng có nhiệt độ Curie cao nhất hiện nay là nhóm các vật liệu trên nền SmCo có nhiệt độ Curie từ 500 °C đến trên 1000 °C.
+
+Vật liệu từ cứng có thể dùng để chế tạo các nam châm vĩnh cửu hoặc được sử dụng làm vật liệu ghi từ trong các ổ đĩa cứng, các băng từ.
+
+Hợp kim AlNiCo: Là hợp kim được sử dụng trong nam châm vĩnh cửu, có thành phần chủ yếu là nhôm (Al), niken và côban (Co), có thể có thêm các thành phần phụ gia như đồng (Cu), titan (Ti),... Hợp kim này có từ dư cao, nhưng có lực kháng từ khá nhỏ (thường không vượt quá 2 kOe) và có giá thành cao.
+
+Vật liệu từ cứng ferrite: Là các gốm ferrite, mà điển hình là ferrite bari (BaFexO), stronsti (SrFexO) và có thể bổ sung các nguyên tố đất hiếm (ví dụ lanthannium (La)) để cải thiện tính từ cứng. Ferrite là vật liệu có 2 phân mạng từ bù trừ nhau, và chứa hàm lượng ôxi lớn nên khó tạo ra từ độ lớn, nhưng lại có lực kháng từ lớn hơn rất nhiều so với AlNiCo. Lực kháng từ của ferrite có thể đạt tới 5 kOe. Ferrite có điểm mạnh là rẻ tiền, chế tạo dễ dàng và có độ bền cao. Vì thế nó chiếm phần lớn thị phần nam châm thế giới (tới hơn 50%) dù có phẩm chất không phải là cao.
+
+Các vật liệu từ cứng liên kim loại chuyển tiếp - đất hiếm: Điển hình là hai hợp chất và họ SmCo (Samarium-Cobalt), là các vật liệu từ cứng tốt nhất hiện nay. Hợp chất Nd2Fe14B có cấu trúc tứ giác, có lực kháng từ có thể đạt tới trên 10 kOe và có từ độ bão hòa cao nhất trong các vật liệu từ cứng, do đó tạo ra tích năng lượng từ khổng lồ. SmCo là loại vật liệu từ cứng có lực kháng từ lớn nhất (có thể đạt tới 40 kOe), và có nhiệt độ Curie rất cao nên thường sử dụng trong các máy móc có nhiệt độ hoạt động cao (nam châm nhiệt độ cao). Tuy nhiên, nhược điểm của các nam châm đất hiếm là có độ bền không cao (do các nguyên tố đất hiếm dễ bị oxy hóa), có giá thành cao do các nguyên tố đất hiếm có giá thành rất cao, vật liệu NdFeB còn có nhiệt độ Curie không cao lắm (312oC) nên không sử dụng ở điều kiện khắc nghiệt được. Nam châm đất hiếm có tích năng lượng từ kỷ lục là đạt tới 57 MGOe.
+
+Hợp kim FePt và CoPt: Bắt đầu được nghiên cứu từ những năm 1950s. Hệ hợp kim này có cấu trúc tinh thể tứ giác tâm diện (fct), thuộc loại có trật tự hóa học L10, có ưu điểm là có lực kháng từ lớn, có khả năng chống mài mòn, chống oxy hóa rất cao. Loại hợp kim này hiện nay đang được sử dụng làm vật liệu ghi từ trong các ổ cứng.
+
+Nam châm tổ hợp trao đổi đàn hồi: Loại vật liệu được bắt đầu phát triển từ những thập kỷ 90 của thế kỷ 20, với cấu trúc tổ hợp của hai loại vật liệu: vật liệu từ mềm cung cấp từ độ bão hòa lớn, vật liệu từ cứng cho lực kháng từ cao, và các hạt tổ hợp ở kích thước nanomet, có liên kết trao đổi với nhau, tạo ra tính chất tổ hợp và sẽ cho loại nam châm mới với tính từ cứng tuyệt vời, lớn hơn tất cả các vật liệu từ cứng đã biết. Tuy nhiên, vào thời điểm hiện tại, các tính chất đạt được trong thực tế còn thua xa dự đoán lý thuyết do chưa tạo được cấu trúc hoàn hảo như dự đoán. Loại vật liệu này vẫn trong giai đoạn nghiên cứu phát triển.

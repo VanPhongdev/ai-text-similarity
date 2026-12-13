@@ -31,6 +31,10 @@ export function Evidence({ sentence, match, setMatch, related, close, next }) {
           <h3>{sourceName(match)}</h3>
           <small>Phiên bản #{match.ma_phien_ban_tai_lieu} · Đoạn {match.ma_doan}</small>
           <blockquote>{match.reference_text}</blockquote>
+        {match.evidence && <p className="muted" style={{ overflowWrap: 'anywhere' }}>
+          Vị trí nguồn [{match.evidence.start}, {match.evidence.end}) · Đoạn {match.evidence.parent_ids.join(', ')}
+          {match.evidence.attribution && <><br />{match.evidence.attribution}</>}
+        </p>}
         </section>
         <section className="pair-scores">
           <h3>Điểm cặp đang xem <strong>{formatPercent(match.similarity_percentage)}</strong></h3>

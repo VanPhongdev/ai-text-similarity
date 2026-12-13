@@ -56,7 +56,7 @@ function Operations({ warehouse, stats }) {
   const refs = useAdminData(open ? '/admin/references?limit=5' : null);
   return <Panel title="Thông tin vận hành">
     <div className="ops-info">
-      <span>Đoạn có embedding <b>{number(warehouse?.ready)} / {number(warehouse?.required)}</b></span>
+      <span>{warehouse?.stats.derived_index ? 'Phiên bản' : 'Đoạn'} có embedding <b>{number(warehouse?.ready)} / {number(warehouse?.required)}</b></span>
       <span>Tỷ lệ tương đồng trung bình <b>{stats?.success_checks ? number(stats.avg_overlap) + '%' : '—'}</b></span>
       <button className="button text-button" aria-expanded={open} onClick={() => setOpen(!open)}>Tài liệu cập nhật gần đây</button>
     </div>

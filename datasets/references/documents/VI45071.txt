@@ -1,0 +1,33 @@
+Hoàn toàn tách biệt, khoảng năm 1955, các nhà toán học người Nhật Goro Shimura và Yutaka Taniyama nghi ngờ một liên kết có thể tồn tại giữa các đường cong elliptic và dạng modular, hai lĩnh vực toán học hoàn toàn khác nhau. Được biết đến vào thời điểm đó là giả thuyết Taniyama-Shimura, và (cuối cùng) là định lý modular, nó tự đứng vững, không có kết nối rõ ràng với Định lý cuối cùng của Fermat. Nó được xem là quan trọng, nhưng nó (như định lý của Fermat) được xem là không thể chứng minh được.
+
+Khi nghe Ribet đã chứng minh liên kết của Frey là đúng, nhà toán học người Anh Andrew Wiles, người đã có một niềm đam mê từ thời thơ ấu với Định lý cuối cùng của Fermat và có nền tảng làm việc với đường cong elliptic và các lĩnh vực liên quan, quyết định thử chứng minh giả thuyết Taniyama-Shimura như một cách để chứng minh Định lý Cuối cùng của Fermat. Năm 1993, sau sáu năm làm việc bí mật về vấn đề này, Wiles đã thành công trong việc chứng minh đủ các giả thuyết để chứng minh Định lý Cuối cùng của Fermat. Bản báo cáo của Wiles có quy mô và phạm vi lớn. Một lỗ hổng đã được phát hiện trong một phần của bài báo gốc của ông trong quá trình xem xét lại và cần thêm một năm nữa và hợp tác với một học sinh cũ, Richard Taylor, để giải quyết. Kết quả là, chứng minh được công bố cuối cùng năm 1995 được kèm theo một báo cáo thứ hai nhỏ hơn cho thấy rằng các bước cố định là hợp lệ. Thành tựu của Wiles được báo cáo rộng rãi trong báo chí nổi tiếng và được phổ biến rộng rãi trong các cuốn sách và chương trình truyền hình. Các phần còn lại của dự đoán Taniyama-Shimura-Weil, bây giờ đã được chứng minh và được gọi là định lý Mô đun, sau đó được chứng minh bởi các nhà toán học khác, người đã xây dựng dựa trên công trình của Wiles từ năm 1996 đến năm 2001. Nhờ chứng minh của mình, Wiles được vinh danh và nhận được nhiều giải thưởng, bao gồm giải thưởng Abel năm 2016.
+
+Có một số cách khác để tuyên bố định lý cuối cùng của Fermat có toán học tương đương với câu lệnh ban đầu của vấn đề.
+
+Công việc chính của Diophantus là nghiên cứu cuốn Arithmetica, nhưng trong đó chỉ còn một vài phần công việc của ông là còn tồn tại. Phỏng đoán của Fermat về Định lý Cuối cùng của ông đã được truyền cảm hứng khi đọc một ấn bản mới của một cuốn sách Arithmetica, được Claude Bachet xuất bản và dịch sang tiếng La-tin vào năm 1621.
+
+Vào khoảng năm 1637, Fermat đã viết bài toán cuối cùng của mình trong bản sao của Arithmetica bên cạnh vấn đề tổng bình phương của Diophantus.
+
+Sau cái chết của Fermat năm 1665, con trai của ông, Clément-Samuel Fermat, đã sản xuất một ấn bản mới của cuốn sách (1670) với những nhận xét của cha mình. Mặc dù thời gian đó, nó không hẳn thực sự là một định lý. Sau này, nó đã được biết đến như Định lý Cuối cùng của Fermat bởi vì nó là tập cuối của các định lý được khẳng định của Fermat mà vẫn không được chứng minh.
+
+Taylor và chứng minh của Wiles dựa vào các kỹ thuật của thế kỷ 20. Cách chứng minh của Fermat có thể đã được có bản hóa bằng cách so sánh.
+
+Với những dòng viết tay đó, nhà toán học người Pháp Pierre de Fermat đã chính thức buông lời thách đố đối với thế hệ các nhà toán học sau ông. Nhiều nhà toán học đã dành cả cuộc đời để cố chứng minh định lý phát biểu nghe có vẻ hết sức đơn giản này.
+
+Hành trình mấy trăm năm để giải lời thách đố, cùng với sự phức tạp của lời giải hàng trăm trang, từ bao thế hệ các nhà toán học đã làm người ta vừa nghi ngờ dòng ghi chú của Fermat, vừa tò mò, thán phục ông.
+
+Tuy vậy, năm 1908, định lý Fermat đột ngột gây được sự chú ý trở lại nhờ công của một nhà công nghiệp và tiến sĩ toán người Đức tên là Paul Wolfskehl. Do gặp phải một chuyện bất hạnh trong đời sống riêng, ông quyết định sẽ tự sát vào lúc nửa đêm. Trong khi chờ đợi, ông tình cờ đọc một chứng minh của Kummer liên quan đến định lí Fermat. Chìm đắm trong sự suy tư, ông vượt qua giờ phút định mệnh lúc nào không biết. Sự đam mê toán học đã hồi sinh cuộc đời ông. Ông quyết định dành gần hết gia sản của mình lập nên giải thưởng Wolfshehl dành tặng cho người nào tìm ra lời giải của định lý Fermat. Trị giá giải thưởng là 100.000 mác tương đương 1,75 triệu USD, lớn hơn giải Nobel.
+
+Trong tháng 7 và tháng 8 năm 1993, Nick Katz, đồng nghiệp của Wiles tại Đại học Princeton, trao đổi email với ông về những điểm chưa hiểu rõ, trong đó nhắc rằng trong chứng minh của ông có 1 sai lầm căn bản.
+
+Tháng 9 năm 1993, Wiles nhận ra chỗ sai và cố gắng sửa. Trong ngày sinh nhật của vợ ông, ngày 6 tháng 10, bà nói chỉ cần quà sinh nhật là một chứng minh đúng, thế nhưng, dù đã cố gắng hết sức, Wiles vẫn không làm được.
+
+Tháng 11 năm 1993, ông gởi email công bố là có trục trặc trong phần của chứng minh đó của mình.
+
+Sau nhiều tháng thất bại trong việc tìm hướng giải quyết, Wiles sắp chịu thua. Trong tuyệt vọng, ông yêu cầu giúp đỡ. Richard Taylor, một sinh viên cũ của ông, đã tới Princeton cùng nghiên cứu với ông.
+
+Tháng 9 năm 1994, ông quay lại nghiên cứu một vấn đề căn bản mà chứng minh của ông được xây dựng dựa trên đó.
+
+Ngày 19 tháng 9 năm 1994 phát hiện cách sửa chữa chỗ trục trặc đơn giản và đẹp, dựa trên một cố gắng chứng minh đã làm 3 năm trước. Sau khi coi lại cẩn thận, ông mừng rỡ nói với phu nhân là đã làm được.
+
+Tháng 8 năm 1995 hội thảo ở Đại học Boston, giới toán học công nhận chứng minh là đúng.

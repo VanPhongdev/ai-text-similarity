@@ -1,0 +1,29 @@
+Trong toán học, dãy là một họ có thứ tự các đối tượng toán học và cho phép lặp lại các phần tử trong đó. Giống như tập hợp, nó chứa các phần tử (hay còn gọi là số hạng). Số các phần tử (có thể vô hạn) được gọi là độ dài của dãy số. Trái với tập hợp, một phần tử có thể xuất hiện nhiều lần trong dãy và cũng trái với tập hợp, thứ tự trong dãy cũng quan trọng. Trong định nghĩa chính thức, dãy được định nghĩa là hàm số từ tập các số tự nhiên (số vị trí các phần tử trong dãy) sang các phần tử tại vị trí đó. Thuật ngữ dãy được tổng quát hoá thành họ sắp chỉ số (họ sắp chỉ số được định nghĩa là hàm số từ một tập chỉ số tuỳ ý).
+
+Thứ tự của phần tử trong dãy rất quan trọng. Trong dãy, có thể có một hoặc không phần tử đứng trước (hoặc sau) các phần tử còn lại, trong khi đó các phần tử còn lại sẽ luôn có ít nhất một phần tử đứng trước và ít nhất một phần tử đứng sau. Lấy ví dụ, (M, A, R, Y) là dãy các chữ cái với chữ 'M' đứng trước và chữ 'Y' đứng cuối, do đó chữ 'M' có ba phần tử đứng sau nhưng không có phần tử đứng trước. Dãy này khác với (A, R, M, Y).
+
+Dãy có thể được coi là danh sách các phần tử dưới một thứ tự cụ thể nào đó. Dãy rất hữu dụng trong một lượng lớn môn học nghiên cứu các hàm số, không gian, và các cấu trúc toán học khác có sử dụng tính hội tụ của dãy. Cụ thể, dãy là cơ sở để học và nghiên cứu chuỗi, và cả hai đều là thành phần quan trọng trong các phương trình vi phân và trong giải tích. Dãy nói riêng cũng là chủ đề thú vị của riêng chúng, một số được nghiên cứu riêng và một số được dùng để làm câu đố, ví dụ như nghiên cứu dãy các số nguyên tố.
+
+Một ví dụ không bao gồm số của dãy là dãy các hàm số, trong đó mỗi phần tử của dãy là hàm số có hình dạng được xác định bởi chỉ số của hàm số đó trong dãy.
+
+Trong một số trường hợp khi các phần tử trong dãy có quan hệ gần gũi với các số tự nhiên và có mẫu nhận dạng dễ nhìn, thì tập chỉ số có thể suy ra được bằng cách liệt kê vài phần tử đầu tiên. Lấy ví dụ, tập các bình phương của các số lẻ có thể ký hiệu theo một trong năm cách sau.
+
+Dãy mà phần tử có quan hệ với phần tử đứng trước nó thường được định nghĩa bằng đệ quy. Cách định nghĩa này khác với định nghĩa dãy có các phần tử là giá trị của hàm số của vị trí của chúng.
+
+Để có thể định nghĩa bằng đệ quy, ta cần một luật, hay quy tắc, được gọi là quan hệ lặp lại để xây dựng mỗi phần tử trong dãy dựa trên các phần tử đứng trước đó. Bên cạnh đó yêu cầu cần phải định nghĩa hay xác định trước phần tử đứng đầu (hay còn gọi là phần tử khởi tạo) để các phần tử đứng sau có thể được tính bằng quan hệ. Công thức suy ra được từ quan hệ đó được gọi là công thức truy hồi hoặc hệ thức truy hồi.
+
+Theo quan điểm của lý thuyết tập hợp, dãy là một ánh xạ a: X Y, trong đó X là tập hợp số tự nhiên, hoặc tập con của tập số tự nhiên nhỏ hơn / lớn hơn một số tự nhiên m nào đó.
+
+Đôi khi, dãy hữu hạn cũng có thể được xem là vô hạn với các phần tử thừ thứ m trở đi là bằng nhau.
+
+Khi các phần tử của dãy nhận giá trị trong một tập hữu hạn n phần tử, các bài toán về dãy hữu hạn được xem xét trong toán học tổ hợp (với các khái niệm chỉnh hợp, hoán vị, dãy có lặp,...) gồm bài toán đếm, bài toán liệt kê và bài toán tồn tại.
+
+Bài toán đếm: đếm số các dãy (hữu han) của một tập hợp thoả mãn một hoặc một số tính chất nào đó.
+
+Bài toán liệt kê:liệt kê toàn bộ các dãy (hữu hạn) của một tập hợp thoả mãn một hoặc một số tính chất nào đó.
+
+Bài toán tòn tại: xét xem các dãy (hữu hạn) của một tập hợp thoả mãn một hoặc một số tính chất nào đó có tốn tại không?
+
+Khi các phần tử của một dãy vô hạn thuộc một không gian metric (trong không gian có khái niệm khoảng cách giữa hai phần tử) chẳng hạn các dãy số thực,dãy hàm hoặc không gian tôpô (trong đó có khái niệm lân cận) các bài toán về dãy liên quan tới khái niệm giới hạn, tính hội tụ, phân kỳ.
+
+Trong khoa học máy tính, khái niệm dãy (hữu hạn) thể hiện cụ thể thành các danh sách (tuyến tính), mảng, ngăn xếp, hàng đợi... là những cấu trúc dữ liệu quan trọng.

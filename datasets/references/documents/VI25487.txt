@@ -1,0 +1,43 @@
+Mạng điện thoại điều khiển kết nối và truyền dẫn, thực hiện nối những người dùng liên quan với nhau và truyền dẫn tín hiệu.
+
+Sự phát triển của kỹ thuật dẫn đến ngày nay mạng điện thoại có nhiều công năng hơn, như truyền fax, internet,... và bên cạnh đôi dây nối truyền thống thì có những cách thức phương tiện truyền dẫn mới.
+
+Có bốn cách điện thoại kết nối vào mạng điện thoại sử dụng ngày nay: phương pháp truyền thống điện thoại cố định, dùng dây điện kết nối truyền tín hiệu vào một vị trí cố định; loại điện thoại không dây, dùng cả sóng vô tuyến truyền tín hiệu tương tự hoặc kỹ thuật số; điện thoại vệ tinh, dùng vệ tinh liên lạc; và VoIP (điện thoại qua giao thức Internet), dùng với kết nối Internet băng thông rộng.
+
+Giữa hai người dùng, việc truyền nhận qua mạng có thể dùng cáp quang, kết nối điểm-điểm sóng vi ba hay qua vệ tinh.
+
+Việc xác định người phát minh ra điện thoại (Antonio Meucci hay Johann Philipp Reis hoặc Alexander Graham Bell) vẫn còn tranh cãi.
+
+Một thuê bao A gọi cho một thuê bao B thì tín hiệu (cụ thể là giọng nói) của thuê bao A được chuyển đổi thành tín hiệu điện và chuyển đến tổng đài. Ở đây một nhân viên trực tổng đài có nhiệm vụ gạt cần chuyển mạch sang thuê bao B và cuộc điện đàm được diễn ra. Nhưng nếu thuê bao B đang bận thì cuộc điện thoại đó sẽ bị rớt.
+
+Năm 1860, một giáo viên người Đức Philippe Reiss thực hiện một máy có thể truyền những âm thanh về nhạc bằng cách dùng điện.
+
+Ông đã thành công trong việc kinh doanh máy của ông nhưng nó vẫn còn yếu kém và không có khả năng truyền lời nói. Tuy nhiên ông Reiss đã tiến đến rất gần cái có thể gọi là điện thoại. Phát minh của P. Reiss được trình bày tại Mỹ.
+
+Hai người Mỹ, Alexander Graham Bell và Eliza Gray cuối cùng thực hiện được máy điện thoại. Graham Bell làm được nhiều mẫu máy truyền âm thanh và năm 1875 cho ra đời hệ thống điện tín hoàn chỉnh. Elisha Gray làm việc cùng lĩnh vực và ngày 14/02/1876, cả hai cùng trình bằng sáng chế điện thoại của họ.
+
+Lịch sử chỉ giữ lại tên của Bell bởi vì sau cuộc tranh chấp pháp luật, Bell được thắng kiện với bằng phát minh số 174465 ngày 7/03/1876.
+
+Tuy nhiên không một điện thoại nào dùng được. Phải đợi đến tháng 6 năm 1876 người ta mới thấy lần đầu tiên điện thoại hoạt động tại hội chợ triễn lãm ở Philadelphie. Điện thoại vào Hoa Kỳ từ năm 1877 sau khi hãng Bell Telephone Company sáng lập.
+
+Cuối năm 1877, Frédérick Gower, người Mỹ, cải thiện máy của Bell và hệ thống của ông được lắp đặt tại Paris năm 1879. Đó là trung tâm điện thoại đầu tiên của nước Pháp.
+
+Tổng đài điện thoại đầu tiên được đi vào hoạt động là tại New Haven, bang Connecticut, Mỹ. Vào ngày 21/2/1878, cuốn danh bạ điện thoại đầu tiên trên thế giới được xuất bản bởi công ty điện thoại New Haven với 1 trang duy nhất liệt kê tên của 50 người đã quyên góp cho công ty nhưng không hề có một số điện thoại nào kèm theo.
+
+Nó chủ yếu được dùng để ghi nhận công lao của những nhà tài trợ, hoàn toàn khác xa với mục đích tra cứu của những cuốn sổ danh bạ mà ngày nay chúng ta vẫn dùng.
+
+Những chiếc điện thoại thời kỳ đầu chỉ để dành cho những người giàu có sử dụng và hiếm thấy có những thiết kế đa dạng mà hầu hết đều rất kiểu cách và cầu kì với nét đặc trưng là có 2 đầu: một ống nói và ống nghe.
+
+Chiếc bốt điện thoại khi mới ra đời đã từng được xem là một xu hướng trong tương lai khi mà chúng giúp bạn có thể gọi cho bất cứ ai khi đi trên đường.
+
+Nhưng thực ra những đóng góp của Apple với công nghệ màn hình cảm ứng phải được ghi nhận từ năm 1983 với mẫu điện thoại để bàn cảm ứng Ciara, tiền đề cho một bước tiến lớn trong ngành công nghệ thông tin.
+
+Hiện nay có những hãng smartphone nổi tiếng như Apple, Samsung với những siêu phẩm như IPhone, Samsung Galaxy, Samsung Galaxy Note, Huawei, Oppo, Xiaomi...
+
+Thuật ngữ điện thoại IP (IP Telephony) thường dùng để chỉ phương pháp kết nối máy điện thoại tới tổng đài hoặc trung kế sử dụng Giao thức Internet hay phương pháp truyền tín hiệu thoại (VoIP) qua giao thức Internet VoIP. Tuy vậy, trên thực tế, thông thường hai khái niệm vẫn được dùng lẫn cho nhau.
+
+Điện thoại truyền thống dựa trên công nghệ chuyển mạch kênh (curcuit switching) và vì vậy đòi hỏi phải có đường kết nối trực tiếp và dành riêng cho mỗi điểm dầu cuối. Chi phí lắp đặt, bảo dưỡng lớn cũng như khó thêm, bớt, thay đổi hay di chuyển thiết bị đầu cuối. Ngược lại, công nghệ IP là công nghệ chuyển gói tin (packet switching) cho phép sử dụng chung một đường kết nối cho nhiều kênh thoại hoặc kết hợp cùng với dữ liệu mang lại tính kinh tế cao hơn cũng như cho phép thêm, bớt, thay đổi, di chuyển thiết bị đầu cuối dễ dàng.
+
+Thay vì việc sử dụng một đường kết nối trực tiếp và dành riêng để nối máy điện thoại tới hệ thống chuyển mạch như tổng đài hoặc trung kế (PaBX), điện thoại IP sử dụng kết nối Ethernet của mạng IP cho mục đích này. Điện thoại có thể được kết nối tới PaBX thông qua hạ tầng mạng LAN hoặc mạng WAN. Một số nhà cung cấp viễn thông còn cung cấp dịch vụ SIP qua đó thuê bao có thể nối trực tiếp máy điện thoại vào Internet. Đầu cuối của công nghệ điện thoại IP thường là các máy điện thoại được thiết kế riêng hoặc một phần mềm chạy trên máy tính. Chi phí để triển khai điện thoại IP thường lớn hơn so với điện thoại thường nhưng ngược lại, chi phí vận hành, quản lý, khai thác sẽ giảm đáng kể đồng thời chất lượng cuộc gọi và khả năng sử dụng điện thoại và tiếp nhận cuộc gọi được tăng lên.
+
+Công nghệ Truyền giọng nói qua IP (VoIP) chủ yếu liên quan tới việc chuyển các tín hiệu thoại thành các gói tin IP và truyền qua hạ tầng Internet. Một số ví dụ như các dịch vụ 171, 177, 178, Skype, Yahoo Voice v.v. Tùy theo dịch vụ, người sử dụng có thể sử dụng điện thoại bình thường vẫn có thể tận dụng được lợi thế về chi phí do điện thoại Internet mang lại. Lợi ích chính của VoIP là mang lại lựa chọn cho khách hàng về một dịch vụ thoại có chất lượng thấp hơn nhưng cũng có chi phí rẻ hơn và thường áp dụng cho các dịch vụ Điện thoại đường dài.

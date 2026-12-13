@@ -1,0 +1,21 @@
+TCSC (Thyristor controlled series capacitor) là một thiết bị dùng trong truyền tải điện, để nâng cao khả năng ổn định của hệ thống điện, đặc biệt là khả năng ổn định động trong chế độ sự cố.
+
+Cấu tạo của TCSC bao gồm các tụ điện tĩnh nối tiếp (fixed series capacitor - FC) có điện dung C được nối song song với cuộn dây điện cảm có điều chỉnh dòng điện bằng thyristor (Thyristor Controlled Reactor - TCR).
+
+Ngoài ra, nó còn có các cơ chế bảo vệ như: ổn định tụ, khe hở phóng điện, máy cắt (circuit breaker CB)và dao cách ly. Các phương thức bảo vệ sẽ được trình bày ở phần sau.
+
+Máy cắt MC dùng để đưa TCSC vào hoạt động hoặc cắt ra khỏi lưới khi có yêu cầu hoặc sự cố. Vì tụ điện C rất nhạy cảm với điện áp đặt trên tụ nên khi dòng điện chạy qua tụ lớn, đặc biệt trong chế độ sự cố ngắn mạch, tăng, cần phải có cơ chế chống quá áp cho tụ.
+
+Bảo vệ cho tụ điện C gồm nhiều cấp. Đầu tiên là van chống quá áp VAR là một điện trở phi tuyến, bình thường có trị số rất lớn. Khi và đạt tới ngưỡng làm việc của VAR, điện trở của VAR giảm rất nhanh, cho phép dòng qua VAR, nhờ đó, giảm điện áp dư trên tụ C.
+
+Khi dòng ngắn mạch duy trì có thể làm hỏng VAR, trong trường hợp này, khe mồi phóng điện K sẽ hoạt động. Dòng ngắn mạch sẽ chạy qua K và máy biến dòng. Khi tới ngưỡng tác động, Rơ le sẽ có tín hiệu đống máy cắt MC. Do đó, toàn bộ các phần tử của TCSC và VAR được nối tắt.
+
+Khi đã nối tắt TCSC, có thể đóng dao cách ly DCL vào để nối tắt lâu dài tụ. Ngoài ra còn nhiều cơ chế khác bảo vệ cho TCSC hoạt động tốt.
+
+Hiện nay, thuật toán điều khiển TCSC vẫn còn là vấn đề cần đang cần được nghiên cứu. Thuật toán điều khiển TCSC ảnh hưởng lớn đến khả năng giữ được ổn định động của hệ thống điện.
+
+Dễ thấy, các điều khiển dạng rời rạc, nếu thực hiện đúng sẽ mang lại hiệu quả tối đa. Tuy nhiên chọn đúng thời điểm tác động và thực hiện điều khiển được là nội dung hết sức quan trọng. Mục này sẽ xem xét vấn đề tạo các tác động điều khiển hiệu quả cho TCSC.
+
+Bây giờ căn cứ vào dấu của có thể quyết định được thời điểm đóng cắt tối ưu. Nếu tại thời điểm đang xét có dấu âm, có nghĩa là việc trì hoãn tác động sẽ có lợi do hàm mục tiêu W giảm (không đưa ra tác động tại ). Nếu tại thời điểm xét >0 việc điều chỉnh ngay dung lượng bù là cần thiết để hàm mục tiêu W không tăng thêm.
+
+Biểu thức trên luôn luôn dương chứng tỏ điều khiển theo tín hiệu dòng điện đạt được hiệu quả ở mọi phạm vi dao động góc lệch và biến thiên tần số quay s của máy phát.

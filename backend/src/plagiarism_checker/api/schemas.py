@@ -155,6 +155,7 @@ class Preprocessing(BaseModel):
 
 
 class ReferenceHit(BaseModel):
+    evidence: dict | None = None
     ma_phien_ban_tai_lieu: int
     reference_key: str
     pair_id: str
@@ -182,6 +183,8 @@ class RankedReference(ReferenceHit):
 
 
 class Segment(BaseModel):
+    marked_ranges: list[list[int]] | None = None
+    original_range: list[int] | None = None
     ma_doan_dau_vao: int | None = None
     thu_tu_doan: int
     noi_dung_goc: str
@@ -384,6 +387,7 @@ class AdminCheck(BaseModel):
 
 
 class EvaluationResults(BaseModel):
+    profile: dict | None = None
     threshold_results: list[dict] | None
     independent_test_results: list[dict] | None
     viepaws_results: list[dict] | None

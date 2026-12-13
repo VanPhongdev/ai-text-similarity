@@ -1,0 +1,41 @@
+Gồm các cá thể cùng một loài, có chung một vốn gen, giữa chúng thường có quan hệ sinh sản.
+
+Ví dụ dễ hình dung hơn cả về một quần thể là một đàn voi thường tụ tập với nhau, trải qua nhiều đời cùng sống ở một nơi. Giữa chúng thường có quan hệ họ hàng, che chở bảo vệ lẫn nhau và các voi con thường được sinh ra trong đàn (hình 1). Một ví dụ khác về quần thể là một đàn toàn cá chép trong cùng một ao đã trải qua vài thế hệ sống chung với nhau. Đàn cá này rõ ràng là không thể vượt qua ao mà chúng đang sống để sang ao bên cạnh được - nghĩa là nó cách ly với quần thể cũng là cá chép ở ao liền kề.
+
+Cấu trúc giới tính là tỉ lệ số cá thể đực/cái của quần thể. Cấu trúc giới tính trong thiên nhiên và trong tổng số các cá thể mới sinh thường là 1:1. Tuy nhiên tỉ lệ này luôn thay đổi phụ thuộc vào đặc tính của loài, tập tính sinh sản, điều kiện môi trường, sức sống của các cá thể đực/cái. Điều này cho thấy tiềm năng sinh sản của quần thể, giúp con người chủ động điều chỉnh tỉ lệ đực cái, phù hợp cho nhu cầu sản xuất và khai thác bền vững tài nguyên.
+
+Cấu trúc sinh sản là tỉ lệ đực/cái trong đàn sinh sản. Tỉ lệ này phụ thuộc vào tập tính sinh sản của từng loài, nhằm nâng cao khả năng thụ tinh cho trứng hay sức sống của thế hệ con cái, tăng tỉ lệ sống sót,...
+
+Đời sống của sinh vật thường gồm 3 nhóm tuổi sinh thái: trước sinh sản, sinh sản, sau sinh sản. Thành phần nhóm tuổi là tỉ lệ 3 nhóm tuổi đó trong quần thể, và phụ thuộc vào: tuổi thọ trung bình của loài, vùng phân bố, điều kiện sống, khả năng sống sót của từng nhóm tuổi. Nghiên cứu thành phần nhóm tuổi cho ta thấy được sự phát triển của quần thể trong tương lai.
+
+Tháp phát triển: Đáy rộng, đỉnh nhọn dần chứng tỏ số con non nhiều, số cá thể già ít, tỉ lệ sinh nhiều, tử ít.
+
+Tháp ổn định: đáy rộng vừa phải, canh tháp gần như thẳng đứng chứng tỏ tỉ lệ sinh/tử xấp xỉ nhau.
+
+Tháp suy thoái: đáy hẹp, đỉnh rộng chứng tỏ tỉ lệ tử nhiều, sinh ít, nhiều cá thể già, ít con non.
+
+Sự phân bố cá thể là sự chiếm cứ không gian của các cá thể trong sinh cảnh, phụ thuộc vào điều kiện môi trường và tập tính của loài.
+
+Phân bố đều khi điều kiện môi trường đồng nhất, các cá thể có tính lãnh thổ cao. Dạng phân bố này hiếm gặp trong tự nhiên.
+
+Phân bố theo nhóm khi điều kiện môi trường không đồng nhất, các cá thể có xu hướng tụ lại với nhau. Dạng phân bố này hay gặp trong tự nhiên.
+
+Phân bố ngẫu nhiên là dạng trung gian của hai dạng trên, khi điều kiện môi trường đồng nhất, các cá thể không có tính lãnh thổ cao cũng không có xu hướng tụ lại. Dạng phân bố này cũng ít gặp trong tự nhiên.
+
+Kích thước là tổng số cá thể, khối lượng hoặc năng lượng trong quần thể phù hợp với nguồn sống, không gian mà nó chiếm cứ. Những loài có kích thước cơ thể nhỏ thường tồn tại trong quần thể có kích thước lớn và ngược lại, những loài có kích thước cơ thể lớn thường sống trong quần thể có kích thước nhỏ. Mối quan hệ này bị kiểm soát chủ yếu bởi nguồn nuôi dưỡng của môi trường và đặc tính thích nghi của từng loài.
+
+Trong công thức trên, mỗi số hạng có thuộc tính riêng, đặc trưng cho loài và phụ thuộc vào môi trường.
+
+Mức tối thiểu đặc trưng cho loài, là mức đảm bảo đủ khoảng cách cho các cá thể có khả năng duy trì và phát triển số lượng, để thực hiện các mối quan hệ nội bộ giữa các cá thể với nhau (như mối quan hệ sinh sản, hỗ trợ, hiệu quả nhóm...); cũng như duy trì vai trò của quần thể trong thiên nhiên. Dưới mức này, quần thể sẽ bị suy thoái và diệt vong.
+
+Mức tối đa: là số lượng của quần thể có thể đạt được tương ứng với các điều kiện của môi trường. Vì vậy mức tối đa của kích thước quần thể phụ thuộc vào điều kiện sống của môi trường và các yếu tố sinh thái khác (cạnh tranh, bệnh tật...). Theo quy luật chung thì số lượng quần thể có thể phát triển tới mức vô hạn. Nhưng trên thực tế, không gian và nguồn sống của môi trường có hạn và luôn bị chia sẻ cho những loài khác, quần thể khác nên kích thước quần thể chỉ có thể phát triển tới một giới hạn tối đa cân bằng với điều kiện môi trường.
+
+Mật độ là số lượng, khối lượng hay năng lượng cá thể của quần thể trên một đơn vị diện tích hay thể tích mà quần thể sinh sống. Nó cũng chỉ ra khoảng cách trung bình giữa các cá thể trong vùng phân bố của quần thể.
+
+Mật độ có ý nghĩa sinh học lớn, như một tín hiệu sinh học thông tin cho quần thể về trạng thái số lượng thưa hay mau để tự điều chỉnh. Khi số lượng cá thể tăng lên sẽ làm cho mật độ quần thể tăng. Điều này kéo theo việc nguồn sống của môi trường giảm đi, ô nhiễm môi trường. Do vậy mà sức sinh sản giảm, bệnh tật tăng lên làm cho nhiều cá thể bị chết, số lượng cá thể và mật độ giảm đi. Mật dộ giảm thì nguồn sống của môi trường cung cấp cho cá thể lại nhiều lên, sự ô nhiễm môi trường giảm đi, sức sống, sức sinh sản của cá thể tăng lên làm số lượng cá thể tăng. Quá trình này lặp đi lặp lại giúp quần thể duy trì số lượng phù hợp với điều kiện môi trường. Và theo đó mật độ cũng chi phối hoạt động sinh lý của cá thể.
+
+Đối với quần thể vi sinh vật: đếm số lượng khuẩn lạc trong một thể tích môi trường nuôi cấy xác định.
+
+Thực vật nổi (phytoplankton), động vật nổi (zooplankton): đếm số lượng cá thể trong một thể tích nước xác định.
+
+Động vật lớn: Quan sát trực tiếp hoặc gián tiếp: đếm tổ (chim), dấu chân (trên đường di kiếm ăn), số con bị mắc bẫy...

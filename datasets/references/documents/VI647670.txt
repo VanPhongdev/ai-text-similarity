@@ -1,0 +1,31 @@
+Điểm kỳ dị kỹ thuật là điểm quy chiếu giả định xảy ra khi nền công nghệ phát triển gia tốc tạo ra hiệu ứng phi mã khiến cho trí thông minh nhân tạo sẽ vượt qua trí tuệ và khả năng khống chế của con người. Những khả năng của một trí thông minh như vậy là bất khả tri, một khi xuất hiện kỳ dị kỹ thuật các sự kiện tiếp sau đó sẽ không thể dự đoán và tiên lượng được.
+
+Chính vì thế điểm kỹ dị kỹ thuật còn được coi là một chân trời sự kiện mà sau thời điểm này các sự kiện sẽ không thể tiên đoán hay hiểu được.
+
+Một số nhà phân tích cho rằng kỳ dị sẽ xảy ra ở một thời điểm nào đó trong thế kỷ 21, dù những con số ước tính của họ có khác biệt.
+
+Một kỳ dị kỹ thuật bao gồm khái niệm của một sự bùng nổ trí thông minh, một thuật ngữ đã được I. J. Good đặt ra năm 1965. Dù tiến bộ kỹ thuật đã tăng tốc, nó vẫn bị giới hạn bởi trí thông minh căn bản của trí óc con người, vốn, theo Paul R. Ehrlich, đã không có thay đổi gì nhiều trong hàng nghìn năm. Tuy nhiên, với năng lực ngày càng gia tăng của máy tính và các công nghệ khác, có thể cuối cùng nó sẽ có khả năng tạo ra một loại máy thông minh hơn loài người. Nếu trí thông minh vượt loài người được tạo ra, dù bằng cách khuếch đại trí thông minh của con người hay trí thông minh nhân tạo, nó sẽ mang lại những khả năng giải quyết vấn đề và sáng tạo cao hơn con người, thì khi ấy nó có thể thiết kế một cỗ máy có khả năng lớn hơn, hay tự viết lại các mã nguồn của mình để trở nên thông minh hơn. Cỗ máy có khả năng cao hơn này sau đó lại có thể tiếp tục thiết kế ra một cỗ máy khác với khả năng lớn hơn. Những sự lặp lại này có thể tăng tốc, dẫn tới sự tự cải thiện đệ quy, có khả năng co phép sự thay đổi lớn về lượng trước khi bất kỳ một giới hạn trên nào được các quy luật vật lý hay tính toán lý thuyết bắt đầu.
+
+Nhiều nhà công nghệ học và học giả nổi tiếng tranh cãi về khả năng của một kỳ dị kỹ thuật, gồm cả Jeff Hawkins, John Holland, Jaron Lanier, và Gordon Moore, người có định luật (định luật Moore) thường được nêu ra hỗ trợ cho khái niệm này.
+
+Vinge cũng quảng bá khái niệm trong các tiểu thuyết khoa học viễn tưởng như Marooned in Realtime (1986) và A Fire Upon the Deep (1992). Cuốn Maroon in Realtime được đặt trong bối cảnh một thế giới đang gia tốc thay đổi nhanh chóng dẫn tới sự xuất hiện của ngày càng nhiều công nghệ phức tạp với khoảng cách thời gian ngày càng thu hẹp, cho tới một điểm vượt ngoài tầm hiểu biết của con người. Cuốn A Fire Upon the Deep bắt đầu với một miêu tả tưởng tượng về sự tiến hóa của một siêu trí thông minh vượt quá các giai đoạn phát triển theo hàm mũ chấm dứt trong một siêu nghiệm, hầu như có quyền lực vô hạn không thể hiểu nổi với con người. Nó cũng đặt giả thiết rằng sự phát triển không chỉ dừng lại ở mức độ này.
+
+Các giao diện máy tính/con người có thể quá gắn kết tới mức người dùng có thể được coi một cách hợp lý là trí thông minh siêu phàm.
+
+Khoa học sinh học có thể tìm ra những cách thức để cải thiện trí tuệ tự nhiên của con người.
+
+Cuốn sách khoa học thường thức The Spike (1997) của Damien Broderick đã lần đầu tiên điều tra chi tiết kỳ dị kỹ thuật.
+
+Năm 2000, Bill Joy, một chuyên gia công nghệ nổi bật và người sáng lập Sun Microsystems, đã lên tiếng lo ngại về những nguy hiểm tiềm tàng của kỳ dị.
+
+Năm 2005, Ray Kurzweil đã xuất bản The Singularity is Near, đưa ý tưởng kỳ dị tới truyền thông đại chúng cả qua việc tiếp cận cuốn sách và một chiến dịch quảng cáo bao gồm cả một lần xuất hiện trên The Daily Show with Jon Stewart. Cuốn sách gây ra nhiều tranh cãi kịch liệt, một phần bởi những dự đoán không tưởng của Kurzweil trái ngược hoàn toàn với những người khác, những hình ảnh đen tối về những khả năng của kỳ dị. Kurzweil, những lý thuyết của ông, và những tranh cãi xung quanh nó là chủ đề của bộ phim tài liệu của Barry Ptolemy Transcendent Man.
+
+Hầu hết các biện pháp được đề xuất để tạo ra các trí tuệ siêu nhiên hay transhuman rơi vào một trong hai tiêu chí, khuếch đại trí thông minh của trí não con người và trí thông minh nhân tạo. Có rất nhiều biện pháp được suy đoán để tạo ra sự gia tăng trí thông minh, và bao gồm kỹ thuật y sinh, kỹ thuật gien, các loại thuốc hưng trí, những hỗ trợ trí thông minh nhân tạo, các giao diện não bộ-máy tính trực tiếp và lưu trữ thông tin não bộ (mind uploading). Sự tồn tại của nhiều con đường tới một sự bùng nổ trí thông minh khiến một kỳ dị càng dễ xảy ra hơn; nếu một kỳ dị không xảy ra tất cả các biện pháp đó đều thất bại.
+
+Một sự bùng nổ trí thông minh có xảy ra hay không sẽ phụ thuộc vào ba yếu tố. Đầu tiên, yếu tố tăng tốc, là những sự tăng cường trí thông minh mới được hiện thực bởi mỗi sự cải thiện trước đó. Ngược lại, khi trí thông minh trở nên tân tiến hơn, những tân tiến hơn nữa sẽ trở nên ngày càng phức tạp, có thể vượt quá ưu thế của trí thông minh đã gia tăng. Mỗi sự cải tiến phải có khả năng sinh ra ít nhất một hay nhiều cải tiến, theo trung bình, để kỳ dị có thể tiếp diễn. Cuối cùng, có vấn đề về một giới hạn trên phần cứng. Việc thiếu vắng máy tính lượng tử, cuối cùng các quy luật của vật lý sẽ ngăn cản bất kỳ sự cải tiến nào tiếp nữa.
+
+Có hai sự độc lập logic, nhưng tăng cường lẫn nhau, những hiệu ứng gia tốc: những sự gia tăng ở tốc độ tính toán, và những cải tiến với thuật toán được sử dụng. Sự gia tăng tốc độ tính toán đã được tiên đoán bởi Quy luật Moore và dự đoán những cải tiến trong phần cứng, và khá tương thích với tiến bộ công nghệ trước đó. Mặt khác, hầu hết các nhà nghiên cứu trí thông minh nhân tạo tin rằng phần mềm quan trọng hơn phần cứng.
+
+Đầu tiên là những cải tiến về tốc độ mà trí não có thể hoạt động. Dù là con người hay trí thông minh nhân tạo, phần cứng tốt hơn là gia tăng tốc độ cải tiến phần cứng trong tương lai. Quá đơn giản hóa, Định luật Moore cho rằng nếu sự nhân đôi tốc độ đầu tiên cần 18 tháng, lần thứ hai sẽ mất 18 tháng chủ quan; hay 9 tháng khách quan, sau đó, bốn tháng, hai tháng, và tiếp tục tới một kỳ dị về tốc độ. Một giới hạn trên về tốc độ cuối cùng cũng có thể chạm tới, dù không rõ nó sẽ cao tới mức nào.
+
+Khó để so sánh trực tiếp phần cứng dựa trên silicon với những neuron. Nhưng lưu ý rằng tốc độ nhận thức của máy tính đang tiếp cận với những khả năng của con người, và rằng khả năng này dường như đòi hỏi 0.01% của khối lượng não. Phép loại suy này cho thấy rằng phần cứng máy tính hiện đại ở trong một vài bậc của tầm mức của mức độ mạnh như não người.

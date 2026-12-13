@@ -1,0 +1,7 @@
+IBM, viết tắt của International Business Machines, là một tập đoàn về công nghệ máy tính đa quốc gia có trụ sở tại Armonk, New York, Mỹ. IBM được thành lập năm 1911 tại Thành phố New York, lúc đầu có tên là Computing Tabulating Recording (CTR) và đổi thành International Business Machines vào năm 1924.
+
+IBM là nhà thầu chuyên sản xuất và kinh doanh phần cứng, phần mềm của máy tính, cơ sở hạ tầng, dịch vụ máy chủ và tư vấn trong nhiều lĩnh vực từ máy tính lớn đến công nghệ na nô.
+
+Với hơn 350.000 nhân viên, IBM là công ty tin học lớn nhất thế giới. IBM có đội ngũ kỹ sư và nhân viên tư vấn tại 170 quốc gia. IBM còn có 8 phòng thí nghiệm trên thế giới. Nhân viên của IBM đã giành được 5 giải Nobel, 5 giải thưởng Turing - Giải thưởng Nobel của giới Công nghệ thông tin, 5 huy chương công nghệ quốc gia.
+
+Khởi đầu công ty IBM là một công ty sản xuất máy lập bảng gần Herman Hollerith, trong Broome county, New York. Ngày 16 tháng 6 năm 1911, IBM hợp nhất thành Computing Tabulating Recording Corporation (CTR) và được đăng ký vào sở giao dịch chứng khoán New York vào năm 1916. IBM sử dụng tên hiện thời vào năm 1924 khi trở thành một trong 500 công ty trong bảng xếp hạng Fortune 500. Trong thế chiến 2, công ty này cũng đã sản xuất khoảng 346.500 khẩu M1 Carbine trước khi hoàn toàn hoạt động trong lĩnh vực công nghệ thông tin.

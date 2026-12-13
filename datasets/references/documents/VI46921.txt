@@ -1,0 +1,27 @@
+Âm vị học tiếng Việt là môn học nghiên cứu về cách phát âm tiếng Việt. Bài viết này tập trung vào các chi tiết kỹ thuật trong việc phát âm tiếng Việt viết bằng chữ Quốc ngữ.
+
+Các tài liệu ngôn ngữ học ở Việt Nam sử dụng nhiều kiểu ký hiệu ngữ âm khác nhau để ký âm tiếng Việt. Để biểu thị cùng một âm nào đó trong khi tác giả này thì ghi âm đó bằng ký hiệu này thì tác giả khác lại ghi bằng ký hiệu khác. Cùng một ký hiệu lại có thể biểu thị những âm khác nhau tuỳ từng tác giả. Người nghiên cứu ngôn ngữ có thể trộn lẫn các kiểu ký hiệu ngữ âm khác nhau, trộn lẫn cả một số chữ lấy từ văn tự La-tinh tiếng Viêt, tạo thành một hệ thống ký hiệu ngữ âm hỗn hợp dùng để ký âm tiếng Việt. Khi người viết không ký âm tiếng Việt bằng ký hiệu ngữ âm quốc tế mà lại không nêu rõ ý nghĩa của ký hiệu mình sử dụng thì người đọc không thể tránh khỏi việc có những lúc không biết chắc được ký hiệu mình gặp phải được dùng để biểu thị thuộc tính ngữ âm gì. Trong bài này, hệ thống ký hiệu ngữ âm được dùng để ký âm tiếng Việt là ký hiệu ngữ âm quốc tế của Hội Ngữ âm học Quốc tế.
+
+Với phụ âm, có hai giọng chính, giọng Hà Nội và Sài Gòn. Những phụ âm chỉ tồn tại trong giọng Hà Nội có màu đỏ, và những phụ âm chỉ tồn tại trong giọng Sài Gòn có màu xanh.
+
+Ở một số từ phụ âm đầu đối ứng với tự mẫu n đứng đầu hình thức chính tả của từ là /n/, với l là /l/, ở một số từ khác âm đối với n là /l/, với l là /n/.
+
+Trong phương ngữ Bắc Bộ, một số từ có phụ âm đầu là âm mũi ngạc cứng hữu thanh /ɲ/, chẳng hạn như nhuộm, nhức, nhỏ (nhỏ trong nhỏ giọt, không phải nhỏ trong nhỏ bé), nhổ, nhốt, còn có biến thể ngữ âm có phụ âm đầu là /z/. Âm /z/ này được ghi lại bằng tự mẫu d hoặc gi hoặc r tuỳ từng từ (ít nhất là một trong ba tự mẫu đó, có khi là hai, thậm chí là cả ba).
+
+Một số từ có phụ âm đầu là âm mũi ngạc mềm hữu thanh /ŋ/ còn có biến thể ngữ âm có phụ âm đầu là âm xát ngạc mềm hữu thanh /ɣ/, được sử dụng tại một số nơi ở Bắc Bộ. Thí dụ: từ ngáy (ngáy trong ngáy ngủ), ngẫm (ngẫm trong suy ngẫm) còn có biến thể ngữ âm là gáy, gẫm.
+
+Trong phương ngữ Bắc Bộ, âm tắc đôi một vô thanh /p/ chỉ là phụ âm đầu trong một số ít từ ngữ được vay mượn từ các ngôn ngữ khác, chủ yếu là từ tiếng Pháp. Trên văn tự, âm /p/ được ghi lại bằng tự mẫu p. Không phải từ nào trong ngôn ngữ khác có phụ âm đầu /p/ thì từ tiếng Việt bắt nguồn từ từ đó cũng sẽ có phụ âm đầu là /p/. Ở một số từ âm /p/ được thay thế bằng âm /ɓ/. Thí dụ: cả hai âm tiết của từ búp bê (bắt nguồn từ từ tiếng Pháp poupée /pu.pe/) đều có phụ âm đầu là /ɓ/ chứ không phải là /p/. Trong phương ngữ Nam Bộ, phụ âm đầu của các từ có hình thức chính tả bắt đầu bằng tự mẫu p là /ɓ/.
+
+Một âm tắc thanh hầu vô thanh được chèn vào từ bắt đầu bằng một nguyên âm hay bán nguyên âm trong giọng Hà Nội.
+
+Sau phụ âm vòm mềm /k, ŋ, ɣ/ và phụ âm thanh hầu /h, ʔ/, phụ âm đi trước được lược bỏ, phụ âm xát vòm mềm vô thanh /x/ mẫu tự kh biến đổi thành phụ âm môi-môi, môi-răng vô thanh tương ứng /ɸ/, /f/ và âm đệm /w/ được lược bỏ, ví dụ: cá khoai đọc như cá phai, khóa máy đọc như phá máy, khỏe không? đọc như phẻ không?.
+
+Sau phụ âm môi-môi, môi răng /m, ɓ, f, v/ với âm đệm tròn môi /w/ theo sau chỉ có một số ít từ và hầu hết là từ mượn tiếng Pháp, ví dụ: tiền boa (pourboire), đậu pơ-ti-poa (petit pois), xe buýt (bus), vải voan (voile). Phụ âm giữa nguyên và âm đệm được lược bỏ và đọc như: tiền bo, đậu bo, xe bít, vải von.
+
+Các phụ âm chùm thuộc các cơ quan cấu âm còn lại (chân răng, chân răng sau, vòm cứng) với âm đệm /w/, phụ âm giữ nguyên và âm đệm bị lược bỏ như trên, ví dụ: vô duyên đọc như vô diên, cái loa (hát) đọc như cái lo.
+
+Bảng IPA của nguyên âm ở trên dựa theo giọng Hà Nội; các vùng khác có thể có sự khác biệt. Nguyên âm hạt nhân bao gồm nguyên âm đơn (nguyên âm đơn giản) và ba nguyên âm đôi giữa.
+
+Trong tiếng Việt, các nguyên âm hạt nhân có thể kết hợp với âm lướt hoặc để tạo thành nguyên âm đôi và nguyên âm ba. Sau đây là bảng liệt kê các nguyên âm đóng dựa trên phương ngữ miền Bắc.
+
+Thanh nặng được thêm vào tất cả các vần chỉ mang tính chất minh họa. Cần phân biệt vần nào mang dấu nào. Xem thêm Quy tắc đặt dấu thanh trong chữ quốc ngữ. Không phải vần nào cũng xuất hiện và không phải vần nào cũng mang dấu nặng.

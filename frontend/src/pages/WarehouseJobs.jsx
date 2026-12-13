@@ -32,7 +32,7 @@ function useJob(refresh) {
   return { ...action, connected, start, reset, progress, report };
 }
 
-function Job({ job, sync, open, refresh }) {
+function Job({ job, sync, open, refresh, unit = 'đoạn' }) {
   const { report, progress, error, busy, connected } = job;
   if (!busy && !error && !report) return null;
   const done = progress?.done;
@@ -59,7 +59,7 @@ function Job({ job, sync, open, refresh }) {
     {report && (report.length ? <>
       <Notice tone={ok === report.length ? 'success' : ok ? 'warning' : 'error'}>
         <b>{ok === report.length ? 'Hoàn thành' : ok ? 'Hoàn thành một phần' : failed ? 'Xử lý không thành công' : 'Không có thay đổi'}</b>
-        <p>{report.length} {sync ? 'đoạn' : 'tệp'} · {ok} thành công · {failed} lỗi · {report.length - ok - failed} khác</p>
+        <p>{report.length} {sync ? unit : 'tệp'} · {ok} thành công · {failed} lỗi · {report.length - ok - failed} khác</p>
       </Notice>
       <Slice rows={report}>{rows => <div>{rows.map((row, i) => {
         // Commit returns no structured ID. Only link an exact success receipt.
@@ -152,6 +152,7 @@ async function readPending(path, options) {
 }
 
 export function EmbeddingSync({ data, revision, refresh, open }) {
+  const unit = data?.stats.derived_index ? 'phiên bản' : 'đoạn';
   const pending = useData(embeddings + '/pending', revision, readPending);
   const job = useJob(refresh);
   const verify = useOperation();
@@ -178,19 +179,19 @@ export function EmbeddingSync({ data, revision, refresh, open }) {
   }
   return <Panel className="wh-stack">
     <Coverage data={data} />
-    <Job job={job} sync open={open} refresh={refresh} />
+    <Job job={job} sync unit={unit} open={open} refresh={refresh} />
     <Load state={pending} retry={refresh} />
     {pending.data && !job.busy && <>
-      <div className="wh-title"><h3>Đang chờ · {rows.length} đoạn</h3>
+      <div className="wh-title"><h3>Đang chờ · {rows.length} {unit}</h3>
         <div className="actions">
-          {retry.length > 0 && <button className="button primary" disabled={verify.busy} onClick={() => verifyPending(retry)}>Thử lại {retry.length} đoạn bị lỗi</button>}
+          {retry.length > 0 && <button className="button primary" disabled={verify.busy} onClick={() => verifyPending(retry)}>Thử lại {retry.length} {unit} bị lỗi</button>}
           {ids.length > retry.length && <button className={job.error || retry.length ? 'button' : 'button primary'} disabled={verify.busy}
-            onClick={() => job.error || job.report ? verifyPending(ids) : sync(ids)}>Đồng bộ {ids.length} đoạn</button>}
+            onClick={() => job.error || job.report ? verifyPending(ids) : sync(ids)}>Đồng bộ {ids.length} {unit}</button>}
         </div>
       </div>
-      <Feedback state={verify} loading="Đang đối chiếu các đoạn còn thiếu…" />
-      {failures.size > 0 && !retry.length && <Notice>Không còn đoạn lỗi nào trong danh sách chờ để thử lại.</Notice>}
-      {!rows.length ? <Notice>Không có đoạn chờ đồng bộ.</Notice> :
+      <Feedback state={verify} loading="Đang đối chiếu các mục còn thiếu…" />
+      {failures.size > 0 && !retry.length && <Notice>Không còn mục lỗi nào trong danh sách chờ để thử lại.</Notice>}
+      {!rows.length ? <Notice>Không có {unit} chờ đồng bộ.</Notice> :
         <Slice rows={rows}>{items => <div>{items.map(r => <div className="wh-record" key={r.ma_doan}>
           <div><b>{displayTitle(r.tieu_de)}</b><small>Tài liệu #{r.ma_tai_lieu} · Đoạn thứ {r.thu_tu_doan + 1}</small></div>
           <span className="wh-tag warn">Đoạn #{r.ma_doan}</span>

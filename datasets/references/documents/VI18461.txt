@@ -1,0 +1,35 @@
+Thiết bị kỹ thuật số hỗ trợ cá nhân thường được gọi theo viết tắt tiếng Anh là PDA (Personal Digital Assistant), là các thiết bị cầm tay vốn được thiết kế như một cuốn sổ tay cá nhân và ngày càng tích hợp thêm nhiều chức năng. Một PDA cơ bản thường có đồng hồ, sổ lịch, sổ địa chỉ, danh sách việc cần làm, sổ ghi nhớ, và máy tính bỏ túi.
+
+Thuật ngữ PDA được John Sculley đưa ra lần đầu tiên vào ngày 7 tháng 1 năm 1992 tại hội chợ Consumer Electronics Show tổ chức ở Las Vegas, Nevada, để chỉ thiết bị cầm tay Newton PDA của hãng Apple. Tuy nhiên các thiết bị trước đó như Psion hay Sharp Wizard có thể coi như một PDA.
+
+Trước đây PDA thường chia làm 2 dòng chính là Palm và Pocket PC, đây là cách phân loại dựa trên hệ điều hành của máy sử dụng. Các tính năng hiện đại ngày nay làm cho việc phân loại khá khó khăn và gây nhiều bàn cãi.
+
+Máy sử dụng hệ điều hành Palm OS của Palm, Inc., đại diện có thể là Tréo 650 sử dụng hệ điều hành Palm OS 5.4 có tính năng điện thoại hay Tungsten T5 không có điện thoại sử dụng hệ điều hành Palm OS 5.2.
+
+Máy sử dụng hệ điều hành Windows Mobile hay Pocket PC của Microsoft, đại diện có thể là các dòng máy iPaq của HP; iPaq 6365 sử dụng hệ điều hành Windows Mobile Pocket 2003 có tính năng điện thoại iPaq rx 3471 Windows Mobile Pocket 2003Se không có phone hay các máy của hãng O2 đều có tính năng điện thoại; hoặc O2 Xphone SmartPhone sử dụng hệ điều hành Windows 2003 Smartphone Edition.
+
+Máy sử dụng hệ điều hành Symbian với đại diện tiêu biểu là Nokia 9500 sử dụng hệ điều hành Symbian OS 7.0S, Series 80; P910i của Sony Ericsson sử dụng hệ điều hành Symbian OS, Series 70.
+
+Loại 1 và 2 thiên về hỗ trợ cá nhân nên các tính năng điện thoại chưa tốt, loại 3 và 4 dung hòa giữa hỗ trợ cá nhân và điện thoại, loại 5 và 6 thì do tiến bộ về công nghệ, đã trở nên vượt trội cả khả năng hỗ trợ cá nhân và tính năng điện thoại. iOS và Android(hiện có thêm Windows Phone của Microsoft) đã khiến cho các thiết bị chỉ hỗ trợ cá nhân trở nên không còn cần thiết. Thực tế là hiện nay(2014) đã không còn sản phẩm hỗ trợ cá nhân thuần túy nào tồn tại trên thị trường.
+
+Nhiều PDA có thể vào mạng thông qua Wi-Fi, Bluetooth hay GPRS. Một đặc điểm quan trọng của các PDA là chúng có thể đồng bộ dữ liệu với PC. Hiện tại ngoài tính năng hỗ trợ cá nhân như trên PDA còn giúp nghe nhạc, ghi âm, xem phim, gọi điện thoại, chụp ảnh, quay phim, tìm đường, điều khiển các thiết bị điện tử từ xa và có các cổng giao tiếp truyền thống như USB, các loại thẻ nhớ và cổng hồng ngoại. Cũng có thể gọi điện thoại với giao tiếp không dây dùng chuẩn GSM/GPRS hay CDMA.
+
+Một PDA điển hình có một màn hình cảm ứng (touch screen) để nhập dữ liệu, một khe cắm cạc bộ nhớ dành cho các thiết bị lưu trữ dữ liệu và một cổng hồng ngoại (IrDA port) để nối mạng. Các PDA thế hệ sau thường được tícFi và Bluetooth.
+
+Nhiều PDA thời kỳ đầu, chẳng hạn Palm Pilot, có màn hình cảm ứng để tương tác với người dùng, với chỉ một vài phím dành cho các phím tắt gọi các chương trình thường dùng. Các PDA dùng màn hình cảm ứng, trong đó có các thiết bị Windows Pocket PC, thường có một bút stylus để viết trên màn hình. Hoạt động tương tác thường được thực hiện qua việc chạm vào màn hình để kích hoạt các nút bấm hoặc lựa chọn trình đơn, và kéo bút stylus để đánh dấu văn bản khi soạn.
+
+Sử dụng một bàn phím ảo, trong đó bàn phím được hiện trên màn hình, người dùng chạm bút vào các chữ cái hiện trên đó. Riêng Iphone của hãng Mac Apple trình làng từ quý 3 - 2007 cũng sử dụng bàn phím ảo, nhưng đặc biệt là dòng máy này sử dụng màn hình cảm ứng điện dung, chỉ có thể dùng tay để sử dụng bàn phím ảo, và màn hình cảm sẽ cảm nhận vùng bạn chạm ngón tay vào có trung tâm là phím nào để nhận biết phím đó.
+
+Đa số PDA có một dạng khe cắm cạc bộ nhớ nào đó. Khe cắm SD (Secure Digital) là loại khe cắm chuẩn cho PDA. Mặc dù ban đầu được thiết kế cho bộ nhớ, trong những năm gần đây, việc phát minh ra chuẩn SDIO đã cho phép những thứ như cạc Wi-Fi và Webcam cũng cắm được vào khe cắm này. Các khe cắm Compact Flash được dùng trong nhiều PDA để cung cấp thêm khả năng mở rộng. Ví dụ, một khe dành cho bộ nhớ, khe kia dành cho Wi-Fi. Một số PDA còn có một cổng USB, chủ yếu dành cho USB flash drive.
+
+Mỗi PDA đều có một cổng hồng ngoại để nối mạng. Điều này cho phép liên lạc giữa hai PDA, giữa một PDA và một thiết bị dùng cổng hồng ngoại, hoặc giữa một PDA và một máy tính có adapter hồng ngoại. Hầu hết PDA hiện đại còn có khả năng kết nối không dây theo công nghệ Bluetooth mà nhiều điện thoại di động, tai nghe và các thiết bị định vị toàn cầu sử dụng.
+
+Một chức năng quan trọng của PDA là đồng bộ hóa dữ liệu với một máy tính cá nhân. Điều này cho phép các thông tin địa chỉ liên lạc lưu trữ trong các phần mềm chẳng hạn như Microsoft Outlook hay ACT! cập nhật cơ sở dữ liệu tại PDA. Dữ liệu được đồng bộ hóa đảm bảo rằng PDA có một danh sách chính xác các địa chỉ liên lạc, các cuộc hẹn và thư điện tử, cho phép người dùng truy nhập cùng một thông tin trên PDA cũng như trên máy tính cá nhân.
+
+Việc đồng bộ hóa còn ngăn được mất mát thông tin lưu trên thiết bị trong trường hợp nó bị mất, bị lấy trộm, hoặc bị hủy. Một ưu điểm khác là việc nhập dữ liệu trên PC thường nhanh hơn nhiều, do nhập dữ liệu qua một màn hình cảm ứng vẫn chưa thật tối ưu. Do đó, việc truyền dữ liệu tới một PDA qua một máy tính nhanh hơn nhiều so với việc phải nhập bằng tay tất cả dữ liệu vào thiết bị cầm tay.
+
+Đa số PDA có sẵn khả năng đồng bộ hóa với một PC. Điều này được thực hiện qua các phần mềm đồng bộ hóa được cung cấp kèm theo thiết bị, chẳng hạn HotSync Manager đi cùng Palm OS, hoặc Microsoft ActiveSync đi kèm Windows Mobile.
+
+Cũng như đối với máy tính cá nhân, có thể cài đặt các phần mềm bổ sung lên hầu hết các PDA. Phần mềm có thể được mua hoặc tải xuống từ Internet. Gần như tất cả các PDA cũng đều hỗ trợ việc bổ sung một số dạng phần cứng. Loại thông dụng nhất là khe cắm cạc bộ nhớ, thiết bị này cho phép người dùng có thêm không gian lưu trữ chuyển đổi được trên các thiết bị cầm tay của mình. Ngoài ra còn có các bàn phím mini có thể nối với một số PDA để nhập dữ liệu văn bản nhanh hơn. PDA với Bluetooth còn có thể sử dụng các thiết bị Bluetooth như tai nghe, chuột và bàn phím gấp được.
+
+Riêng sản phẩm nổi đình đám của iPhone được Apple cho ra mắt năm 2007 thì không chỉ nổi bật ở màn hình cảm ứng nhiệt mà còn đặc biệt ở ứng dụng Installer, khi cài vào iPhone thì người dùng có thể tải và cài đặt thêm ứng dụng mà mình thích thông qua Wi-Fi.

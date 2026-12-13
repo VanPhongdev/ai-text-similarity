@@ -1,0 +1,31 @@
+Cuộc thi Sáng tạo Robot châu Á – Thái Bình Dương ABU, hay ABU Robocon, là cuộc thi chế tạo robot dành cho sinh viên các trường đại học, học viện và cao đẳng khối kĩ thuật của các nước trong khu vực châu Á và Thái Bình Dương do Hiệp hội Phát thanh Truyền hình châu Á -Thái Bình Dương (ABU) tổ chức mỗi năm 1 lần.
+
+Cuộc thi là phiên bản mở rộng của NHK Robocon, một cuộc thi bắt đầu vào năm 1991 và chỉ dành cho các đội đến từ Nhật Bản. Từ năm 2002, nó trở thành cuộc thi thường niên mang tên ABU Robocon để cổ vũ cho phong trào sáng tạo robot của thanh niên trong khu vực. Mỗi nước được cử một đội là sinh viên của một trường đại học, học viện hay cao đẳng tham dự (riêng nước đăng cai tổ chức được cử hai đội). Trong đa số trường hợp, đội tham dự ABU Robocon được tuyển chọn từ cuộc thi trong nước do đài truyền hình thành viên tổ chức với cùng chủ đề.
+
+Mỗi năm cuộc thi có một chủ đề khác nhau, nhưng nói chung các đội thi phải sử dụng hai hoặc nhiều robot để hoàn thành nhiệm vụ. Một trong số các robot sẽ được điều khiển bằng tay trong khi các robot khác là tự động. Các robot tối ưu thường nặng hơn 10 kg và trải dài trên diện tích một mét vuông. Để chế tạo robot, các thí sinh (là những sinh viên chưa tốt nghiệp đại học) phải có kiến ​​thức phong phú về lập trình, thiết kế cơ khí và thiết kế mạch điện tử.
+
+Mỗi trận thi đấu diễn ra giữa hai đội, thường được đặt tên là đội đỏ và đội xanh. Sân chơi có dạng đối xứng và robot của cả hai đội xuất phát trong cùng một điều kiện (ngoại trừ Robocon 2015 sử dụng trò chơi đánh theo lượt dựa trên môn cầu lông).
+
+Một trận đấu điển hình (ngoại trừ Robocon 2015) kéo dài trong 3 phút nhưng có thể dừng lại sớm hơn sau khi có 1 đội đạt được chiến thắng tuyệt đối và trận đấu sẽ dừng lại ngay lập tức. Nếu không có đội nào đạt được chiến thắng tuyệt đối thì đội nào có số điểm cao hơn sau 3 phút sẽ là đội chiến thắng.
+
+Các phiên bản đầu tiên của Robocon có xu hướng nhấn mạnh tính cạnh tranh của trò chơi, trong đó những người chơi đạt được chiến thắng bằng cách sử dụng các chiến lược để triển khai robot của họ cũng như ngăn cản đối thủ đạt được mục tiêu. Chiến lược này rất đáng chú ý trong chiến thắng của Việt Nam tại ABU Robocon 2004 và 2006, hay chiến thắng của Trung Quốc tại ABU Robocon 2008. Để giảm thiểu các vấn đề phát sinh, các lần tổ chức sau này đã làm giảm tính chiến đấu và tập trung nhiều hơn vào công nghệ, thiết kế để khiến robot thực hiện các thao tác phức tạp, đòi hỏi các đội phải sáng tạo hơn trong việc thiết kế robot.
+
+Năm 2023, sau 3 năm tạm dừng và biểu diễn gián tiếp do ảnh hưởng của đại dịch COVID-19 (riêng năm 2022 thi đấu gián tiếp), cuộc thi trở lại với thể thức thi đấu trực tiếp.
+
+Nước chủ nhà công bố chủ đề của cuộc thi trong năm tới các nước tham dự thông qua ABU. Thông thường chủ đề sẽ được công bố vào cuối kì ABU Robocon liền trước.
+
+Các trường đại học, học viện lập kế hoạch thiết kế, chế tạo robot của mình để thi theo chủ đề đó.
+
+Các đài truyền hình của các nước tổ chức cuộc thi trong nước để lựa chọn một đội đại diện duy nhất (hoặc hai đội, nếu là nước chủ nhà) và ghi hình quá trình chế tạo robot của đội đại diện cho nước mình gửi đến ban tổ chức cuộc thi năm đó.
+
+Băng ghi hình cuộc thi và các băng ghi hình quá trình chế tạo robot của các đội tham dự sẽ được ban tổ chức gửi đến các đài truyền hình để phát sóng trong khu vực châu Á - Thái Bình Dương.
+
+Vòng loại khu vực Việt Nam (Cuộc thi sáng tạo Robot Việt Nam) do Đài Truyền hình Việt Nam (VTV) tổ chức với đơn vị thường trực là Ban Khoa giáo (VTV2).
+
+Năm 2002 không có vòng loại miền, cả 17 đội lọt vào vòng chung kết. Từ năm 2003, 3 miền Bắc, Trung, Nam tổ chức vòng loại miền. 32 đội (riêng năm 2010 là 34 đội) đứng đầu từ 3 miền (một số năm chỉ có 2 miền Bắc và Nam khi khu vực miền Trung được phân vào 2 miền còn lại) tham gia vòng chung kết Cuộc thi sáng tạo Robot Việt Nam.
+
+Từ 2003, các đội thi tham dự vòng chung kết được chia thành 8 bảng đấu, mỗi bảng đấu có 4 đội (năm 2010 có 2 bảng đấu 5 đội do có tổng cộng 34 đội lọt vào vòng chung kết). 2 đội đứng đầu mỗi bảng đấu được đi tiếp. Các đội sau đó sẽ đấu loại trực tiếp cho tới khi tìm ra nhà vô địch.
+
+Trong suốt thời gian phát sóng, vì đối tượng tham dự chương trình không hạn chế cho nên quán quân sau khi vô địch (và đội á quân, nếu ABU Robocon được tổ chức ở Việt Nam) có khoảng 2-3 tháng để nâng cấp robot và cải thiện chiến thuật để chuẩn bị cho vòng chung kết ABU Robocon.
+
+Trong các năm 2020 và 2021, giải thi đấu trực tiếp bị hủy do ảnh hưởng của Đại dịch COVID-19 và được chuyển sang hình thức biểu diễn gián tiếp. Năm 2022, cuộc thi được tổ chức dưới hình thức thi đấu gián tiếp.

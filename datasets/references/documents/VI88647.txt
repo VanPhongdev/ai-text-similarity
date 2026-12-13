@@ -1,0 +1,39 @@
+Hiệu ứng từ nhiệt là một hiện tượng nhiệt động học từ tính, là sự thay đổi nhiệt độ (bị đốt nóng hay làm lạnh) của vật liệu từ trong quá trình từ hóa hoặc khử từ. Hiệu ứng từ nhiệt thực chất là sự chuyển hóa năng lượng từ - nhiệt trong các vật liệu từ.
+
+Khi ta đặt một từ trường vào một vật liệu từ, các mômen từ sẽ có xu hướng sắp xếp định hướng theo từ trường. Sự định hướng này làm giảm entropy của hệ mômen từ. Nếu ta thực hiện quá trình này một cách đoạn nhiệt (tổng entropy của hệ vật không đổi) thì entropy của mạng tinh thể sẽ phải tăng để bù lại sự giảm của entropy mômen từ. Quá trình này làm cho vật từ bị nóng lên.
+
+Ngược lại, nếu ta khử từ (đoạn nhiệt), các mômen từ sẽ bị quay trở lại trạng thái bất trật tự, dẫn đến việc tăng entropy của hệ mômen từ. Do đó, entropy của mạng tinh thể bị giảm, và vật từ bị lạnh đi.
+
+Hiệu ứng từ nhiệt lần đầu tiên được phát hiện năm 1881 bởi E. Warburg khi tiến hành từ hóa sắt tạo ra sự thay đổi nhiệt độ từ 0,5 đến 2 K cho một T biến thiên từ trường.
+
+Ở đây C(T,H) là nhiệt dung của vật liệu. Tham số được coi là tham số đặc trưng cho hiệu ứng từ nhiệt của vật liệu. Còn tham số biến thiên nhiệt độ đoạn nhiệt cực kỳ quan trọng cho ứng dụng. Một cách gần đúng, có thể xem rằng biến thiên nhiệt độ đoạn nhiệt tỉ lệ thuận với biến thiên entropy từ, tỉ lệ nghịch với nhiệt dung và tỉ lệ thuận với nhiệt độ hoạt động.
+
+Hiệu ứng từ nhiệt lần đầu tiên được ứng dụng vào các máy lạnh hoạt động bằng từ trường vào năm 1933 để tạo ra nhiệt độ rất thấp là 0,3 Kelvin bằng cách khử từ đoạn nhiệt các muối thuận từ.
+
+Nghiên cứu các vật liệu có hiệu ứng từ nhiệt lớn ở nhiệt độ thấp cho kỹ thuật tạo nhiệt độ rất thấp. Với phương pháp này, người ta đã tạo ra nhiệt độ cực thấp, tới cỡ miliKelvin hay microKelvin.
+
+Không gây ô nhiễm (máy lạnh dùng khí nén thải ra khí phá hủy tầng ôzôn) do không thải ra các chất thải ô nhiễm.
+
+Hiệu suất cao: Các mạnh lạnh dùng từ có thể cho hiệu suất cao trên 60% trong khi các máy lạnh nén khí chỉ cho hiệu suất không quá 40%.
+
+Từ hóa đoạn nhiệt: Tức là đặt một từ trường (+H) để định hướng các mômen từ, dẫn đến việc tăng nhiệt độ của khối vật liệu từ.
+
+Hấp thu nhiệt: Người ta sử dụng các chất lỏng (nước, dầu, nitơ lỏng...) để thu nhiệt, đưa nhiệt độ của mẫu trở lại ban đầu mà vẫn giữ nguyên từ tính của khối vật liệu.
+
+Khử từ đoạn nhiệt: Quá trình này, từ tính của mẫu bị phá hủy bằng cách đặt các từ trường ngược, tạo nên sự hỗn loạn trong định hướng của các mômen từ, và khối vật liệu bị lạnh đi.
+
+Lấy nhiệt của môi trường làm lạnh: Sử dụng các chất dẫn nhiệt để truyền nhiệt từ môi trường cần làm lạnh vào vật. Vật trở lại trạng thái ban đầu, quay trở lại điểm bắt đầu của chu trình.
+
+Tuy nhiên, các vật liệu liên kim loại - đất hiếm có nhược điểm là quy trình chế tạo phức tạp, giá thành cao và thường có độ bền kém nên người ta đang nghiên cứu phát triển các vật liệu khác có giá thành rẻ hơn và dễ chế tạo hơn. Các vật liệu gốm perovskite cũng là nhóm các vật liệu có hiệu ứng từ nhiệt ở xung quanh nhiệt độ phòng nhưng chúng mắc nhược điểm là có nhiệt dung cao, mômen từ nhỏ nên ít khả quan cho ứng dụng. Gần đây, các vật liệu vô định hình nền sắt được coi là rất khả quan cho ứng dụng với hiệu ứng từ nhiệt khổng lồ trong dải rộng nhiệt độ, dễ chế tạo và giá rẻ...
+
+Các vật liệu này về mặt thực chất là các vật liệu từ có nhiệt độ trật tự rất thấp, người ta sử dụng chúng để tạo ra các nhiệt độ rất thấp (tới cỡ một vài miliKelvin). Nhiệt độ thấp ban đầu được tạo ra nhờ heli lỏng và sau đó tạo quá trình khử từ đoạn nhiệt để tạo nhiệt độ rất thấp.
+
+Mẫu cần đo được đặt vào buồng cách nhiệt và có thể điều khiển nhiệt độ, tiếp xúc với cảm biến nhiệt độ. Đặt từ trường vào để từ hóa và khử từ mẫu đo, cảm biến nhiệt độ sẽ ghi lại trực tiếp sự biến đổi nhiệt độ của vật liệu. Các này cho trực tiếp biến thiên nhiệt độ đoạn nhiệt nhưng khó thực hiện hơn do phải tạo cho vật không có sự trao đổi nhiệt trong quá trình đo.
+
+chính là diện tích đường cong chắn dưới đường cong từ hóa M(H). Như vậy, để đo biến thiên entropy từ, ta chỉ việc đo một loạt các đường cong từ hóa đẳng nhiệt ở các nhiệt độ khác nhau, xác định diện tích chắn bởi đường cong và biến thiên entropy từ là hiệu các diện tích liên tiếp chia cho biến thiên nhiệt độ (xem hình vẽ).
+
+Hiệu ứng từ nhiệt phải xảy ra trong biến thiên từ trường nhỏ vì các máy móc dân dụng không thể tạo ra từ trường lớn. Hầu hết các vật liệu có hiệu ứng từ nhiệt khổng lồ hiện tại đều đạt được ở từ trường lớn gây nhiều khó khăn cho ứng dụng.
+
+Vật liệu phải có nhiệt dung nhỏ (để tạo ra biến thiên nhiệt độ lớn, dễ truyền nhiệt...), chế tạo không quá phức tạp và có độ bền trong quá trình hoạt động.
+
+Máy lạnh hoạt động ở vùng nhiệt độ phòng đầu tiên được sản xuất vào năm 1997 bởi nhóm Karl A. Gschneidner, Jr. ở Phòng Thí nghiệm Ames, Trường Đại học Tổng hợp bang Iowa (Mỹ). Cho đến nay, đã có nhiều công ty đang nghiên cứu phát triển thiết bị này và thông báo rằng trong một vài năm tới sẽ chính thức đưa ra thị trường các sản phẩm này.

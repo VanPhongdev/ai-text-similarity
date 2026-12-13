@@ -1,0 +1,33 @@
+Vận tốc âm thanh là vận tốc lan truyền sóng âm thanh trong một môi trường truyền âm (xét trong hệ quy chiếu mà môi trường truyền âm đứng yên). Vận tốc này thay đổi tuỳ thuộc vào môi trường truyền âm (ví dụ âm thanh truyền trong nước nhanh hơn trong không khí) và các điều kiện vật lý/hóa học của môi trường này, như nhiệt độ. Trong những môi trường truyền âm dị hướng, vận tốc âm thanh có độ lớn phụ thuộc vào hướng lan truyền. Trong những môi trường đẳng hướng, độ lớn của vận tốc âm thanh (tốc độ âm thanh) không thay đổi theo hướng lan truyền.
+
+Trong nhiều lĩnh vực của đời sống, thuật ngữ này thường được dùng để chỉ tốc độ của âm thanh trong không khí (khí quyển Trái Đất); một môi trường truyền âm thông dụng, đẳng hướng. Ở mực nước biển, tại nhiệt độ 21 °C (70 °F) và với áp suất tiêu chuẩn, tốc độ âm thanh trong không khí là khoảng 343.2 m/s (768 mph hay 1236 km/h).
+
+Nhưng âm thanh không thể truyền trong chân không, vì do trong chân không không có các hạt cấu tạo để truyền trong âm thanh, còn sở dĩ các chất lỏng khí rắn truyền trong âm thanh vì do các hạt cấu tạo trong chúng chuyển động làm dao động âm thanh.
+
+Âm thanh có ý nghĩa lớn với con người và có nhiều ứng dụng trong cuộc sống. Do tác động của con người làm ô nhiễm tiếng ồn, gây nhiều ảnh hưởng xấu đến sức khỏe của con người, cho nên con người đã tìm cách chống ô nhiễm tiếng ồn cụ thể như: trồng cây ngay chỗ dân cư vì khi âm thanh đến gặp tán cây sẽ bị phân tán ra theo mỗi hướng, hoặc dùng tấm vải nhung để chống tiếng ồn.
+
+Trong thế kỷ XVII, đã có những cố gắng trong việc đo tốc độ âm thanh một cách chính xác, bao gồm tính toán Marin Mersenne năm 1630 (1.380 Parisian feet trên giây), Pierre Gassendi năm 1635 (1.473 Parisian feet trên giây) và Robert Boyle (1.125 Parisian trên giây).
+
+Năm 1709, William Derham, đã xuất bản một tính toán chính xác hơn, 1.072 Parisian feet trên giây. Derham sử dụng kính viễn vọng từ tháp nhà thờ St Laurence, Upminster để quan sát tia sát từ súng ngắn được bắn ở xa, và sau đó đo thời gian ông ấy nghe thấy tiếng súng với quả lắc nửa giây. Các đo đạc về phát súng đã được thực hiện từ một số địa danh địa phương, bao gồm nhà thờ Bắc Ockendon. Khoảng cách được tính bởi phép đạc tam giác, và do đó tốc độ âm thanh di chuyển được tính.
+
+Do đó Tốc độ âm thanh tăng lên cùng với độ cứng (sự kháng lại biến đổi dưới tác dụng lực của vật đàn hồi) của chất liệu, và giảm khi khối lượng riêng tăng lên. Với khí lý tưởng mô đun khối K đơn giản là áp suất khi nhân với chỉ số đoạn nhiệt, cái mà có giá trị khoảng 1,4 với khí trong điều kiện áp suất nhiệt độ thường.
+
+Nếu hiệu ứng tương đối hẹp là quan trọng, tốc độ âm thanh được tính theo phương trình tương đối Euler.
+
+Phương trình này đúng với phạm vi nhiệt độ rộng hơn nhiều, nhưng vẫn dựa trên tỉ lệ nhiệt dung xấp xỉ phụ thuộc vào nhiệt độ, và vì lý do này nó không đúng với nhiệt độ cao hơn. Nó đưa ra dự đoán tốt về các điều kiện tương đối khô, mát, lạnh, áp suất thất, ví dụ như tầng bình lưu của Trái Đất. Phương trình không đúng với áp xuất quá thấp và bước sóng ngắn, do sự phụ thuộc vào giả định là bước sóng của âm thanh trong khí lớn hơn nhiều quãng đường tự do trung bình giữa các va chạm phân tử khí.
+
+Số Mach, một đại lượng hữu ích trong khí động lực học, là tỉ lệ giữa tốc độ không khí và tốc độ âm thanh. Ở độ cao, do một số lý do được giải thích, số Mach là một hàm nhiệt độ.
+
+Dụng cụ bay của máy bay, tuy nhiên, sử dụng đạo hàm áp suất để tính số Mach thay vì nhiệt độ. Sự giải định là có một áp suất nhất định ở một độ cao, do đó có nhiệt độ nhất định. Dụng cụ bay của máy bay cần vận hành theo cách này vì áp lực trì trệ được cảm nhận bởi ống Pitot phụ thuộc vào độ cao và tốc độ.
+
+Trên thực tế, trong khí lý tưởng, tốc độ âm thanh c chỉ phục thuộc vào nhiệt độ, không phải áp suất hay khối lượng riêng. Không khí gần như là khí lý tưởng. Nhiệt độ không khí thay đổi với độ cao, tạo ra thay đổi trong tốc độ âm thanh.
+
+với E là mô đun Young. Nó tương tự với công thức của sóng cắt, nhớ rằng mô đun Young thay thế mô đun cắt. Vận tốc âm thanh này với sóng áp suất trong dây dày sẽ luôn ít hơn một chút so với vận tốc tương tự trong chất rắn ba chiều đồng nhất, và tỷ lệ vận tốc trong hai loại vật khác nhau phụ thuộc vào tỷ lệ Poisson của vật liệu.
+
+Trong chất lỏng độ cứng khác không duy nhất là biến dạng thể tích (chất lỏng không duy trì lực cắt).
+
+Trong nước trong, âm thanh di chuyển khoảng tại (xem Liên kết ngoài). Ứng dụng của âm thanh dưới nước có thể được thấy ở sonar, liên lạc âm thanh và hải dương học âm thanh.
+
+Các phương trình khác cho vận tốc âm thanh trong nước biển chính xác trong một loạt các điều kiện khác nhau, nhưng phức tạp hợp nhiều, ví dụ phương trình bởi V. A. Del Grosso và phương trình Chen-Millero-Li.
+
+Ngược lại với khí, áp suất và khối lượng riêng được cung cấp bởi các thành phần riêng biệt, áp suất bởi electron và khối lượng riêng bởi ion. Hai tính chất được kết hợp qua điện trường thay đổi.

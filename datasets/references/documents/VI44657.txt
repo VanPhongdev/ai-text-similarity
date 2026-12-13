@@ -1,0 +1,55 @@
+Kể từ bản phát hành Fedora 30,năm phiên bản khác nhau hiện có sẵn: Workstation, tập trung vào máy tính cá nhân, Server cho servers, CoreOS, tập trung vào điện toán đám mây, Silverblue, tập trung vào máy tính để bàn bất biến chuyên dụng cho quy trình làm việc dựa trên container và IoT, tập trung vào trên các thiết bị IoT.
+
+Fedora Linux ra mắt vào năm 2003, khi Red Hat Linux ngừng phát triển. Red Hat Enterprise Linux là bản phân phối Linux được hỗ trợ chính thức duy nhất của Red Hat, trong khi Fedora là bản phân phối cộng đồng. RedHat Enterprise Linux phân nhánh các bản phát hành của mình từ các phiên bản của Fedora.
+
+Trước Fedora 7, Fedora được gọi là Fedora Core theo tên của một trong hai kho phần mềm chính - Core và Extras. Fedora Core chứa tất cả các gói cơ sở được yêu cầu bởi hệ điều hành, cũng như các gói khác được phân phối cùng với đĩa CD/DVD cài đặt và chỉ được duy trì bởi các nhà phát triển Red Hat. Fedora Extras, kho lưu trữ thứ cấp đã được đưa vào kể từ Fedora Core 3, được cộng đồng duy trì và không được phân phối cùng với CD/DVD cài đặt. Khi phát hành Fedora 7, sự khác biệt giữa Fedora Core và Fedora Extras đã bị loại bỏ.
+
+Kể từ khi phát hành Fedora 21, như một nỗ lực để mô-đun hóa bản phân phối Fedora và giúp phát triển nhanh hơn, ba phiên bản khác nhau có sẵn: Workstation, tập trung vào máy tính cá nhân, Server và Atomic cho servers, Atomic là phiên bản dành cho điện toán đám mây.
+
+Tháng 4 năm 2020, trưởng dự án Matthew Miller đã thông báo rằng Fedora Workstation sẽ được phân phối trên một số máy tính xách tay ThinkPad mới, nhờ vào mối quan hệ đối tác mới với Lenovo.
+
+Fedora nổi tiếng là tập trung vào đổi mới, tích hợp công nghệ mới từ rất sớm và hợp tác chặt chẽ với các cộng đồng upstream Linux. Thực hiện các thay đổi ngược dòng thay vì dành riêng cho Fedora đảm bảo rằng các thay đổi có sẵn cho tất cả các bản phân phối Linux.
+
+Môi trường desktop mặc định trên Fedora là GNOME và giao diện người dùng mặc định là GNOME Shell. Các môi trường desktop khác, bao gồm KDE Plasma, Xfce, LXDE, MATE, Deepin và Cinnamon, có sẵn và có thể cài đặt.
+
+Hầu hết các phiên bản Fedora đều sử dụng hệ thống quản lý gói RPM, sử dụng DNF làm công cụ để quản lý các gói RPM. DNF sử dụng libsolv, một trình phân giải phụ thuộc bên ngoài. Flatpak cũng được bao gồm theo mặc định và hỗ trợ cho các snaps của Ubuntu có thể được thêm vào.
+
+Fedora sử dụng Delta RPM khi cập nhật các gói đã cài đặt để cung cấp các bản cập nhật delta. RPM Delta chứa sự khác biệt giữa phiên bản cũ và mới của một gói. Điều này có nghĩa là chỉ những thay đổi giữa gói đã cài đặt và gói mới mới được tải xuống, giảm lưu lượng mạng và tiêu thụ băng thông.
+
+Các phiên bản Fedora CoreOS và Silverblue sử dụng rpm-ostree, một hệ thống gói/hình ảnh giao dịch kết hợp để quản lý máy chủ. DNF truyền thống (hoặc các hệ thống khác) nên được sử dụng trong các containers.
+
+Fedora dùng Security-Enhanced Linux theo mặc định, triển khai nhiều chính sách bảo mật, bao gồm điều khiển truy cập bắt buộc, mà Fedora đã áp dụng từ rất sớm. Fedoracung cấp một hardening wrapper, và hardening cho tất cả các gói của nó bằng cách sử dụng các tính năng của trình biên dịch như file thực thi độc lập vị trí (PIE).
+
+Fedora được cài đặt sẵn nhiều phần mềm như LibreOffice và Firefox. Phần mềm bổ sung có sẵn từ kho phần mềm và có thể được cài đặt bằng trình quản lý gói DNF hoặc GNOME Software.
+
+Ngoài ra, các kho lưu trữ bổ sung có thể được thêm vào hệ thống để phần mềm không có sẵn trong Fedora có thể được cài đặt dễ dàng. Phần mềm không có sẵn qua kho lưu trữ chính thức của Fedora, vì nó không đáp ứng định nghĩa của Fedora về phần mềm tự do hoặc vì việc phân phối nó có thể vi phạm luật pháp Mỹ, có thể được cài đặt bằng cách sử dụng kho của bên thứ ba. Các kho lưu trữ của bên thứ ba phổ biến bao gồm các kho lưu trữ RPM Fusion miễn phí và không miễn phí. Fedora cũng cung cấp cho người dùng một hệ thống xây dựng dễ sử dụng để tạo kho lưu trữ của riêng họ được gọi là Copr.
+
+Kể từ khi phát hành Fedora 25, hệ điều hành mặc định là giao thức máy chủ hiển thị Wayland, giao thức này đã thay thế X Window System.
+
+Fedora Workstation – Nó nhắm đến những người dùng muốn có một hệ điều hành đáng tin cậy, thân thiện với người dùng và mạnh mẽ cho máy tính xách tay hoặc máy tính để bàn của họ. Nó đi kèm với GNOME theo mặc định nhưng các máy tính để bàn khác có thể được cài đặt hoặc có thể được cài đặt trực tiếp dưới dạng Spins.
+
+Fedora Server – Mục tiêu sử dụng của nó là cho các máy chủ. Nó bao gồm các công nghệ trung tâm dữ liệu mới nhất. Phiên bản này không đi kèm với môi trường desktop, nhưng có thể cài đặt một phiên bản. Từ Fedora 28, Server Edition sẽ cung cấp Fedora Modularity, bổ sung hỗ trợ cho các luồng cập nhật thay thế cho phần mềm phổ biến như Node.js và Go.
+
+Fedora CoreOS – Nó cung cấp một hình ảnh tối thiểu về Fedora chỉ bao gồm các yếu tố cơ bản. Nó có nghĩa là để triển khai trong điện toán đám mây. Nó cung cấp hình ảnh Fedora CoreOS là hình ảnh tối thiểu được tối ưu hóa để triển khai các vùng chứa.
+
+Fedora IoT – Hình ảnh của Fedora được điều chỉnh để chạy trên các thiết bị Internet of Things.
+
+Fedora Silverblue –Nó nhắm mục tiêu người dùng muốn có một máy tính để bàn không thay đổi và các nhà phát triển sử dụng quy trình làm việc dựa trên vùng chứa.
+
+Một thiết bị Live USB có được tạo bằng Fedora Media Writer hoặc lệnh dd. Nó cho phép người dùng dùng thử Fedora mà không làm thay đổi ổ cứng.
+
+Giống như Debian blends, Fedora Project cũng phân phối các biến thể tùy chỉnh của Fedora được gọi là Fedora Labs. Chúng được xây dựng với các bộ gói phần mềm cụ thể, nhắm mục tiêu các sở thích cụ thể như chơi game, bảo mật, thiết kế, robot, và máy tính khoa học (bao gồm SciPy, Octave, Kile, Xfig và Inkscape).
+
+Fedora AOS (Appliance Operating System)là một phiên bản chuyên biệt của Fedora với việc giảm dung lượng bộ nhớ để sử dụng trong các thiết bị phần mềm. Các thiết bị được cài đặt sẵn, cấu hình trước, hình ảnh hệ thống. Spin này nhằm mục đích giúp mọi người (nhà phát triển, nhà cung cấp phần mềm độc lập (ISV), nhà sản xuất thiết bị gốc (OEM) v.v.) dễ dàng tạo và triển khai các thiết bị ảo hơn.
+
+Fedora 28 là phiên bản cuối cùng hỗ trợ ppc64 và người dùng nên chuyển sang biến thể ppc64le endian nhỏ.
+
+Dự án Fedora cũng phân phối một số phiên bản khác với ít trường hợp sử dụng hơn đã đề cập ở trên, như trình cài đặt mạng và bộ cài đặt tối thiểu.Chúng dành cho các trường hợp đặc biệt hoặc người dùng chuyên nghiệp muốn có cài đặt tùy chỉnh hoặc định cấu hình Fedora từ đầu.
+
+Việc phát triển hệ điều hành và các chương trình hỗ trợ do Fedora Project lãnh đạo, bao gồm một cộng đồng các nhà phát triển và tình nguyện viên, và bao gồm cả nhân viên của Red Hat. Hội đồng là cơ quan lãnh đạo và quản trị cộng đồng cấp cao nhất. Các cơ quan khác bao gồm Fedora Engineering Steering Committee, chịu trách nhiệm về các quyết định kỹ thuật đằng sau sự phát triển của Fedora, và Fedora Mindshare Committee điều phối các hoạt động tiếp cận và phi kỹ thuật, bao gồm đại diện của Fedora Worldwide ví dụ như: Ambassadors Program, nhóm CommOps và Marketing, Thiết kế và Websites Team.
+
+Fedora có vòng đời tương đối ngắn: phiên bản X chỉ được hỗ trợ cho đến 1 tháng sau khi phiên bản X+2 được phát hành và khoảng 6 tháng giữa hầu hết các phiên bản, có nghĩa là một phiên bản Fedora thường được hỗ trợ trong ít nhất 13 tháng, có thể lâu hơn. Người dùng Fedora có thể nâng cấp từ phiên bản này sang phiên bản khác mà không cần cài đặt lại.
+
+Rawhide là cây phát triển cho Fedora. Đây là bản sao của bản phân phối Fedora hoàn chỉnh, nơi phần mềm mới được thêm vào và thử nghiệm, trước khi đưa vào bản phát hành ổn định sau này.Do đó, Rawhide thường có nhiều tính năng phong phú hơn so với bản phát hành ổn định hiện tại. Trong nhiều trường hợp, phần mềm được tạo từ các bản chụp mã nguồn CVS, Subversion hoặc Git thường được các lập trình viên tích cực phát triển. Mặc dù Rawhide được nhắm mục tiêu vào người dùng nâng cao, người thử nghiệm và người bảo trì gói, nhưng nó có khả năng trở thành một hệ điều hành chính. Người dùng quan tâm đến nhánh Rawhide thường cập nhật hàng ngày và giúp khắc phục sự cố. Người dùng Rawhide không phải nâng cấp giữa các phiên bản khác nhau vì nó tuân theo mô hình rolling release.
+
+Fedore Core là kết quả của một chiến lược kinh doanh mới của công ty Red Hat vào năm 2003. Red Hat đã tách dòng Red Hat Linux trước đó thành 2 dòng mới. Fedora Core là dòng sản phẩm được cung cấp miễn phí và Red Hat Enterprise Linux là dòng sản phẩm thương mại.

@@ -1,0 +1,67 @@
+Trong toán học và thống kê, một phân phối xác suất hay thường gọi hơn là một hàm phân phối xác suất là quy luật cho biết cách gán mỗi xác suất cho mỗi khoảng giá trị của tập số thực, sao cho các tiên đề xác suất được thỏa mãn. Theo thuật ngữ kỹ thuật, một phân phối xác suất là một độ đo xác suất (probability measure) mà miền xác định là đại số Borel trên tập số thực.
+
+Một phân phối xác suất là một trường hợp đặc biệt của một khái niệm tổng quát hơn về độ đo xác suất, đó là một hàm thỏa mãn các tiên đề xác suất của Kolmogorov cho các tập đo được của một không gian đo được (measurable space).
+
+Một phân phối được gọi là rời rạc nếu hàm phân phối tích lũy của nó bao gồm một dãy các bước nhảy hữu hạn, nghĩa là nó sinh ra từ một biến ngẫu nhiên rời rạc X: một biến chỉ có thể nhận giá trị trong một tập hợp hữu hạn hoặc đếm được nhất định.
+
+Không có gì đáng ngạc nhiên về việc các phân phối rời rạc không có một hàm mật độ như vậy, nhưng có các phân phối liên tục, như phân phối cầu thang của quỷ (devil's staircase), cũng không có mật độ.
+
+Giá của một phân phối là một tập đóng nhỏ nhất mà các phần tử của nó có xác suất bằng 0.
+
+Phân phối xác suất của tổng hai biến ngẫu nhiên độc lập là tích chập (convolution) của các phân phối của chúng.
+
+Phân phối xác suất của hiệu hai biến ngẫu nhiên là tương quan chéo (cross-correlation) của các phân phối của chúng.
+
+Phân phối Rademacher là phân phối của biên ngẫu nhiên X lấy giá trị giá trị 1 với xác suất 1/2 và giá trị −1 với xác suất 1/2.
+
+Phân phối nhị thức (binomial distribution) là phân phối của biên ngẫu nhiên X biểu diễn số lần thành công trong một dãy thí nghiệm độc lập, trong đó mỗi lần thử xác suất thành công là số p cố định.
+
+Phân phối suy biến (degenerate distribution) tại x0 là phân phối của biên ngẫu nhiên X, trong đó X chắc chắn lấy giá trị x0. Phân phối này không có vẻ ngẫu nhiên, nhưng nó thỏa mãn định nghĩa về biến ngẫu nhiên. Nó có ích do nó đã đặt các biến tất định và các biến ngẫu nhiên trong cùng một dạng thức.
+
+Phân phối siêu bội (hypergeometric distribution) là phân phối của biên ngẫu nhiên X biểu diễn số lần thành công trong m lần đầu tiên của một chuỗi n thực nghiệm độc lập, nếu cho trước tổng số lần thành công.
+
+Phân phối Zipf: một phân phối quy tắc lũy thừa (power law) rời, ví dụ nổi tiếng nhất của nó là mô tả về tần số của các từ trong tiếng Anh.
+
+Phân phối Zipf-Mandelbrot là một phân phối quy tắc lũy thừa rời rạc và là suy rộng của phân phối Zipf.
+
+Phân phối hình học, là phân phối của biến ngẫu nhiên X rời rạc mô tả số thực nghiệm cần thiết để đạt đến thành công đầu tiên trong một dãy các thực nghiệm Có/Không độc lập.
+
+Phân phối Poisson, là phân phối của biên ngẫu nhiên X biểu diên một số rất lớn các biến cố xảy ra trong một khoảng thời gian nhất định.
+
+Phân phối Skellam, phân phối của hiệu của hai biến ngẫu nhiên độc lập tuân theo phân phối Poisson.
+
+Phân phối zeta dùng trong thống kê ứng dụng và cơ học thống kê, và có lẽ được các nhà lý thuyết số quan tâm. Nó là phân phối Zipf cho tập vô hạn các phần tử.
+
+Phân phối Beta trên đoạn [0,1], phân phối đều là trường hợp đặc biệt, hữu dụng cho việc ước lượng các xác suất thành công.
+
+Phân phối đều liên tục trên đoạn [a,b]là phân phối của biên ngẫu nhiên X, trong đó X nhận giá trị trong các khoảng con hữu hạn độ dài bằng nhau với xác suất bằng nhau.
+
+Hàm delta Dirac tuy không hoàn toàn là một hàm, là một dạng giới hạn của nhiều hàm xác suất liên tục. Nó biểu diễn một phân phối xác suất rời rạc tập trung tại 0 — một phân phối suy biến — (degenerate distribution) nhưng hệ thống biểu diễn đối xử với nó như thể nó là một phân phối liên tục.
+
+Phân phối Kumaraswamy cũng hữu dụng như phân phối Beta nhưng có dạng đóng đơn giản cho cả hàm phân phối tích lũy và hàm phân phối xác suất.
+
+Phân phối tam giác trên đoạn [a, b], trường hợp đặc biệt là phân phối của tổng hai biến ngẫu nhiên có phân phối đều (tính chập của hai phân phối đều).
+
+Phân phối nửa hình tròn Wigner (Wigner semicircle distribution) quan trọng trong lý thuyết ma trận ngẫu nhiên (random matrices).
+
+Phân phối chi-bình phương, là tổng của các bình phương của n biến ngẫu nhiên Gauss độc lập. Đây là trường hợp đặc biệt của phân phối the Gamma, nó được dùng cho các kiểm tra goodness-of-fit (mức độ khớp) trong Thống kê.
+
+Phân phối mũ, mô tả thời gian giữa các biến cố ngẫu nhiên hiếm gặp liên tiếp trong một quy trình không có bộ nhớ.
+
+Phân phối F, là phân phối của tỉ lệ giữa hai biến ngẫu nhiên có phân phối chi-bình phương (đã chuẩn hóa), dùng trong phân tích phương sai (analysis of variance).
+
+Phân phối Gamma, mô tả thời gian cho đến khi n biến cố ngẫu nhiên hiếm gặp liên tiếp xảy ra trong một quá trình không có bộ nhớ.
+
+Phân phối Erlang, là trường hợp đặc biệt của phân phối Gamma với tham số hình dạng là số nguyên, được phát triển để dự đoán các thời gian đợi trong các hệ thống hàng đợi (queuing systems).
+
+log-normal distribution, mô tả các biến có thể được mô hình dưới dạng tích của nhiều biến ngẫu nhiên độc lập nhỏ.
+
+Phân phối Weibull, trong đó phân phối mũ là trường hợp đặc biệt, dùng để mô hình tuổi thọ của các thiết bị kỹ thuật.
+
+Phân phối Cauchy, một ví dụ về một phân phối không có kỳ vọng hay phương sai. Trong vật lý, phân phối này thường được gọi là một Lorentzian profile, và có liên quan đến nhiều quá trình, trong đó có phân phối năng lượng cộng hưởng, impact and natural spectral line broadening and quadratic stark line broadening.
+
+Phân phối chuẩn (normal distribution) còn gọi là phân phối theo đường cong Gauss, là phân phối của biên ngẫu nhiên X có hàm mật đọ là đường cong Gauss. Nó rất phổ biến trong thiên nhiên và thống kê do định lý giới hạn trung tâm (central limit theorem): mọi biến mà có thể được mô hình bằng tổng của nhiều biến độc lập đều là xấp xỉ chuẩn.
+
+Phân phối Student, là phân phối của biên ngẫu nhiên biểu diễn giá trị trung bình chưa biết của phân phối Gauss.
+
+Với tập hợp bất kỳ gồm các biến ngẫu nhiên độc lập, hàm mật độ xác suất của phân phối có điều kiện (joint distribution) là tích của từng hàm riêng.

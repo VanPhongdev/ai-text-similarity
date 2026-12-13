@@ -41,10 +41,16 @@ def recent(uid: AdminId, search_query: str = "", status_filter: s.CheckStatus = 
     return users.list_recent_checks_admin(limit, search_query, status_filter, source_filter)
 
 
-@router.get("/evaluation-results", response_model=s.EvaluationResults)
+@router.get("/evaluation-results", response_model=s.EvaluationResults, response_model_exclude_unset=True)
 def evaluation(uid: AdminId):
+    from plagiarism_checker.matching.profiles import H0, enabled
+
     results = {}
     for name in s.EvaluationResults.model_fields:
+        if name == "profile":
+            if enabled():
+                results[name] = H0.metadata()
+            continue
         path = EXPERIMENT_RESULTS_DIR / (name + ".csv")
         frame = load_evaluation_table(path)
         results[name] = None if frame is None else frame.astype(object).where(frame.notna(), None).to_dict("records")

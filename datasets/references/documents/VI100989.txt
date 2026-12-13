@@ -1,0 +1,45 @@
+Trong tính toán, tiền tố nhị phân được dùng để định lượng những con số lớn mà ở đó dùng lũy thừa hai có ích hơn dùng lũy thừa 10 (như kích thước bộ nhớ máy tính). Mỗi tiền tố kế tiếp nhau hơn kém nhau 1024 lần (210) thay vì 1000 lần (103) như trong hệ tiền tố SI. Tiền tố nhị phân thường được viết và phát âm hệt như tiền tố SI, mặc dù điều này gây ra nhầm lẫn, do tiền tố SI từ xưa đến nay chính thức có nghĩa liên quan đến hệ thập phân.
+
+Vào thập niên 1980 các thuật ngữ kilobyte, megabyte và gigabyte trở nên phổ biến cùng với cách viết tắt KB, MB và GB và các thuật ngữ Kbyte, Mbyte và Gbyte. Tất cả đều được định nghĩa trong IEEE 100. Thuật ngữ Kbyte, Mbyte và Gbyte được tìm thấy trong các ấn bản thương mại và trong bài báo của IEEE (Kilobyte, Kbyte và KB là những đơn vị tương đương).
+
+Ngành công nghiệp đã thích ứng với những định nghĩa kép này vì bộ nhớ hệ thống (RAM) luôn sử dụng nghĩa nhị phân trong khi dung lượng đĩa lại sử dụng nghĩa thập phân (tuy cũng có những ngoại lệ đặc biệt cho một số loại đĩa). Không có đơn vị SI cho dung lượng lưu trữ máy tính nhưng ý nghĩa thập phân của KB, MB và GB thường được chỉ bằng tiền tố SI.
+
+Phiên bản thứ hai của tiêu chuẩn định nghĩa chúng chỉ đến exbi-, nhưng vào năm 2005, phiên bản thứ ba đã thêm vào các tiền tố zebi- và yobi-, do đó tất cả các tiền tố SI tiêu chuẩn đã có phần nhị phân tương ứng.
+
+Vào 19 tháng 3 năm 2005 tiêu chuẩn IEEE IEEE 1541-2002 (Các Tiền tố cho Bội số Nhị phân) đã được nâng lên thành tiêu chuẩn sử dụng đầy đủ bởi Hiệp hội Tiêu chuẩn IEEE sau khoảng thời gian hai năm thử nghiệm.
+
+BIPM (tổ chức duy trì SI) cấm tuyệt đối việc dùng như tiền tố nhị phân, và đề nghị sử dụng tiền tố IEC để thay thế (đơn vị tính toán không nằm trong SI).
+
+Mặc dù các tiền tố để chỉ các đơn vị thấp hơn một bit hay một byte theo lý thuyết có thể được dùng trong những lĩnh vực như mã hóa, nén dữ liệu, và mức độ truyền dữ liệu, chúng không được dùng trong thực tế.
+
+Khi các đơn vị trong bảng đơn vị đi lên dần, phần trăm sai lệch giữa giá trị nhị phân và thập phân của tiền tố càng tăng, từ 2,4% (với tiền tố kilo) đến trên 20% (với tiền tố yotta). Điều này khiến cho sai số giữa hai giá trị trở nên quan trọng khi lưu trữ dữ liệu ngày càng lớn và công nghệ truyền dẫn được phát triển.
+
+Đến năm 2007, quy ước đặt tên của IEC vẫn chưa được sử dụng rộng rãi, nhưng nó đang được phổ biến dần dần.
+
+Nó được hỗ trợ mạnh mẽ bởi nhiều cơ quan tiêu chuẩn hóa và tổ chức kỹ thuật, như IEEE, CIPM, NIST, và SAE.
+
+Những tiền tố nhị phân mới cũng đã được chấp nhận bởi tổ chức Tiêu chuẩn hóa Kỹ thuật Điện tử của Ủy ban châu Âu (CENELEC) như một tài liệu dung hòa HD 60027-2:2003-03.
+
+Những tiền tố đang bắt đầu được sử dụng trong những bài báo kỹ thuật và phần mềm khi việc tránh nhập nhằng là quan trọng. Các phần mềm hiện đang dùng tiền tố tiêu chuẩn IEC (chung với tiền tố tiêu chuẩn SI) bao gồm Linux kernel, GNU Core Utilities, Launchpad, GParted, ifconfig, Deluge (chương trình BitTorrent), và BitTornado. Những chương trình khác như fdisk và apt-get sử dụng tiền tố SI với ý nghĩa thập phân.
+
+Việc đo lường phần lớn các loại bộ nhớ điện tử như RAM, ROM và Flash (ổ flash dung lượng lớn như đĩa cứng đôi khi là ngoại lệ) thường ở đơn vị nhị phân, vì chúng được tạo ra ở dung lượng theo lũy thừa hai. Đây là cấu hình tự nhiên nhất cho bộ nhớ, vì khi đó tất cả các tổ hợp của các đường địa chỉ sẽ tương ứng với một địa chỉ hữu hiệu, cho phép tập hợp dễ dàng vào một khối bộ nhớ liên tục lớn hơn.
+
+Hầu như tất cả chương trình dành cho người dùng máy tính (và nhiều chương trình lập trình cấp cao) không có xu hướng và cũng không cần phải nói rõ về lũy thừa của hai. Sự lẫn lộn của người dùng giữa lũy thừa của 1000 và lũy thừa của 1024 có thể suy ra phần lớn từ vài ứng dụng và hệ điều hành ban đầu được viết bởi lập trình viên và cũng dành cho lập trình viên, những chương trình đó do đó đã báo cáo số lượng như kích thước tập tin theo cách quen thuộc (đối với lập trình viên) là lũy thừa của 1024 trong khi sử dụng tên viết tắt SI (lũy thừa của 1000). Nếu không có những báo cáo này, phần lớn người dùng sẽ không bị đặt vào nghĩa lũy thừa của 1024, vì bộ nhớ thực mà người dùng sử dụng sau khi vài bù trừ chi phí hiếm khi là lũy thừa của 2. Hành vi được kế thừa của hệ điều hành khi báo cáo kích thước theo lũy thừa của 1024 vẫn tiếp tục đến ngày nay (năm 2007) ngay cả ở nhiều hệ điều hành có giao diện đồ họa nhắm chủ yếu đến người dùng không phải lập trình viên.
+
+CKD vẫn còn dùng đến thập niên 1990 và có lẽ còn đến ngày nay. Vào thập niên 1970 và 1980 phần lớn ổ đĩa được xác định bằng số rãnh chưa định dạng (dung lượng chưa định dạng) với kích thước khối cụ thể và dung lượng đã được định dạng là một hàm của thiết kế bộ điều khiển. Ví dụ như, ST412 của IBM PC/XT có dung lượng chưa định dạng là 12,75 MB (không phải MiB) và được định dạng với bộ điều khiển Xebec và 512 khối và được quảng cáo là ổ cứng 10,0 MB (không phải MiB). Những bộ điều khiển khác hỗ trợ những kích thước khối khác dẫn đến dung lượng sau khi định dạng khác nhau.
+
+Sự xuất hiện của giao tiếp thông minh (SCSI và IDE) vào đầu thập niên 1990 đã thống nhất việc quyết định kích thước một khối và mặc định chọn 512 byte, không có lý do gì khác ngoài việc IBM đã chọn nó khi họ lấy bộ điều khiển Xebec dành cho PC/XT. Dung lượng tiếp tục được xác định bởi các nhà sản xuất ổ cứng với định nghĩa tiền tố SI.
+
+Bất kể thực tế từ trước đến nay của các nhà sản xuất ổ cứng là luôn xác định dung lượng với quy ước tiền tố SI, giao diện đồ họa của một vài hệ thống hay hệ điều hành vẫn báo cáo dung lượng ổ cứng là một số nhị phân dẫn đến sự lẫn lộn. Vào tháng 1 năm 2007, phần lớn, nhưng không phải tất cả, các nhà sản xuất ổ cứng tiếp tục dùng tiền tố thập phân để xác định dung lượng.
+
+Có hai vụ kiện nổi bật chống lại những nhà sản xuất thiết bị lưu trữ số. Một trường hợp liên quan đến bộ nhớ flash và trường hợp kia lien quan đến ổ đĩa cứng. Cả hai được hòa giải với các nhà sản xuất đồng ý làm rõ dung lượng lưu trữ các sản phẩm của họ trên bao bì người dùng.
+
+Vào 20 tháng 2 năm 2004, Willem Vroegh đã sắp đặt một vụ kiện chống lại Lexar Media, Dane–Elec Memory, Fuji Photo Film Hoa Kỳ, Eastman Kodak Company, Kingston Technology Company, Inc., Memorex Products, Inc.; PNY Technologies Inc., SanDisk Corporation, Verbatim Corporation, and Viking InterWorks cho rằng sự mô tả về dung lượng các thẻ nhớ flash của họ là sai và gây nhầm lẫn.
+
+Vào ngày 7 tháng 7 năm 2005, một sự kiện mang tên Orin Safier chống lại Western Digital Corporation, và các bạn hữu, đã được sắp đặt tại Tòa án Tối cao của Thành phố và hạt San Francisco, số vụ án CGC-05-442812. Vụ này sau đó chuỷen tới Quận Bắc của California, số vụ án 05-03353 BZ.
+
+Western Digital đã đề nghị đền bù cho khách hàng được tải về miễn phí phần mềm phục hồi và sao lưu trị giá 30 đô la Mỹ. Họ cũng trả $500.000 lệ phí và chi phí cho các luật sư Adam Gutride và Seth Safier ở San Francisco, những người đã sắp xếp vụ kiện.
+
+Những nhà sản xuất bộ nhớ flash và ổ cứng giờ đây đã có sự nhân nhượng về quyền lợi trong gói hàng và trang web của họ bằng việc làm rõ dung lượng được định dạng của bộ nhớ flash hoặc định nghĩa 1MB là 1 triệu byte và 1GB là 1 tỷ byte.
+
+Cũng vậy, Class Action Fairness Act năm 2005 yêu cầu nghiên cứu cẩn thận hơn nữa những sự hòa giải bằng phiếu giảm giá. Một trong những công ty luật bị đơn trong vụ Vroegh, Milberg Weiss & Bershad, đã bị buộc tội gian lận trong những vụ án lớn (class action) không liên quan.

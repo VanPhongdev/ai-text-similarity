@@ -1,0 +1,13 @@
+Hằng số này được sử dụng lần đầu tiên với ký hiệu là trong bức thư của Gottfried Leibniz gửi Christiaan Huygens vào năm 1690 và 1691. Leonhard Euler trong thư gửi Christian Goldbach vào ngày 25 tháng 11 năm 1731 đã gọi chữ cái là cơ số của logarit tự nhiên. Euler bắt đầu sử dụng chữ để ký hiệu cho hằng số vào khoảng 1727 hoặc 1728 trong một bài báo không được xuất bản về sức nổ của súng thần công, và chỉ xuất hiện trong xuất bản phẩm lần đầu vào năm 1736 trong cuốn Mechanica của ông. Dù một số nhà nghiên cứu sử dụng chữ trong những năm sau đó, nhưng chữ dần trở thành tiêu chuẩn về sau này.
+
+Do đó, hàm mũ cơ số rất phù hợp cho việc tính vi tích phân, vì nó giúp đơn giản hóa nhiều phép tính liên quan đến đạo hàm.
+
+Số thực là một số vô tỉ. Euler chứng minh được điều này bằng cách cho thấy liên phân số của nó có thể được mở rộng ra vô hạn. Hơn nữa, theo định lý Lindemann–Weierstrass, là một số siêu việt, có nghĩa là nó không phải là nghiệm của bất kỳ phương trình đa thức khác không với hệ số hữu tỉ. Charles Hermite chứng minh được điều này vào năm 1873.
+
+Có phỏng đoán cho rằng là số bình thường, có nghĩa là khi được biểu diễn trên bất kỳ hệ đếm cơ số nào thì các chữ số trong hệ đếm đó được phân bố đồng đều nhau (xuất hiện với xác suất bằng nhau trong bất kỳ chuỗi nào với độ dài cho trước).
+
+Nhiều cách biểu diễn khác của dưới dạng chuỗi, dãy số, liên phân số và tích vô hạn cũng đã được tìm ra và phát triển.
+
+Số chữ số đã biết của đã gia tăng đáng kể trong vài thập kỷ trở lại đây do sự phát triển của máy tính và thuật toán nói chung.
+
+Từ khoảng năm 2010, với sự ra đời của máy tính để bàn hiện đại tốc độ cao, việc tính toán hàng nghìn tỷ chữ số của trong một khoảng thời gian chấp nhận được là hoàn toàn khả thi. Tính đến ngày 5 tháng 12 năm 2020, đã được tính đến 31,4 nghìn tỷ chữ số thập phân.

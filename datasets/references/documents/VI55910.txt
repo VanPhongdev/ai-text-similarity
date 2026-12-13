@@ -1,0 +1,37 @@
+Trong toán học, vành là một trong những cấu trúc đại số cơ bản. Nhiều đối tượng toán học có thể được xem xét như là vành, ví dụ như vành các hàm số liên tục trên một không gian, vành các đa thức một ẩn với hệ số thực, vành các ma trận với hệ số thực, vân vân. Vành có nhiều thuộc tính hơn là nhóm, nhưng lại ít thuộc tính hơn trường, nên nó có một vị trí cân bằng đặc biệt giữa các ngành của toán học.
+
+Một vành có thể là giao hoán hoặc không giao hoán, tùy thuộc xem phép nhân của nó có tính giao hoán hay không. Các vành giao hoán có một vị trí đặc biệt trong lý thuyết số và hình học đại số. Ngành nghiên cứu về các vành giao hoán và các i-đê-an trên vành giao hoán được gọi là đại số giao hoán.
+
+Các vành (không giao hoán) là những đối tượng nghiên cứu quan trọng trong đại số trừu tượng.
+
+Tuy nhiên, có trường phái khác, định nghĩa một vành không có điều kiện phép nhân phải có phần tử đơn vị. Trong trường phái này, vành có phần tử đơn vị được gọi là vành có đơn vị.
+
+Nhiều trường phái cho rằng vành không cần tính chất phần tử đơn vị và không cần tính chất kết hợp trong phép nhân. Thí dụ, các loại vành Lie được gọi là vành nhưng phép nhân không có tính chất kết hợp. Người theo trường phái này dùng chữ vành kết hợp để gọi một vành trong đó phép nhân có tính kết hợp và để phân biệt giữa hai vành kết hợp và vành không kết hợp.
+
+Miền nguyên X gọi là vành chính nếu mọi ideal của nó đều là được sinh từ một phần tử (tức là mọi ideal của nó đều là ideal chính).
+
+Vành Noether: Vành giao hoán có đơn vị được gọi là vành Noether nếu mọi ideal của nó đều là hữu hạn sinh, tức là tồn tại một tập sinh hữu hạn phần tử.
+
+Vành Gauss hay vành nhân tử hoá là một miền nguyên A mà mọi phần tử khác không và không khả nghịch đều được phân tích một cách duy nhất thành tích của hữu hạn phần tử bất khả quy nếu không tính đến thứ tự của các phần tử (duy nhất xê xích một hoán vị).
+
+Vành số nguyên với phép toán cộng và nhân thông thường là vành Euclid, vành chính,và vành Gauss.
+
+Một số nguyên Gauss (hay số nguyên phức) là một số phức mà các phần thực và phần ảo của nó là các số nguyên. Các số nguyên Gauss, với phép toán cộng và phép toán nhân các số phức tạo thành một vành, gọi là vành số nguyên Gauss, thường ký hiệu là Z[i].
+
+Tập con A của vành R được gọi là vành con của R nếu chính A là một vành với hai phép toán cộng và nhân trên R (bao gồm cả tính đóng của hai phép toán này trên A.
+
+Giả sử A là vành giao hoán có đơn vị,một ideal XA gọi là ideal tối đại nếu có ideal của A chứa X thì ideal đó hoặc là X hoặc là A.
+
+Cho A là một ideal của vành R và phần tử x R.Tập con của R gồm các phần tử dạng x+a với mọi a A được gọi là một lớp kề của A theo x.
+
+Khi đó có thể chứng minh R/A là một vành, vành này được gọi là vành thương của R theo A.
+
+Nếu đồng cấu f là đơn ánh (hoặc toàn ánh) thì tương ứng f được gọi là đơn cấu vành(hoặc toàn cấu vành).
+
+Nếu có đồng cấu (hoặc đẳng cấu)f từ vành R đến vành Rthì R được gọi là đồng cấu (hoặc đẳng cấu) với R.
+
+Tích (ánh xạ) của hai đồng cấu là đồng cấu. Tích (ánh xạ) của hai đẳng cấu là đẳng cấu.
+
+Phạm trù các vành giao hoán được ký hiệu là CRing. CRing tương đương với phạm trù các lược đồ a-phin.
+
+Những người góp công lớn trong việc nghiên cứu vành đại số và ideal là các nhà toán học Đức mà đại diện là: E. Kummer (1810-1893); R. Dedekin (1831-1936) và đặc biệt là nhà toán học nữ E. Noether (1882-1935). Khi chứng minh bài toán Fermat lớn, E. Kummer đã sử dụng phương pháp xuống thang trên tập số nguyên nhưng mọi cố gắng đều thất bại. Để khắc phục ông đã xét bài toán trong lớp vành thực sự chứa Z. Trên lớp vành này ông phải làm việc với các số ideal là mầm mống của khái niệm ideal sau này.người đưa khái niệm ideal là Dedekin và người có công lớn trong việc phát triển lý thuyết vành và ideal trừu tượng là E. Noether.

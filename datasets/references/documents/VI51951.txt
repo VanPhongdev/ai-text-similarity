@@ -1,0 +1,35 @@
+i386 có thể thực thi chính xác các chương trình cho các vi xử lý 16-bit trước đó là 8086 và 80286. Qua thời gian, các phiên bản cải tiến trên cùng một kiến trúc i386 nhanh gấp hàng trăm lần phiên bản gốc (và nhanh gấp hàng nghìn lần so với 8086). Một phiên bản 20 MHz có tốc độ thực thi lên tới 4-5 triệu dòng lệnh mỗi giây. Phiên bản nhanh nhất của Intel có xung 33 MHz và thực thi được khoảng 11,4 triệu dòng lệnh mỗi giây.
+
+Quá trình phát triển i386 bắt đầu vào năm 1982 với tên gọi nội bộ là P3. Bản vẽ cuối của nó được hoàn thiện vào tháng 7 năm 1985. 80386 được ra mắt dưới dạng các bản mẫu tiền sản xuất dành cho các nhà phát triển phần mềm vào tháng 10, 1985. Quá trình sản xuất ở quy mô lớn bắt đầu vào tháng 6, 1986. Các bo mạch chủ và hệ thống đầu tiên sử dụng 80386 không ổn định và có giá thành cao. Máy tính cá nhân đầu tiên sử dụng một vi xử lí 80386 là Compaq Deskpro 386. Nó cũng đi vào lịch sử như là máy tính cá nhân tương thích IBM đầu tiên thiết lập một tiêu chuẩn không phải do IBM.
+
+Vào tháng 5 2006, Intel thông bố rằng sẽ dừng việc sản xuất các chip i386 vào cuối tháng 9 năm 2007. Mặc dù từ lâu nó đã không còn xuất hiện trong các máy tính cá nhân, Intel và một số công ty vẫn sản xuất các chip 386 dành cho hệ thống nhúng. Các hệ thống như vậy xuất hiện nhiều trong các công nghệ hàng không và các thiết bị âm nhạc. Linux ngưng hỗ trợ các vi xử lý 386 vào ngày 11 tháng 12 năm 2012, trong phiên bản 3.8.
+
+Bộ xử lý 80386 là một bước tiến đáng kể của dòng vi xử lý x86. Các vi xử lý trước đó chỉ có các thanh ghi 16-bit và sử dụng cơ chế bảo vệ và quản lý bộ nhớ thông qua đoạn (segment). 80386 được thiết kế với đường ống lệnh (pipeline) sáu giai đoạn, mở rộng kiến trúc 16 bit lên thành 32 bit và tích hợp một bộ quản lý bộ nhớ sử dụng trang (paging). Nhờ đó việc thiết kế các hệ điều hành với bộ nhớ ảo trở cho kiến trúc nên dễ dàng hơn nhiều. Ngoài ra 80386 còn hỗ trợ các thanh ghi gỡ lỗi.
+
+80386 có ba chế độ vận hành: chế độ thực (real mode), chế độ bảo vệ (protected mode) và chế độ 8086 ảo (virtual 8086 mode). Chế độ bảo vệ xuất hiện trong 80286, nay được mở rộng để hỗ trợ lên tới 4 GB. Chế độ ảo 8086 là chế độ mới, cho phép chạy đồng thời nhiều chương trình viết cho chế độ thực trong một môi trường bảo vệ.
+
+Khả năng thiết lập một mô hình bộ nhớ phẳng trong chế độ bảo vệ của 386, mặc dù nó sử dụng mô hình phân đoạn trong mọi chế độ, được xem là thay đổi quan trọng nhất của dòng vi xử lý x86, cho đến khi AMD giới thiệu kiến trúc x86-64 vào năm 2003.
+
+Một số lệnh mới được thêm vào 386: BSF, BSR, BT, BTS, BTR, BTC, CDQ, CWDE, LFS, LGS, LSS, MOVSX, MOVZX, SETcc, SHLD, SHRD.
+
+Hai thanh ghi mới được thêm vào dành cho mục đính sự dụng thông thường (FS và GS). Các thanh ghi gỡ lỗi DR0-DR7 được thêm vào cho các điểm dừng (breakpoint) sử dụng phần cứng.
+
+Kiến trúc sư trưởng của dự án 80386 là John H.Crawford, người có trách nghiệm mở rộng kiến trúc và tập lệnh của 80286 lên 32-bit, và phát triển vi mã cho 80386.
+
+Bit (giá trị boolean), bit field (nhóm lên tới 32 bit) và bit string (có độ dài lên tới 4 GBit).
+
+Offset, một độ lệch 16 bit hoặc 32-bit trỏ tới một ô nhớ (sử dụng bất kỳ chế độ bộ nhớ nào).
+
+Đoạn mã dưới đây sử dụng các lệnh hợp ngữ i386 cho một chuơng trình con có tên là _strtolower. Chương trình này sao chép một xâu ký tự ASCIIZ được kết thúc bởi một ký tự null, sang một địa chỉ khác và biến cả các ký tự chữ hoa thành chữ thường. Quá trình sao chép diễn ra theo từng byte (mỗi ký tự).
+
+Ví dụ trên sử dụng con trỏ gốc, hay thanh ghi EBP, để tạo một khung lời gọi (call frame), một vùng trên stack chứa tất cả các tham số và biến cục bộ của hàm. Kiểu quy tắc lời gọi này hỗ trợ các mã đệ quy và reentrant, và được sử dụng trong các ngôn ngữ tương tự Algol kể từ thập niên 1950. Nó ngầm định một mô hình bộ nhớ phẳng, tức là các đoạn DS và ES cùng trỏ tới một vị trí trong bộ nhớ.
+
+Máy tính cá nhân đầu tiên sử dụng i386 là Compaq Deskpro 386. Bằng cách mở rộng kiến trúc 16/24 bit của IBM PC/AT lên thành 32 bit, Compaq trở thành công ty đầu tiên thiết kế và sản xuất một bước cải tiến lớn trong nền tảng PC. IBM được liên hệ để trở thành khách hàng của 80386, tuy nhiên họ vẫn còn nắm giữ quyền sản xuất 80286. IBM chọn cách tiếp tục đầu tư cho 80286 thêm một vài năm nữa. Sự thành công của Compaq Deskpro 386 đóng vai trò quan trọng trong việc hợp pháp hóa nền công nghiệp PC và làm giảm tầm ảnh hưởng của IBM trong đó.
+
+Trước 386, các khó khăn trong việc sản xuất chip và do nguồn cung không được đảm bảo dẫn tới việc yêu cầu các bộ phận bán dẫn phải được sản xuất bởi nhiều hãng khác nhau (multi-sourced). Tuy nhiên, trong suốt một thời gian dài (4,7 năm) chỉ có duy nhất Intel sản xuất 80386, do CEO của Intel lúc đó là Andy Groove quyết định không cấp phép vi xử lý cho bất kỳ hãng sản xuất nào khác. Quyết định này mang tới thành công lớn cho Intel trên thị trường. Việc độc quyền sản xuất 386 cũng giúp cho Intel có nhiều sự kiểm soát lên quá trình phát triển cũng như lợi nhuận trong những năm sau này.
+
+AMD giới thiệu dòng vi xử lý tương thích của mình, Am386, vào tháng 3 năm 1991, sau khi vượt qua nhiều rào cản pháp lý. Nó chấm dứt giai đoạn độc quyền gần 5 năm của Intel đối với kiến trúc i386. Trong cùng năm IBM cũng được cấp phép để sản xuất các chip 386 dành riêng cho các máy tính và bo mạch chủ của hãng.
+
+Windows 95 là phiên bản Windows 9x duy nhất chính thức hỗ trợ i386. Nó yêu cầu một chip 386DX, và khuyến nghị các vi xử lý i486 và tốt hơn. Windows 98 yêu cầu 486DX hoặc cao hơn. Trong các hệ điều hành Windows NT, phiên bản cuối cùng hỗ trợ i386 là 3.51.
+
+Debian gỡ bỏ hộ trợ 386 trong phiên bản 3.1 (Sarge) vào năm 2005. Các nhà phát triển Linux kernel dừng hỗ trợ 386 kể từ tháng 12 năm 2011, với lý do các cản trở liên quan tới SMP, trong phiên bản 3.8.

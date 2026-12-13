@@ -56,17 +56,45 @@ def get_history_metadata() -> dict:
 
 _lock = Lock()
 _cached = None
+_generation = None
 
 
 def get_resources():
-    global _cached
+    global _cached, _generation
+    from plagiarism_checker.matching.profiles import enabled, H0, IndexUnavailable, encoder
+    from plagiarism_checker.matching.passage_index import PassageIndex
+    from plagiarism_checker.repositories.passage_repository import active_documents, snapshot_key
+
     with _lock:
-        if _cached is None:
-            _cached = build_resources(load_dataset())
-        return _cached
+        if not enabled():
+            if _cached is None or _generation != "legacy":
+                _cached = build_resources(load_dataset())
+                _generation = "legacy"
+            return _cached
+        try:
+            stamp = snapshot_key()
+            if _cached is not None and _generation == stamp:
+                return _cached
+            docs = active_documents()
+            if docs:
+                from dataclasses import replace
+                labels = get_history_metadata()
+                docs = [replace(doc, category=labels.get(doc.title, {}).get(
+                    "category", "manual" if doc.title.startswith("manual:") else "N/A"
+                )) for doc in docs]
+                encoder(H0)
+            index = PassageIndex(docs) if docs else None
+            if snapshot_key() != stamp:
+                raise IndexUnavailable("Kho vừa thay đổi. Hãy thử lại.")
+            _cached = {"passage_index": index, "reference_catalog": docs}
+            _generation = stamp
+            return _cached
+        except Exception as exc:
+            raise IndexUnavailable("Mô hình E5 hoặc chỉ mục chưa sẵn sàng.") from exc
 
 
 def invalidate_resources():
-    global _cached
+    global _cached, _generation
     with _lock:
         _cached = None
+        _generation = None

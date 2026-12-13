@@ -1,0 +1,75 @@
+name: text-similarity
+x-runtime: &runtime
+  image: ${COMPOSE_PROJECT_NAME}-api:local
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  volumes:
+    - model_cache:/model
+    - embedding_cache:/embedding
+    - bootstrap_state:/state
+    - db_key:/run/db-key:ro
+    - runtime_secrets:/run/keys:ro
+  environment:
+    PLAGIARISM_COOKIE_SECURE: "false"
+    HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+    PLAGIARISM_CORS_ORIGINS: http://localhost:${APP_PORT:-8080},http://127.0.0.1:${APP_PORT:-8080}
+  stop_grace_period: 90s
+
+services:
+  keys:
+    image: python:3.13-slim-bookworm
+    command: ["python", "-B", "/generate.py"]
+    volumes:
+      - ./scripts/credentials.py:/generate.py:ro
+      - db_key:/run/db-key
+      - runtime_secrets:/run/keys
+      - pg_key:/run/pg-key
+  db:
+    image: postgres:18-bookworm
+    depends_on:
+      keys: {condition: service_completed_successfully}
+    environment:
+      POSTGRES_PASSWORD_FILE: /run/pg-key/root
+      POSTGRES_DB: similarity
+    volumes:
+      - postgres_data:/var/lib/postgresql
+      - pg_key:/run/pg-key:ro
+      - db_key:/run/db-key:ro
+      - ./scripts/role.sh:/docker-entrypoint-initdb.d/10-role.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d similarity"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+    restart: unless-stopped
+  init:
+    <<: *runtime
+    command: ["python", "scripts/container.py", "init"]
+    healthcheck: {disable: true}
+    depends_on:
+      db: {condition: service_healthy}
+  backend:
+    <<: *runtime
+    depends_on:
+      init: {condition: service_completed_successfully}
+      db: {condition: service_healthy}
+    restart: unless-stopped
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "127.0.0.1:${APP_PORT:-8080}:8080"
+    depends_on:
+      backend: {condition: service_healthy}
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  pg_key:
+  db_key:
+  runtime_secrets:
+  model_cache:
+  embedding_cache:
+  bootstrap_state:

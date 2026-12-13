@@ -1,6 +1,7 @@
 """Điều phối quy trình kiểm tra trùng lặp và chuẩn hóa cấu trúc dữ liệu BE <-> FE."""
 
 import hashlib
+from plagiarism_checker.matching.profiles import digest
 import time
 from datetime import datetime
 
@@ -30,7 +31,8 @@ def build_corpus_fingerprint(reference_catalog: list[dict]) -> tuple[str, int]:
             version_ids.add(int(version_id))
         key = str(item.get("reference_key") or item.get("pair_id") or "")
         content_hash = str(item.get("hash_noi_dung") or "")
-        hasher.update(f"{key}:{version_id}:{content_hash}|".encode("utf-8"))
+        hasher.update(digest([key, version_id, content_hash, item.get("ma_doan"),
+                              item.get("reference_text")]).encode())
 
     corpus_version = len(version_ids) if version_ids else len(reference_catalog)
     return hasher.hexdigest(), corpus_version
@@ -44,7 +46,9 @@ def build_reference_catalog(
     Ghép metadata từ dataset (pair_id, category, reference_text) với
     bản ghi thực tế trong PostgreSQL (ma_doan, ma_phien_ban_tai_lieu, embedding).
     """
-    by_key = {row["reference_key"]: row for row in stored_catalog}
+    by_key = {}
+    for row in stored_catalog:
+        by_key.setdefault(row["reference_key"], []).append(row)
     catalog = []
     used_segment_ids: set[int] = set()
 
@@ -52,23 +56,22 @@ def build_reference_catalog(
         raw_pair_id = row.get("pair_id")
         pair_id = str(raw_pair_id) if raw_pair_id not in (None, "") else str(index)
         reference_key = f"dataset:{pair_id}"
-        stored = by_key.get(reference_key)
-        if stored is None:
-            continue
-
-        used_segment_ids.add(int(stored["ma_doan"]))
-        catalog.append({
-            "reference_index": len(catalog),
-            "pair_id": pair_id,
-            "category": row.get("category", "N/A"),
-            "reference_key": reference_key,
-            "reference_text": stored["noi_dung_goc"],
-            "ma_doan": stored["ma_doan"],
-            "ma_phien_ban_tai_lieu": stored["ma_phien_ban_tai_lieu"],
-            "ma_tai_lieu": stored["ma_tai_lieu"],
-            "hash_noi_dung": stored["hash_noi_dung"],
-            "embedding": stored["embedding"],
-        })
+        for stored in by_key.get(reference_key, []):
+            if int(stored["ma_doan"]) in used_segment_ids:
+                continue
+            used_segment_ids.add(int(stored["ma_doan"]))
+            catalog.append({
+                "reference_index": len(catalog),
+                "pair_id": pair_id,
+                "category": row.get("category", "N/A"),
+                "reference_key": reference_key,
+                "reference_text": stored["noi_dung_goc"],
+                "ma_doan": stored["ma_doan"],
+                "ma_phien_ban_tai_lieu": stored["ma_phien_ban_tai_lieu"],
+                "ma_tai_lieu": stored["ma_tai_lieu"],
+                "hash_noi_dung": stored["hash_noi_dung"],
+                "embedding": stored["embedding"],
+            })
 
     # Include manager-added references too. CSV-backed records retain their
     # dataset metadata above; other active/latest embedded segments are mapped
@@ -357,4 +360,23 @@ def run_plagiarism_check(
         result["ma_lan_kiem_tra"] = check_id
         result["summary"]["ma_lan_kiem_tra"] = check_id
 
+    return result
+
+
+def run_indexed_check(text: str, index, user_id: int, source: str, filename: str | None) -> dict:
+    from plagiarism_checker.matching.profiles import IndexUnavailable
+    from plagiarism_checker.services.passage_check import check_passages
+
+    require_standard_user(user_id)
+    try:
+        result = check_passages(text, index, source, filename, min(5, len(index.documents)))
+    except ValueError:
+        raise
+    except Exception as exc:
+        raise IndexUnavailable("Không thể đối chiếu bằng chỉ mục hiện tại.") from exc
+    try:
+        check_id = save_check_result(result, user_id=user_id)
+    except Exception as exc:
+        raise CheckResultPersistenceError("Không thể lưu kết quả kiểm tra.") from exc
+    result["ma_lan_kiem_tra"] = result["summary"]["ma_lan_kiem_tra"] = check_id
     return result

@@ -1,0 +1,35 @@
+Trong hóa học, có ba định nghĩa được sử dụng phổ biến cho từ base (thường được phiên âm là bazơ), được gọi là base Arrhenius, base Brønsted và base Lewis. Tất cả các định nghĩa này đều đồng ý rằng base là những chất phản ứng với acid như đề xuất ban đầu của G.-F. Rouelle vào giữa thế kỷ 18.
+
+Năm 1884, Svante Arrhenius đề xuất rằng base là một chất phân ly trong dung dịch nước để tạo thành các ion hydroxide OH-. Các ion này có thể phản ứng với các ion hydro (H+ theo Arrhenius) từ sự phân ly của acid để tạo thành nước trong phản ứng acid - base. Do đó, base là một hydroxide kim loại như NaOH hoặc Ca(OH)2. Các dung dịch hydroxide trong nước như vậy cũng được mô tả bằng một số tính chất đặc trưng. Chúng trơn khi chạm vào, có thể có vị đắng và thay đổi màu sắc của chất chỉ thị pH (ví dụ: giấy quỳ đỏ bị chuyển sang màu xanh).
+
+Trong nước, bằng cách thay đổi cân bằng tự ion hóa, các base tạo ra các dung dịch trong đó độ hoạt động của ion hydro thấp hơn trong nước tinh khiết, tức là nước có pH cao hơn 7,0 ở điều kiện tiêu chuẩn. Một base hòa tan được gọi là kiềm nếu nó chứa và giải phóng các ion OH- về mặt định lượng. Oxide kim loại, hydroxide và đặc biệt là ankoxide là base, và base liên hợp của acid yếu là base yếu.
+
+Base và acid được coi là đối lập hóa học vì tác dụng của acid là làm tăng nồng độ hydronium (H3O+) trong nước, trong khi base làm giảm nồng độ này. Phản ứng giữa các dung dịch nước của một acid và một base được gọi là phản ứng trung hòa, tạo ra một dung dịch nước và một muối trong đó muối phân tách thành các ion thành phần của nó. Nếu dung dịch nước bão hòa với một chất tan muối nhất định, thì bất kỳ muối nào khác như vậy sẽ kết tủa ra khỏi dung dịch.
+
+Theo lý thuyết base-acid-Brønsted-Lowry tổng quát hơn (1923), một base là một chất có thể chấp nhận các cation hydro (H +) —còn gọi là proton. Điều này bao gồm các hydroxide trong nước vì OH- phản ứng với H+ để tạo thành nước, do đó các base Arrhenius là một tập hợp con của các base Brønsted. Tuy nhiên, cũng có những base Brønsted khác chấp nhận proton, chẳng hạn như dung dịch nước amonia (NH3) hoặc các dẫn xuất hữu cơ của nó (amin). Các base này không chứa ion hydroxide nhưng vẫn phản ứng với nước, làm tăng nồng độ của ion hydroxide. Ngoài ra, một số dung môi không chứa nước có chứa các base Brønsted phản ứng với các proton hòa tan. Ví dụ trong amonia lỏng, NH2- là loại ion cơ bản chấp nhận proton từ NH4+, loại có tính acid trong dung môi này.
+
+Gilbert N.Lewis nhận ra rằng nước, amonia và các base khác có thể tạo liên kết với một proton do cặp electron không chia sẻ mà các base sở hữu. Trong lý thuyết Lewis, một base là chất cho cặp điện tử có thể chia sẻ một cặp điện tử với chất nhận điện tử được mô tả là acid Lewis. Lý thuyết Lewis tổng quát hơn mô hình Brønsted bởi vì acid Lewis không nhất thiết phải là một proton, mà có thể là một phân tử (hoặc ion) khác với một quỹ đạo nguyên tử thấp trống có thể nhận một cặp điện tử. Một ví dụ đáng chú ý là bo triflorua (BF3).
+
+Có cảm giác nhờn, hoặc có mùi và có cảm giác như xà phòng khi cầm trên tay, vì sự xà phòng hoá của Lipid trong da người.
+
+Base nồng độ cao và base mạnh có tính ăn mòn chất hữu cơ và tác dụng mạnh với các hợp chất acid.
+
+Đổi màu các chất chỉ thị: dung dịch base đổi màu quỳ tím thành màu xanh, dung dịch Phenolphthalein không màu thành màu hồng, giữ nguyên màu xanh của bromothymol, và đổi màu methyl cam thành màu vàng.
+
+Một số kim loại phản ứng với nước: Natri, Caesi, Kali, Rubidi, Lithi, Franci: kim loại kiềm hóa trị I hoặc Calci, Stronti, Bari, Radi: kim loại kiềm thổ hóa trị II (trừ Magnesi tan trong nước sôi, Beryli không phản ứng), Amonia (NH3) và các amin tạo thành các dung dịch base là NaOH, Ca(OH)2, KOH, Ba(OH)2, LiOH,...
+
+Các cation của các base mạnh này xuất hiện trong nhóm thứ nhất và thứ hai của bảng tuần hoàn (kim loại kiềm và kiềm thổ). Tetraalkylated ammonium hydroxide cũng là những base mạnh vì chúng phân ly hoàn toàn trong nước. Guanidine là trường hợp đặc biệt của một loài đặc biệt ổn định khi bị proton hóa, tương tự như lý do tạo ra acid perchloric và acid sulfuric acid rất mạnh.
+
+Các acid có p Ka hơn 13 được coi là rất yếu và cơ sở liên hợp của chúng là các base mạnh.
+
+Các muối nhóm 1 của carbanion, amit và hydride có xu hướng thậm chí là các base mạnh hơn do sự yếu kém của các acid liên hợp của chúng, đó là hydrocarbon ổn định, amin và dihydrogen. Thông thường, các base này được tạo ra bằng cách thêm các kim loại kiềm tinh khiết như natri vào acid liên hợp. Chúng được gọi là các siêu base, và không thể giữ chúng trong dung dịch nước vì chúng là base mạnh hơn ion hydroxide. Như vậy, chúng khử nước liên hợp acid. Ví dụ, ion ethoxide (base liên hợp của ethanol) với sự có mặt của nước trải qua phản ứng này.
+
+Nồng độ (tính theo mol/lít) của các ion được biểu diễn như là [H+] và [OH−]; tích của chúng là hằng số điện li của nước và có giá trị 10−14 mol2l−2. Độ pH được định nghĩa như là −log [H+]; vì thế nước nguyên chất có pH bằng 7. (Các giá trị này đúng ở nhiệt độ 23 °C và sai khác một chút ở các nhiệt độ khác.)
+
+Base nhận (loại bỏ) các ion hydroni (H3O+) từ dung dịch, hoặc là cung cấp các ion hydroxide (OH−) cho dung dịch. Cả hai hoạt động này đều làm giảm nồng độ của các ion hydro, và vì thế làm tăng pH. Ngược lại, một acid cung cấp thêm các ion H+ cho dung dịch hay nhận các ion OH−, vì thế làm giảm pH.
+
+Điều kiện: Muối hoặc base mới tạo thành phải không tan (không phản ứng với các chất ban đầu).
+
+Nếu các lượng bằng nhau của NaOH và HCl (đo theo mol, không phải tính theo gam) được hòa tan cùng nhau, base và acid trung hòa nhau một cách chính xác, giải phóng ra NaCl (muối ăn) trong dung dịch.
+
+Trong phương trình này, bazơ (B) và bazơ cực mạnh (bazơ có gốc OH−) cạnh tranh với nhau để chiếm proton. Kết quả là, các bazơ phản ứng với nước có các giá trị hằng số phân ly tương đối nhỏ. Bazơ yếu hơn khi nó có giá trị hằng số phân ly thấp hơn.

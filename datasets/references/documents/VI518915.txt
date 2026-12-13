@@ -1,0 +1,23 @@
+Đánh giá môi trường có thể được điều chỉnh bởi các quy tắc về thủ tục hành chính liên quan đến sự tham gia của cộng đồng và tài liệu về việc đưa ra quyết định và có thể bị xem xét lại theo luật pháp.ĐTM đặc biệt ở chỗ chúng không yêu cầu tuân thủ một kết quả về môi trường đã định trước, nhưng họ yêu cầu các nhà ra quyết định phải tính đến các giá trị môi trường trong các quyết định của mình kết hợp cùng với việc khảo sát lấy ý kiến của người dân để đưa ra quyết định phù hợp nhất.
+
+Sản phẩm công nghiệp - Phân tích vòng đời đời sống (LCA) được sử dụng để xác định và đánh giá tác động của các sản phẩm công nghiệp đối với môi trường. Các ĐTM này xem xét các hoạt động liên quan đến việc khai thác nguyên vật liệu, phụ liệu, thiết bị; sản xuất, sử dụng, thải bỏ và các thiết bị phụ trợ.
+
+Việc kiểm tra có thể được thực hiện như một đánh giá khắt khe về giả thuyết không hoặc với cách tiếp cận đơn giản hơn so với những gì đã xảy ra với dự đoán trong tài liệu ĐTM.
+
+Sau khi ĐTM, các nguyên tắc phòng ngừa gây ô nhiễm có thể được áp dụng để quyết định có nên từ chối, sửa đổi hay yêu cầu nghiêm ngặt về trách nhiệm pháp lý hoặc bảo hiểm đối với một dự án, dựa trên các tác hại được dự đoán.
+
+Lịch sử phát triển của ĐTM ở Úc có thể liên quan đến việc ban hành Đạo luật Chính sách Môi trường Quốc gia Hoa Kỳ (NEPA) vào năm 1970, điều này làm cho việc soạn thảo các báo cáo tác động môi trường là một yêu cầu cần thiệt. Tại Úc, người ta có thể nói rằng các thủ tục ĐTM đã được giới thiệu ở cấp Tiểu bang trước Quốc hội (liên bang), với đa số các bang có quan điểm khác nhau với Khối thịnh vượng chung. Một trong những bang tiên phong là New South Wales, Ủy ban Kiểm soát Ô nhiễm Nhà nước đã đưa ra hướng dẫn ĐTM vào năm 1974. Ở cấp Liên bang, sau đó đã được thông qua Đạo luật Bảo vệ Môi trường (Tác động của Các Đề xuất) năm 1974. Bảo vệ Môi trường Và Đạo luật Bảo tồn Đa dạng sinh học năm 1999 (EPBC) đã thay thế Đạo luật Bảo vệ Môi trường (Tác động của Các Đề xuất) năm 1974 và là phần trung tâm hiện tại cho EIA ở Úc trên cấp độ Liên bang (liên bang). Một điểm quan trọng cần lưu ý là Đạo luật Khối thịnh vượng chung này không ảnh hưởng đến tính hợp lệ của việc đánh giá và phê duyệt môi trường và phát triển của Bang và Khu vực; thay vì EPBC chạy song song với Hệ thống Bang / Lãnh thổ. Sự chồng chéo giữa các yêu cầu của liên bang và tiểu bang được giải quyết thông qua các hiệp định song phương hoặc một lần kiểm định các quy trình của nhà nước theo quy định của Đạo luật EPBC.
+
+Bộ trưởng Môi trường Úc không thể can thiệp vào một đề nghị nếu nó không có tác động đáng kể lên một trong tám vấn đề 'tầm quan trọng về môi trường quốc gia' mặc dù có thể có những tác động môi trường không mong muốn khác. Điều này chủ yếu là do sự phân chia quyền hạn giữa các bang và chính phủ liên bang.Do đó Bộ trưởng Môi trường Úc không thể làm đảo lộn quyết định của nhà nước.
+
+Có hình phạt dân sự và hình sự nghiêm ngặt đối với hành vi vi phạm Đạo luật EPBC. Tùy thuộc vào loại vi phạm, hình phạt dân sự (tối đa) có thể lên đến 550.000 đô la Mỹ cho một cá nhân và 5,5 triệu đô la cho một công ty, hoặc hình phạt hình sự (tối đa) là bảy năm tù và/hoặc hình phạt là 46.200 đô la.
+
+Tại New South Wales, Đạo luật Đánh giá Hoạch định Môi trường 1979 (EPA) thiết lập ba lộ trình cho ĐTM. Phần đầu tiên nằm trong Phần 5.1 của EPAA, cung cấp cho EIA các dự án 'Hạ tầng đáng kể của Nhà nước'. (Từ tháng 6 năm 2011, Phần này thay thế phần 3A, trước đây đã bao gồm ĐTM cho các dự án lớn). Thứ hai là theo Phần 4 của Đạo luật liên quan đến kiểm soát phát triển. Nếu một dự án không yêu cầu phê duyệt theo Phần 3A hoặc Phần 4, thì nó có thể bị bắt bởi con đường thứ ba, Phần 5 liên quan đến đánh giá tác động môi trường.
+
+Công cụ quản lý địa phương cho ĐTM ở Nam Úc là Đạo luật Phát triển năm 1993. Có thể có ba mức độ đánh giá theo Đạo luật dưới dạng một báo cáo về tác động môi trường (EIS), một báo cáo về môi trường công cộng (PER) hoặc một Báo cáo Phát triển (DR)).
+
+Ở Tasmania, một hệ thống pháp luật hợp nhất được sử dụng để điều chỉnh quá trình phát triển và phê duyệt, hệ thống này là một hỗn hợp của Đạo luật Quản lý Môi trường và Kiểm soát Ô nhiễm 1994 (EMPCA), Quy hoạch sử dụng đất và Phê duyệt Đạo luật năm 1993 (LUPAA), Chính sách Nhà nước và Dự án Đạo luật 1993 (SPPA), và Đạo luật Tòa án Giải quyết Khiếu kiện về Quản lý Tài nguyên và Kế hoạch năm 1993.
+
+Quá trình ĐTM ở Victoria liên quan đến Đạo luật Hiệu quả Môi trường năm 1978 và Hướng dẫn của Bộ về Đánh giá các Ảnh hưởng về Môi trường (được thực hiện theo Điều 10 của Đạo luật EE).
+
+Đạo luật Bảo vệ Môi trường năm 1986 (Phần 4) cung cấp khuôn khổ pháp lý cho quá trình ĐTM ở Tây Úc. Đạo luật EPA giám sát các đề xuất quy hoạch và phát triển và đánh giá những tác động có thể có của họ đối với môi trường.

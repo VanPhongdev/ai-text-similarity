@@ -1,0 +1,39 @@
+Độ bền dẻo hay điểm chảy dẻo của một vật liệu được định nghĩa trong kỹ thuật và công nghệ vật liệu như ứng suất mà tại đó vật liệu bắt đầu biến dạng dẻo. Trước điểm chảy dẻo vật liệu biến dạng đàn hồi và sẽ trở lại hình dạng ban đầu khi ứng suất tác dụng được thả ra. Khi vượt quá điểm chảy dẻo một phần của biến dạng trở thành vĩnh cửu và không thể đảo ngược.
+
+Việc xác định được điểm chảy dẻo là rất quan trọng khi thiết kế một bộ phận vì nhìn chung nó thể hiện giới hạn tối đa mà tải có thể áp vào. Việc kiểm soát các kỹ thuật sản xuất vật liệu như đúc, cuốn và dập cũng rất quan trọng. Trong kỹ thuật kết cấu, đây là cơ chế phá hủy mềm thường không gây ra sự phá hủy bất ngờ hay phá hủy hoàn toàn trừ khi nó bị oằn nhanh.
+
+Ứng suất thấp nhất mà các sai lệch bắt đầu chuyển động. Định nghĩa này ít được sử dụng do sai lệch di chuyển tại ứng suất rất thấp, và xác định các dịch chuyển này là rất khó.
+
+Cho tới giới hạn này thì ứng suất vẫn tỉ lệ với biến dạng theo định luật Hooke. Biểu đồ ứng suất biến dạng là một đường thẳng với độ dốc là module đàn hồi của vật liệu.
+
+Quá giới hạn đàn hồi thì biến dạng vĩnh cửu bắt đầu xảy ra. Đây là giá trị ứng suất thấp nhất mà biến dạng vĩnh cửu có thể đo được. Điều này yêu cầu một quy trình đặt tải – thả tải thủ công, với độ chính xác phụ thuộc lớn vào thiết bị và kỹ năng. Với các vật liệu đàn hồi như cao su, giới hạn đàn hồi lớn hơn nhiều giới hạn tỉ lệ. Sự đo đạc biến dạng chính xác cũng đã chỉ ra biến dạng dẻo bắt đầu ở ứng suất rất thấp.
+
+Thuyết ứng suất chính lớn nhất – Sự chảy dẻo xảy ra khi ứng suất chính lớn nhất vướt quá độ bền dẻo kéo đơn trục. Mặc dù đơn giản và nhanh khi so sánh với kết quả thực nghiệm, nó ít khi thích hợp cho việc thiết kế.
+
+Dựa theo một cơ sở lý thuyết khác, biểu thức trên còn gọi là thuyết ứng suất trượt tám mặt (octahedral shear stress theory).
+
+Bề mặt chảy dẻo ứng với các tiêu chuẩn này có một số kiểu khác nhau. Tuy vậy hầu hết các tiêu chuẩn dẻo đẳng hướng ứng với các mặt chảy dẻo lồi.
+
+trong đó C là hằng số và m là độ nhạy với tốc độ biến dạng. Nhìn chung m tăng theo nhiệt độ và vật liệu có m lớn hơn khoảng 0,5 có khuynh hướng thể hiện tính chất siêu dẻo.
+
+Có một số kỹ thuật có thể tăng độ bền dẻo của vật liệu tinh thể và vô định hình. Bằng cách thay đổi mật độ sai lệch, mức tạp nhiễm, kích thước hạt, có thể điều chỉnh được độ bền dẻo của vật liệu. Điều này thường xảy ra bằng cách đưa vào các khuyết tật như các sai lệch tạp nhiễm vào trong vật liệu. Để di chuyển các khuyết tật này (biến dạng dẻo vật liệu) cần đặt vào các ứng suất lớn hơn. Điều này làm tăng ứng suất chảy dẻo của vật liệu. Trong khi nhiều tính chất của vật liệu chỉ phụ thuộc thành phần của vật liệu khối, độ bền dẻo còn vô cùng nhạy cảm với quy trình chế tạo là vì lý do này.
+
+Biến dạng vật liệu làm tạo ra các sai lệch, khiến mật độ của chúng trong vật liệu tăng lên. Điều này làm tăng độ bền dẻo của vật liệu do cần phải có thêm ứng suất để dịch chuyển các sai lệch này trong mạng tinh thể. Các sai lệch cũng có thể tương tác với nhau và làm vướng víu lẫn nhau.
+
+trong đó là ứng suất chảy dẻo, G là module đàn hồi trượt, b là độ lớn của vector Burger và là mật độ sai lệch.
+
+Bằng cách hợp kim hóa vật liệu, các nguyên tử tạp nhiễm có nồng độ thấp sẽ chiếm các vị trí trong ô mạng ngay dưới các sai lệch, ví dụ như ngay dưới một khuyết tật mặt (extra half plane defect). Điều này làm giảm một biến dạng dãn ngay phía dưới sai lệch bằng cách lấp đầy khoảng trống đó bằng một nguyên tử tạp nhiễm.
+
+trong đó là ứng suất trượt, liên quan tới ứng suất chảy dẻo, G và b tương tự như trên, Cs là nồng độ của dung dịch, và là biến dạng trong mạng gây ra bởi sự tạp nhiễm.
+
+Sự hiện diện của các pha thứ hai làm tăng độ bền dẻo bằng cách ngăn chặn chuyển động của sai lệch bên trong tinh thể. Một khuyết tật đường khi di chuyển trong mạng tinh thể sẽ bị cản trở bởi các hạt nhỏ hay kết tinh bên trong vật liệu. Sai lệch có thể di chuyển qua hạt này, hoặc bằng cách trượt qua hạt, hoặc bằng một quá trình gọi là vòng (bowing, ringing) trong đó một vòng sai lệch mới được tạo ra xung quanh hạt.
+
+Trong các công thức này, là bán kính hạt, là sức căng bề mặt giữa nền và hạt, là khoảng cách giữa các hạt.
+
+trong đó: là ứng suất cần thiết để dịch chuyển sai lệch, k là hằng số mạng và d là kích thước hạt.
+
+Phép thử độ bền dẻo bao gồm lấy một mẫu với tiết diện cố định, kéo nó bằng một lực tăng dần có kiểm soát tới khi mẫu thay đổi hình dạng hoặc bị vỡ. Biến dạng dài hoặc biến dạng ngang được ghi lại bằng một thiết bị đo độ dãn (extensometer).
+
+Với hầu hết mọi loại thép, độ cứng theo vết lõm (Indentation hardness) quan hệ tuyến tính với độ bền kéo. Do vậy phép thử độ cứng có thể là một sự thay thế tiết kiệm cho phép thử kéo, cũng như cung cấp các biến đổi cục bộ của độ bền dẻo vì những lý do như hàn hay tạo hình.
+
+Các kết cấu đã bị chảy dẻo có độ cứng thấp hơn, độ lệch cao hơn, và độ bền oằn thấp giảm đi. Kết cấu bị biến dạng vĩnh cửu sau khi tải được bỏ ra và có thể tồn tại ứng suất dư bên trong. Thép kỹ thuật có thể được làm cứng nguội, nghĩa là ứng suất chảy dẻo tăng lên sau khi tháo tải từ một trạng thái chảy dẻo. Các kết cấu tối ưu hóa như dầm và bộ phận máy bay dùng sự chảy dẻo cho chế độ hư hỏng an toàn. Do đó không cần tới hệ số an toàn khi so sánh tải giới hạn (tải cao nhất khi hoạt động bình thường) với tiêu chuẩn dẻo.

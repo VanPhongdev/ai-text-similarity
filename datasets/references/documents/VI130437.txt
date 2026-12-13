@@ -1,0 +1,37 @@
+Trong toán học, một đường conic (hoặc gọi tắt là conic) là một đường cong bậc hai tạo nên bằng cách cắt một mặt nón tròn xoay bằng một mặt phẳng. Đường conic được nhắc đến và nghiên cứu 200 năm TCN, khi Apollonius của Pergaeus tiến hành một nghiên cứu có hệ thống về tính chất của các đường cô-níc.
+
+Đường cô-nic là quỹ tích của các điểm mà tỉ lệ khoảng cách từ nó tới điểm cố định F chia cho khoảng cách từ nó tới đường cố định L thì bằng giá trị thực e.
+
+Ta có điểm cố định F được gọi là tiêu điểm, đường thẳng cố định L được gọi là đường chuẩn và giá trị thực e được gọi là tâm sai.
+
+Đường cô-níc là đường giao giữa mặt nón tròn xoay và một mặt phẳng. Khi giao của hình nón và mặt phẳng là một đường cong kín, tức mặt phẳng giao với toàn bộ các đường sinh, không song song với đường sinh nào thì có tiết diện là một đường ellipse. Nếu mặt phẳng song song một đường sinh của mặt nón, đường cô-níc sẽ trở thành một parabol. Cuối cùng, trường hợp mặt phẳng giao với hai mặt nón có chung đỉnh (đồng thời cũng cắt hai đáy của hai hình nón này), tạo thành hai đường cong riêng biệt gọi là hyperbol.
+
+Theo định nghĩa thứ nhất, ta có rất nhiều dạng suy biến của hình cô-nic, trong đó có trường hợp mặt phẳng đi qua đỉnh của hình chóp. Phần giao trong trường hợp đó có thể là một đường thẳng (khi mặt phẳng tiếp xúc với hình nón); một điểm (khi góc tạo bởi mặt phẳng với trục của hình nón lớn hơn góc tạo bởi mặt phẳng tiếp xúc với trục của hình nón) hoặc một cặp đường thẳng cắt nhau (khi góc đó nhỏ hơn).
+
+Đối với hình ellipse và hình hyperbol, thì có hai bộ tiêu điểm-đường chuẩn và chúng tạo nên một hình ellipse hoặc một hình hyperbol hoàn chỉnh, đồng thời chúng tạo ra tâm của hình (trung điểm của đoạn thẳng nối hai tiêu điểm). Theo đó, hình ellipse và hình hyperbol còn có thể định nghĩa theo một cách khác mà đường parabol không thể định nghĩa theo được.
+
+Theo hai định nghĩa này thì parabol có thể được coi là dạng suy biến của hình ellipse khi tiêu điểm còn lại bị kéo dài ra xa đến vô tận. Cũng theo định nghĩa này thì hình tròn được coi là dạng suy biến khi hai tiêu điểm của ellipse hợp lại thành một.
+
+Ở hình ellipse được gọi là trục lớn và trục bé. Trục lớn là trục đi qua hai tiêu điểm và tâm, trục bé là trục vuông góc với trục lớn tại tâm.
+
+Còn ở hình hyperbol tương ứng được gọi là trục thực và trục ảo. Trục thực là trục đi qua hai tiêu điểm, hai đỉnh của hai nhánh, tâm. Trục ảo là trục vuông góc với trục thực ở tâm của hyperbol.
+
+Qui ước: Độ dài trục lớn (trục thực) bằng giá trị không đổi 2a. Độ dài trục ảo (trục bé) bằng giá trị không đổi 2b.
+
+Ở hình hyperbol, hình chữ nhật cơ sở là hình chữ nhật có bốn đỉnh nằm trên hai đường tiệm cận. Trong bốn cạnh của hình chữ nhật, có hai cạnh là hai đường tiếp tuyến tiếp xúc với hai nhánh của hình hyperbol ở đỉnh của chúng, và tương ứng hai đỉnh này của hyperbol là hai trung điểm của hai cạnh. Hai cạnh đó song song với trục ảo và bằng trục ảo. Hai cạnh còn lại song song với trục thực và có độ dài bằng trục thực.
+
+Ở hình ellipse, hình chữ nhật cơ sở là hình ngoại tiếp ellipse. Giống như hình hyperbol: Trong bốn cạnh của hình chữ nhật, có hai cạnh là hai đường tiếp tuyến tiếp xúc với hình ellipse tại hai đỉnh (các giao điểm của trục lớn với hình ellipse), và tương ứng hai đỉnh này của ellipse cũng là hai trung điểm của hai cạnh. Hai cạnh đó song song với trục ảo và bằng trục ảo. Hai cạnh còn lại song song với trục thực và có độ dài bằng trục thực.
+
+Chú ý rằng A và B chỉ là các hệ số của đa thức, không phải là nửa độ dài của trục thực hay trục ảo.
+
+Xa hơn nữa mỗi đường thẳng gặp mỗi đường cô-nic hai lần. Nếu giao điểm là một điểm kép, đường thẳng đó được gọi là tiếp tuyến của đương cô-nic.
+
+Bởi vì mỗi đường thẳng cắt một đường cô-nic hai lần, mỗi đường cô-nic có hai điểm vô cực (giao điểm với hai đường thẳng vô cực). Nếu những điểm đó là thật, thì đương cô-níc phải là một hyperbol, nếu chung là sự liên kết ảo, đường cô-nic phải là một hình ellipse, nếu đường cô-nic có một điểm kép vô cực, nó là parabol. Nếu những điểm vô cực là (1,i,0) và (1,-i,0), đường cô-nic là đường tròn. Nếu một đường cô-nic có một điểm thực vô cực hay hai điểm ảo không tạo ra sự liên kết, thì nó không phải là ellipse, hay parabol, hay hyperbol.
+
+trong đó e là tâm sai và l bằng nửa độ dài cung đi qua một tiêu điểm và song song với đường chuẩn (xem phía dưới).
+
+Đường cô-níc rất quan trọng trong thiên văn học: quỹ đạo của hai vật thể tương tác với nhau được ghi lại trong định luật vạn vật hấp dẫn Newton là những đường cô-nic nếu trọng tâm của chúng trong trạng thái tự do. Nếu chúng cùng di chuyển về một hướng, chúng sẽ để lại dấu vết hình ellipse; nếu chúng di chuyển tách biệt, chúng sẽ di chuyển theo hình parabol hay hyperbol.
+
+Trong hình học xạ ảnh, đường cô-nic trong mặt phẳng phản xạ tương đương với các đường khác trong các phép biến đổi trong hình học xạ ảnh.
+
+Đối với các ứng dụng đặc biệt của mỗi đường cô-nic, xem các bài viết đường tròn, ellipse, parabol, và hyperbol.

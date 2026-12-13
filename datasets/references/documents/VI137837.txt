@@ -1,0 +1,33 @@
+Trong Hệ đo lường quốc tế (SI), thứ nguyên của enthalpy là joule. Các đơn vị như calo và đơn vị nhiệt Anh (BTU) vẫn được sử dụng.
+
+Không thể đo trực tiếp tổng enthalpy của một hệ vì nội năng chứa các thành phần năng lượng chưa biết, không dễ tiếp cận hoặc không được quan tâm trong nhiệt động lực học. Trong thực tế, sự thay đổi enthalpy hay biến thiên enthalpy là biểu thức được ưu tiên cho các phép đo ở điều kiện đẩng áp vì nó đơn giản hóa việc mô tả sự truyền năng lượng. Một phản ứng hóa diễn ra trong bình phản ứng thường, biến thiên enthalpy bằng với năng lượng nhiệt mà hệ trao đổi mới môi trường. Nếu diễn ra trong một nguyên tố Gavani (Gavanic cell) thì công của phản ứng hóa học sẽ chuyển thành năng lượng nhiệt và công điện.
+
+Enthalpy của khí lý tưởng không phụ thuộc vào áp suất hoặc thể tích của nó và chỉ phụ thuộc vào nhiệt độ, tương quan với năng lượng dưới dạng nhiệt. Khí ở thực tế ở nhiệt độ và áp suất thông thường thường gần đúng với khí lý tưởng, việc coi các các chất khí là khí lý tưởng giúp đơn giản hóa thiết kế thí nghiệm và phân tích nhiệt động lực học trong thực tiễn.
+
+Enthalpy là một đại lượng mở rộng (đại lượng quảng tính, tiếng Anh: extensive property), tức là tỷ lệ thuận với kích thước của hệ.
+
+Đối với một hệ đơn giản có số lượng hạt không đổi ở áp suất không đổi, biến thiên enthalpy là lượng năng lượng nhiệt tối đa có thể thu được từ một quá trình nhiệt động đẳng áp.
+
+Đối với phản ứng tỏa nhiệt ở áp suất không đổi, có giá trị âm, do enthalpy các sản phẩm của phản ứng nhỏ hơn enthalpy các chất phản ứng và bằng với nhiệt lượng tỏa ra trong phản ứng nếu không có yếu tố công điện (trong pin hóa học). Nói cách khác, enthalpy giảm sẽ tạo ra nhiệt. Ngược lại, đối với phản ứng thu nhiệt ở áp suất không đổi, có giá trị dương và bằng nhiệt hấp thụ trong phản ứng.
+
+Biến thiên enthalpy mô tả biến thiên enthalpy quan sát được trong các thành phần của hệ nhiệt động khi trải qua quá trình biến đổi hoặc phản ứng hóa học. Đó là sự khác biệt giữa enthalpy sau khi quá trình kết thúc, tức là enthalpy của các sản phẩm (giả định rằng phản ứng kết thúc) và enthalpy ban đầu của hệ, tức là các chất tham gia phản ứng. Các quá trình này chỉ quan tâm đến trạng thái đầu và trạng thái cuối của hệ, do đó, biến thiên enthalpy của phản ứng theo chiều nghịch là trái dấu so với chiều thuận.
+
+Một loại biến thiên enthalpy chuẩn hay gặp là enthalpy tạo thành chuẩn (còn gọi là nhiệt tạo thành chuẩn hay sinh nhiệt tiêu chuẩn) cho từng loại chất. Những thay đổi về enthalpy được đo và tổng hợp thường xuyên trong các tài liệu tham khảo về hóa học và vật lý, chẳng hạn như Sổ tay Hóa học và Vật lý CRC. Sau đây là một số loại biến thiên enthalpy hay gặp trong nhiệt động lực học.
+
+Các nguyên tố hoặc hợp chất ở trạng thái vật lý (thể) bình thường, tức là trạng thái chuẩn. Ví dụ: oxy thì ở thể khí, nước ở thể lỏng, natri ở thể rắn.
+
+Đối với các giá trị được chuẩn hóa như vậy, tên của enthalpy sẽ là enthalpy tạo thành chuẩn ( hay ).
+
+Enthalpy đốt cháy chuẩn (còn gọi là thiêu nhiệt tiêu chuẩn), được định nghĩa là biến thiên enthalpy quan sát được khi 1 mol chất cháy hoàn toàn trong oxy ở điều kiện chuẩn.
+
+Enthalpy nóng chảy định nghĩa là biến thiên enthalpy cần thiết để thay đổi hoàn toàn trạng thái của một mol chất từ rắn sang lỏng.
+
+Enthalpy hóa hơi, được định nghĩa là biến thiên enthalpy cần thiết để thay đổi hoàn toàn trạng thái của một mol chất từ lỏng sang khí.
+
+Enthalpy thăng hoa, được định nghĩa là biến thiên enthalpy cần thiết để thay đổi hoàn toàn trạng thái của một mol chất từ rắn sang khí.
+
+Enthalpy mạng tinh thể, được định nghĩa là năng lượng cần thiết để tách 1 mol hợp chất ion thành các ion thể khí, giữa chúng không có lực hút.
+
+Enthalpy trộn, được định nghĩa là biến thiên enthalpy khi trộn hai chất hóa học (không phản ứng).
+
+Thuật ngữ enthalpy lần đầu tiên xuất hiện trên báo in năm 1909. Heike Kamerlingh Onnes được cho là người giới thiệu thuật ngữ này bằng miệng tại Paris. Thuật ngữ trở nên phổ biến vào những năm 1920, được tác phẩm Mollier Steam Tables and Diagrams đề cập đến và xuất bản năm 1927.

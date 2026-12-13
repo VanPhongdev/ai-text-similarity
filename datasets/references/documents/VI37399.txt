@@ -1,0 +1,33 @@
+Trong toán học, chuỗi có thể được nói là, việc cộng lại vô hạn các số lại với nhau bất đầu từ số ban đầu. Chuỗi là phần quan trọng của vi tích phân và trong tổng quát của nhánh đó, giải tích toán học. Chuỗi được sử dụng trong đa số các nhánh toán học, kể cả cho việc nghiên cứu các cấu trúc hữu hạn (ví dụ như trong tổ hợp) qua các hàm sinh. Ngoài sự phổ biến của nó trong toán học ra, chuỗi vô hạn cũng được sử dụng rộng rãi trong các môn khoa học khác như vật lý, khoa học máy tính, thống kê và kinh tế học.
+
+Trong một thời gian rất là dài, ý tưởng rằng tổng vô hạn các số hạng có thể cho ra giá trị hữu hạn được coi là nghịch lý. Nghịch lý này cuối cùng cũng được giải quyết bằng khái niệm của giới hạn trong thế kỷ 17. Nghịch lý Zeno với Achilles và con rùa minh họa tính chất nghich lý của tổng vô hạn như sau: Achilles chạy theo một rùa, nhưng khi anh chạm tới vị trí ban đầu của con rùa thì con rùa đã đi đến vị trí thứ hai rồi;khi anh chạy tới vị trí thứ hai, con rùa đã sang vị trí thứ ba, rồi cứ tiếp diễn như vậy. Zeno kết luận Achilles không bao giờ có thể chạm thới con rùa và do đó di chuyển không tồn tại. Zeno chia cuộc đua thành vô số cuộc đua con, mọi cuộc cần hữu hạn khoảng thời gian. nên tổng thời gian để Achilles bắt kịp con rùa được cho bởi chuỗi số. Lời giải này của nghịch lý này là, mặc dù một chuỗi số có vô hạn số số hạng, tổng của nó hữu hạn, và giá trị tổng chính là thời gian để Achilles bắt kịp với con rùa.
+
+Khi giới hạn này tồn tại, ta có thể nói chuỗi hội tụ hay tính tổng được, hoặc dãy tính tổng được. Trong tường hợp này, giá trị giới hạn là tổng của chuỗi. Ngược lại thì chuỗi được gọi là phân kỳ.
+
+Tổng quát thì, các số hạng trong chuỗi thường thuộc một vành nào đó, thường thì là trường của các số thực hoặc trường của các số phức. Trong trường hợp này, tập tất cả các chuỗi tạo thành một vành (thậm chí còn là đại số kết hợp), trong đó phép cộng là cộng từng số hạng lại với nhau, còn phép nhân là tích Cauchy.
+
+Một chuỗi được gọi là hội tụ nếu nó hội tụ đến một giá trị hữu hạn nào đó, hay phân kỳ nếu nó không hội tụ được. Giá trị của giới hạn này, nếu nó tồn tại, là giá trị của chuỗi.
+
+Cách dễ nhất để một chuỗi vô hạn hội tụ là khi an bằng không với mọi n đủ lớn. Dễ thấy một chuỗi số như vậy có thể được viết dưới dạng một tổng hữu hạn, cho nên chuyện dãy số đó là vô hạn không có ý nghĩa gì.
+
+thực ra ta đang nói về chuỗi số mà nó thể hiện (0.1 + 0.01 + 0.001 + …). Tuy nhiên, vì những chuỗi này luôn hội tụ về số thực (bởi tính đầy đủ của số thực), nên nói về chuỗi số theo cách này cũng giống như nói về các số mà chúng thể hiện. Đặc biệt, không nên thấy bất hợp lý khi coi 0.111… và 1/9 là một. Lập luận rằng không hiển nhiên, nhưng hoàn toàn chứng minh được một khi đã biết các định luật về giới hạn bảo toàn các phép tính số học. Xem 0.999... để biết thêm chi tiết.
+
+hội tụ khi và chỉ khi dãy bn hội tụ đến giá trị L—khi n tiến đến vô cùng. Giá trị của chuỗi là b1 − L.
+
+và các dạng tổng quát của chúng (như chuỗi siêu hình học cơ bản và chuỗi siêu hình học elliptic) thường xuất hiện trong hệ thống khả tích và vật lý toán học.
+
+có hội tụ hay không.Tính hội tụ của chuỗi này phụ thuộc vào liệu có thể xấp xỉ tốt với các số hữu tỷ (hiện vẫn chưa biết được).
+
+Các chuỗi không chỉ được phân loại bởi tính hội tụ/phân kỳ, mà còn bởi tính chất của các số hạng an (hội tụ tuyệt đối hay hội tụ có điều kiện); loại hội tụ của chuỗi (từng điểm, đều); lớp của số hạng an (nó là số thực, hay thuộc cấp số nhân, hay là hàm lượng giác), vân vân.
+
+Khi an là số thực không âm với mọi n, thì dãy SN của các tổng riêng không giảm. Từ đây, ta chứng minh được: chuỗi Σancùng với các số hạng không âm hội tụ khi và chỉ khi dãy SN của các tổng riêng bị chặn.
+
+và dùng chuỗi lồng nhau cho thấy các tổng riêng của chuỗi gốc bị chặn bởi 2. Giá trị chính xác của chuỗi này là kết quả của bài toán Basel.
+
+hội tụ. Đây là điều kiện đủ để đảm bảo không chỉ chuỗi gốc hội tụ mà còn bất kỳ việc sắp xếp lại chuỗi như thế nào đi chăng nữa, chuỗi đó vẫn hội tụ đến cùng một giá trị.
+
+Chuỗi này hội tụ (có tổng các biểu thức đúng bằng ln 2), nhưng chuỗi gồm toàn giá trị tuyệt đối của mỗi biểu thức của chuỗi này lại là chuỗi phân kỳ (xem chuỗi điều hòa). Định lý chuỗi Riemann nói rằng bất cứ chuỗi nào hội tụ có điều kiện đều có thể được sắp xếp lại để trở thành một chuỗi phân kỳ, hơn nữa, nếu an là số thực thì ta có thể tìm được một cách sắp xếp sao cho chuỗi mới hội tụ và có tổng bằng bất kỳ số thực S nào.
+
+Việc tính các sai số sau khi loại bỏ một số số hạng là thủ tục quan trọng trong giải tích số (đặc biệt là trong số học đã kiểm chứng và chứng minh có máy tính hỗ trợ).
+
+Bằng cách sử dụng tỷ lệ, ta có thể tính các số hạng sai số của chuỗi siêu hình học bị loại bớt đi.

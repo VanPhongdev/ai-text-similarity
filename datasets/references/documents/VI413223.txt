@@ -1,0 +1,49 @@
+GTP là một nhóm giao thức truyền thông dựa trên nền công nghệ IP. GTP được sử dụng để truyền tải gói tin GPRS trong mạng GSM và UMTS.
+
+GTP có thể được phân tách thành các giao thức riêng biệt: GTP-C, GTP-U và các giao thức GTP cơ bản. Trong đó, GTP-C được sử dụng để báo hiệu giữa GGSN (cổng hỗ trợ GPRS) và SGSN (nút dịch vụ GPRS) trong mạng lõi GPRS. GTP-C cho phép SGSN thiết lập một phiên làm việc cho người sử dụng dịch vụ. GTP-C cũng cho phép tắt phiên làm việc, điều chỉnh các tham số chật lượng dịch vụ hoặc cập nhật một phiên làm việc cho một thuê bao đến từ một nút dịch vụ GPRS khác.
+
+GTP-U được sử dụng cho việc truyền tải dữ liệu (của người sử dụng) trong mạng lõi GPRS cũng như giữa mạng truy cập vô tuyến (RAN) và mạng lõi. Dữ liệu cần truyền được đóng gói (packaged) theo một trong các định dạng: IPv4, IPv6 hoặc PPP.
+
+Giao thức cơ bản của GTP: Sử dụng cấu trúc bản tin tương tự GTP-C và GTP-U, nhưng có chức năng độc lập. Nó có thể truyền dữ liệu thanh toán (nạp tiền) từ CDF (Charging Data Function)của mạng GSM hoặc UMTS tới CGF (Charging Gateway Function). Trong đa số trường hợp, chức năng này đồng nghĩa với việc: Từ nhiều phần tử mạng, ví dụ như các GGSN, dữ liệu thanh toán được tập trung về một máy tính trung tâm, giúp cho việc điều hành của trung tâm tính cước trở nên thuận tiện hơn.
+
+Các phiên bant GTP khác nhau được thự thi bởi RNCs, SGSNs, GGSNs và CGFs trong mạng 3GPP. GTP hoàn toàn trong suốt đối với người sử dụng thuê bao di động sử dụng GPRS khi thiết bị này kết nối tới SGSN.
+
+GTP có thể hoạt động trên cả hai giao thức TCP và UDP (xem thêm mô hình TCP/IP). GTP phiên bản một (GTPv1) chỉ hoạt động trên nền giao thức UDP.
+
+Protocol Type (PT) Có độ dài là 1 bit, với GTP cơ bản, trường này có giá trị là 0. Các phiên bản còn lại, nó nhận giá trị bằng 1.
+
+Extension header flag(E) Biến trạng thái (độ dài 1 bit), thể hiện việc có hay không có phần header mở rộng.
+
+Sequence number flag(S) Biến trạng thái (độ dài 1 bit), thể hiện việc có hay không có trường Sequence Number.
+
+N-PDU number flag(PN) Biến trạng thái (độ dài 1 bit), thể hiện việc có hay không có trường N-PDU number.
+
+Sequence number Trường không bắt buộc, có độ dài 16 bits. Trường này tồn tại nếu một trong các biến E, S hoặc PN được thiết lập bằng 1. Trường này phải được biểu diễn nếu biến S được thiết lập bằng 1.
+
+N-PDU number Trường không bắt buộc, kích thước 8 bits. Trường này tồn tại nếu một trong các biến E, S hoặc PN được thiết lập bằng 1. Trường này phải được biểu diễn nếu biến PN được thiết lập bằng 1.
+
+Next extension header type Trường không bắt buộc, kích thước 8 bits. Trường này tồn tại nếu một trong các biến E, S hoặc PN được thiết lập bằng 1. Trường này phải được biểu diễn nếu biến E được thiết lập bằng 1.
+
+Total length Độ dài 8 bit, thể hiện trạng việc phân bổ độ dài của phần header mở rộng, bao gồm độ dài, nội dung và trường header mở rộng tiếp theo (trong 4 đơn vị octet, tương đương 32 bit). Độ dài của phần header mở rộng phải là bội số của 4.
+
+Next extension header Độ dài 8 bit.Thể hiện loại mở rộng tiếp theo. Nó bằng 0 nếu không có phần mở rộng tiếp theo. Tham số mở này cho phép có nhiều trường header mở rộng.
+
+Ngoài hai bản tin chung kể trên, các phiên bản GTP khác nhau không còn bản tin chung nào khác. Điều đó đồng nghĩa với việc, các phiên bản GTP khác nhau tạo nên các giao thức hoàn toàn phân biệt.
+
+Giao thức GTP-C là phần điều khiển của GTP tiêu chuẩn. Khi một thuê bao yêu cầu PDP context (tình huống PDP), SGSN sẽ gửi yêu cầu tạo PDP context, dưới dạng bản tin GTP-C, tới GGSN, liệt kê chi tiết các yêu cầu của thuê bao. GGSN sẽ gửi lại bản tin GTP-C phản hồi, bao gồm thông tin chi tiết về PDP context đã thực sự được kích hoạt hoặc thông báo quá trình đáp ứng yêu cầu đã thất bại, kèm theo đó là nguyên nhân thất bại. GTP-C sử dụng cổng dịch vụ 2123 của chuẩn bản tin UDP.
+
+GTP cơ bản là giao thức được sử dụng trong mạng GSM và UMTS dựa trên nền công nghệ IP, nó sử dụng cấu trúc bản tin tương tự GTP-C và GTP-U, nhưng về cơ bản là khác biệt với hai giao thức kể trên. GTP cơ bản truyền dữ liệu thông qua cổng đã được đăng ký 3386 của giao thức UDP/TCP.
+
+GTP cơ bản: truyền tải dữ liệu giao dịch từ các GSN tới khối chức năng xử lý giao dịch.
+
+Các CGF lắng nghe bản tin GTP cơ bản được gửi tới từ GSN thông qua giao thức TCP/UDP trên cổng dịch vụ 3386. Mạng lõi sẽ gửi thông tin giao dịch tới CGF, thông thường bao gồm các thông tin: thời gian kích hoạt PDP context và chất lượng dữ liệu mà người dùng cuối đã truyền. Tuy nhiên, tương tác này thường diễn ra trong một mạng ít được tiêu chuẩn hóa, và có thể, chuẩn mạng phụ thuộc vào nhà cung cấp và những tùy chọn thiết lập cấu hình khác nhau, thậm chí, chuẩn có thể được mã hóa độc quyền bởi nhà cung cấp.
+
+GTP có thể hoạt động trên cả hai giao thức TCP và UDP. GTP phiên bản một (GTPv1) chỉ hoạt động trên nền giao thức UDP.
+
+Một số lĩnh vực liên quan đến thuê bao, chẳng hạn như chất lượng dịch vụ vẫn còn nhiều hạn chế.
+
+Phiên bản 0 gặp vấn đề về bảo mật với tham số không ngẫu nhiên TEID, kẻ tấn công có thể lợi dụng nó để xâm nhập trái phép vào mạng đường trục của hệ thống GPRS bằng cách truy cập vào bất kì mạng chuyển vùng dịch vụ nào đó của đối tác, hoặc thông qua việc việc gửi gói tin từ ngoài. Phiên bản 0 đã được thay thế bởi phiên bản một trong hầu hết các mạng. Cho dù, tiêu chuẩn cho các phiên bản mới hơn (của GTP) vẫn phải được hỗ trợ bởi GSN (tức là không thể loại bỏ hoàn toàn phiên bản 0), nhưng, các cổng khác nhau được sử dụng bởi phiên bản 0, có thể được chặn lại một cách dễ dàng bằng cách sử dụng danh sách IP được phép truy cập.
+
+GTP ban đầu được chuẩn hóa bởi ETIS (tiêu chuẩn GSM 09.06). Với việc xây dựng chuẩn cho UMTS, việc xây dựng tiêu chuẩn cho GTP được chuyển sang 3GPP, chuẩn TS 29.060. GTP cơ bản sử dụng định dạng bản tin tương tự các giao thức GTP khác, nhưng được sử dụng một cách chuyên biệt hơn với tiêu chuẩn dành riêng 32.259, tiêu chuẩn định dạng cho dữ liệu giao dịch mà nó truyền tải.
+
+Những phiên bản sau này của tiêu chuẩn TS 29.060 không chấp nhận tương tác giữa GTPv1 và GTPv0, điều này có nghĩa là GSN sẽ không hỗ trợ cho các phiên bản cao hơn.

@@ -1,0 +1,27 @@
+Terbi (tên La tinh: terbium), còn gọi là tecbi, là một nguyên tố hóa học với ký hiệu Tb và số nguyên tử 65. Terbi không được tìm thấy trong tự nhiên ở dạng nguyên chất, nhưng nó có trong nhiều loại khoáng vật, bao gồm cerit, gadolinit, monazit, xenotim và euxenit.
+
+Nó là một kim loại đất hiếm màu trắng bạc, mềm, dẻo, dễ uốn, đủ để cắt bằng dao. Nó ổn định vừa phải trong không khí (không bị xỉn sau 19 tháng ở nhiệt độ phòng) và 2 thù hình tinh thể tồn tại, với nhiệt độ chuyển dạng là 1.289 °C.
+
+Cation terbi (III) là các chất huỳnh quang rực rỡ, có màu vàng chanh tươi, là kết quả của vạch bức xạ xanh lục mạnh kết hợp với các vạch khác trong phổ màu đỏ và cam. Biến thể yttrofluorit của khoáng vật fluorit có được huỳnh quang màu vàng kem một phần là do terbi. Nguyên tố này dễ bị oxy hóa và vì thế được sử dụng ở dạng nguyên chất chỉ với mục đích nghiên cứu. Ví dụ, các nguyên tử Tb riêng lẻ đã được cô lập bằng cách cấy chúng vào các phân tử fulleren.
+
+Terbi có trật tự sắt từ đơn giản ở nhiệt độ dưới 219 K. Trên 219 K, nó chuyển sang trạng thái phản sắt từ xoắn ốc trong đó mọi mômen nguyên tử trong một lớp mặt phẳng cơ sở cụ thể là song song, và định hướng ở một góc cố định với các mômen của các lớp cận kề. Tính chất phản sắt từ bất thường này chuyển thành trạng thái thuận từ không trật tự ở nhiệt độ 230 K.
+
+Terbi kết hợp với nitơ, cacbon, lưu huỳnh, phosphor, bo, selen, silic và asen ở nhiệt độ cao, tạo thành các hợp chất hóa trị hai khác nhau như TbH2, TbH3, TbB2, Tb2S3, TbSe, TbTe và TbN. Trong các hợp chất này, Tb chủ yếu thể hiện hóa trị +3 và đôi khi là +2. Các halide terbi(II) thu được bằng cách ủ các halide Tb(III) với sự có mặt của Tb kim loại trong thùng chứa bằng tantan. Terbi cũng có thể tạo ra sesquichloride Tb2Cl3, là chất có thể khử tiếp thành TbCl bằng cách ủ ở 800 °C. Terbi(I) chloride tạo thành các viên nhỏ với cấu trúc tạo lớp giống như than chì.
+
+Terbi(IV) fluoride là tác nhân flo hóa mạnh, giải phóng ra flo nguyên tử tương đối tinh khiết khi bị nung nóng chứ không phải hỗn hợp của hơi flo giải phóng ra từ CoF3 hay CeF4.
+
+Phương thức phân rã chủ yếu trước đồng vị phổ biến nhất, Tb159, là bắt điện tử, còn phương thức phân rã chủ yếu sau đồng vị phổ biến nhất là phân rã beta trừ. Sản phẩm phân rã chủ yếu trước đồng vị phổ biến nhất là các đồng vị của Gd (gadolini), còn sản phẩm phân rã chủ yếu sau đồng vị phổ biến nhất là các đồng vị của Dy (dysprosi).
+
+Terbi được nhà hóa học người Thụy Điển là Carl Gustaf Mosander phát hiện năm 1843, ông đã phát hiện nó như là tạp chất trong ytri(III) oxit, Y2O3, và đặt tên cho nó theo làng Ytterby ở Thụy Điển. Nó đã không được cô lập ở dạng tinh khiết mãi cho tới phát minh ra kỹ thuật trao đổi ion gần đây.
+
+Terbi không được tìm thấy ở dạng tự do trong tự nhiên, nhưng nó có trong nhiều khoáng vật, như cerit, gadolinit, monazit ((Ce,La,Th,Nd,Y)PO4, chứa tới 0,03% terbi), xenotim (YPO4) và euxenit ((Y,Ca,Er,La,Ce,U,Th)(Nb,Ta,Ti)2O6, chứa tới trên 1% terbi). Mật độ phổ biến trong lớp vỏ Trái Đất là khoảng 1,2 mg/kg.
+
+Các khoáng vật chứa terbi thô nghiền nát được xử lý bằng axit sulfuric đặc nóng để tạo ra sunfat hòa tan trong nước của các kim loại đất hiếm. Nước lọc có tính axít được trung hòa một phần bằng NaOH tới khi pH đạt giá trị 3-4. Thori kết tủa khỏi dung dịch dưới dạng hydroxide và bị loại bỏ. Sau đó dung dịch được xử lý bằng amoni oxalat để chuyển đổi các kim loại đất hiếm thành các dạng oxalat không hòa tan của chúng. Các oxalat được chuyển hóa thành các oxit nhờ ủ. Các oxit được hòa tan trong axit nitric để tiếp tục loại bỏ một trong các thành phần chính là xeri, do oxit của nó không hòa tan trong HNO3. Terbi được tách ra ở dạng muối kép với amoni nitrat bởi sự kết tinh.
+
+Phương thức hiệu quả nhất để tách các muối terbi ra khỏi dung dịch muối của các kim loại đất hiếm khác là trao đổi ion. Trong phương thức này, các ion kim loại đất hiếm được hấp thụ thành nhựa trao đổi ion thích hợp bằng trao đổi với các ion hydroni, amoni hay đồng có trong nhựa. Các ion đất hiếm sau đó được rửa sạch có chọn lọc bằng các tác nhân tạo phức chất thích hợp. Giống như các kim loại đất hiếm khác, terbi kim loại được sản xuất bằng cách khử chloride hay fluoride khan bằng calci kim loại. Các tạp chất calci và tantan có thể loại bỏ bằng tái nóng chảy trong chân không, chưng cất, tạo hỗn hống hay nung chảy theo khu vực.
+
+Terbi được sử dụng làm tác nhân kích thích cho calci fluoride, calci tungstat và stronti molybdat, các vật liệu được sử dụng trong các thiết bị trạng thái rắn, và như là tác nhân ổn định tinh thể của các tế bào nhiên liệu khi phải làm việc ở nhiệt độ cao, cùng với ZrO2.
+
+Terbi cũng được sử dụng trong các hợp kim và trong sản xuất các thiết bị điện tử. Là một thành phần của Terfenol-D, terbi được sử dụng trong các thiết bị truyền động, trong các hệ thống định vị thủy âm và cảm biến của hải quân, trong thiết bị SoundBug (ứng dụng thương mại đầu tiên của nó) cũng như trong các thiết bị cơ-từ khác. Terfenol-D là hợp kim giãn nở hay co ngót trong từ trường. Nó có độ từ giảo cao nhất trong số tất cả các hợp kim đã biết.
+
+Giống như các nguyên tố trong nhóm Lanthan khác, các hợp chất của terbi có độc tính từ nhẹ tới vừa phải, mặc dù mức độ độc của chúng vẫn chưa được kiểm tra chi tiết. Terbi không có vai trò sinh học nào đã biết.

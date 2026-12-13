@@ -1,0 +1,47 @@
+Ở đây, ta sẽ xem xét kỹ hơn về QoS (Chất lượng dịch vụ) của một dịch vụ trong mạng. Mọi dịch vụ đều có những yêu cầu đặc trưng cho tuyến truyền dẫn mang thông tin dịch vụ. Một vài dịch vụ thì có những yêu cầu chặt chẽ hơn các loại khác. Một mạng tiêu biểu sẽ mang nhiều dịch vụ và nhiều yêu cầu dịch vụ từ nhiều người sử dụng cùng một lúc. Mỗi một dịch vụ sẽ có những yêu cầu riêng.Vì tài nguyên mạng là có giới hạn nên ta cần cấp vừa đủ tài nguyên cho mỗi yêu cầu, không quá nhiều mà cũng không quá ít. Việc cấp tài nguyên như vậy có thể làm cho các định nghĩa về QoS trở nên phức tạp nhưng làm như vậy thì chúng ta sẽ có một hệ thống khá đa dạng. Nói cách khác, việc phân nhiều QoS sẽ đem lại một mạng rất đa dạng bởi vì nhiều tiêu chuẩn QoS sẽ được thêm vào lưu lượng mạng hiện tại.
+
+UMTS giới thiệu một khái niệm đơn giản về QoS bao gồm bốn loại lưu lượng và một số các thuộc tính QoS để định nghĩa các đặc tính lưu lượng của các loại lưu lượng. Mỗi kiểu lưu lượng cần đảm bảo một mức QoS nhất định tùy theo ứng dụng của dịch vụ.
+
+Có bốn loại lưu lượng là: QoS hội thoại, QoS luồng, QoS tương tác, QoS nền. Yếu tố phân biệt chủ yếu của các dịch vụ này là độ nhạy cảm trễ của lưu lượng. Chẳng hạn loại hội thoại rất nhạy cảm với trễ, trong khi đó loại cơ bản ít nhạy cảm với trễ nhất.
+
+QoS hội thoại: Hiện nay, hệ thống nổi tiếng nhất của loại lưu lượng hội thoại là đàm thoại qua điện thoại, nhưng Internet và đa phương tiện sẽ giới thiệu nhiều dịch vụ hơn yêu cầu loại lưu lượng này. Ví dụ như là dịch vụ Voice over IP (VoIP) và dịch vụ hội nghị truyền hình. Hội thoại thời gian thực luôn được thực hiện giữa những người dùng đầu cuối đồng cấp (hay nhóm). Đây là loại duy nhất trong bốn loại mà đặc tính lưu lượng yêu cầu được xác định một cách nghiêm ngặt bởi sự cảm nhận của con người. Trong loại lưu lượng này, lưu lượng được đặc trưng hầu hết bởi một giá trị trễ lan truyền nhỏ vì nếu không đảm bảo trễ đủ nhỏ sẽ dẫn đến không đảm bảo chất lượng.
+
+QoS luồng: Khi một người dùng đầu cuối tìm kiếm hay lắng nghe âm thanh, video thời gian thực thì loại lưu lượng luồng sẽ được áp dụng. Trong loại lưu lượng này thì sự biến thiên độ trễ của một luồng dữ liệu từ đầu cuối đến đầu cuối sẽ được giới hạn để giữ sự biến thiên ở một mức có thể quản lý được. Thông thường, đầu cuối tiếp nhận của luồng dịch vụ có sự cân chỉnh thời gian và sự cân chỉnh thời gian này được quan tâm bởi một ứng dụng của người sử dụng đầu cuối. Do đó, giới hạn của sự biến thiên được thiết lập bởi ứng dụng của người sử dụng đầu cuối. Vì dịch vụ truyền thông là một chiều, trễ lâu hơn và sự biến thiên độ trễ là lớn hơn nên được chấp nhận hơn so với loại lưu lượng hội thoại.
+
+QoS tương tác: Loại lưu lượng tương tác mô tả hệ thống truyền thông dữ liệu cổ điển, được đặc trưng bởi các yêu cầu / phản hồi của người sử dụng đầu cuối. Tại nơi nhận bản tin có một thực thể mong đợi bản tin (phản hồi) trong khoảng thời gian nhất định. Thời gian trễ hành trình là một trong những thuộc tính khóa. Một đặc trưng khác là nội dung của gói nên được truyền một cách rõ ràng (trong suốt) với một tỷ lệ bit lỗi thấp.
+
+QoS nền: Loại lưu lượng nền là một hệ thống truyền thông dữ liệu khác, ít nhiều không nhạy cảm với trễ nên không đòi hỏi phải phản hồi tức thì. Trễ có thể vài giây, vài chục giây hay thậm chí có thể lên đến vài phút. Lưu lượng nền là một trong số các hệ thống thông tin số liệu cổ điển được đặc trưng bởi yếu tố nơi nhận không mong đợi số liệu trong khoảng thời gian nhất định. Một đặc trưng khác là nội dung của gói không nhất thiết phải được truyền trong suốt.
+
+Loại lưu lượng: Thông số này là một trong những giá trị như: Hội thoại, luồng, tương tác hay nền. Bằng việc phân tích thuộc tính này, UMTS tạo ra giả thiết về nguồn lưu lượng và tối ưu việc truyền dẫn cho dạng lưu lượng đó.
+
+Tốc độ bit tối đa (Kb/s): Tốc độ bit tối đa là giới hạn cao hơn mà một người sử dụng hay một ứng dụng có thể cung cấp. Tất cả các thuộc tính dịch vụ mạng UMTS có thể đáp ứng cho lưu lượng lên tới tốc độ bit tối đa, dựa vào điều kiện mạng. Mục đích của thuộc tính này là để giới hạn tốc độ bit truyền tới các ứng dụng hay các mạng bên ngoài và cho phép tốc độ bit mà người dùng cần tối đa để định nghĩa cho các ứng dụng có thể hoạt động ở các tốc độ khác nhau.
+
+Tốc độ bit đảm bảo (Kb/s): Các thuộc tính dịch vụ mạng UMTS (ví dụ: độ trễ và độ tin cậy) cam đoan cho lưu lượng lên tới tốc độ bit đảm bảo. Đối với các loại lưu lượng có độ ưu tiên cao như thoại, video streaming thì cần phải có tốc độ bit ổn định để không làm ảnh hưởng tới chất lượng của dịch vụ.
+
+Kích cỡ SDU tối đa (octets): Thuộc tính này xác định kích cỡ tối đa của SDU mà các mạng phải đáp ứng để thỏa QoS. Kích cỡ SDU tối đa được dùng để điều khiển nạp và lập chính sách truyền tối ưu.
+
+Thông tin định dạng SDU (bits): Với thuộc tính này có khả năng xác định một danh sách các kích cỡ đúng của tất cả các SDU. Lý do làm như vậy là vì mạng truy nhập vô tuyến cần thông tin kích cỡ của SDU để hoạt động trong suốt trong giao thức điều khiển đường link vô tuyến. Nếu ứng dụng có thể định rõ được kích cỡ của SDU thì mạng sẽ ít hao tốn hơn.
+
+Tỷ lệ lỗi SDU: Thuộc tính này cho thấy một phần nhỏ của các SDU bị mất hoặc bị phát hiện là không chính xác. Tỷ lệ lỗi SDU chỉ định nghĩa cho các lưu lượng thích hợp.
+
+Tỷ lệ lỗi bit dư thừa: Thuộc tính này cho thấy tỷ lệ lỗi bit không được phát hiện của các SDU được chuyển giao. Nếu không phát hiện lỗi thì tỷ lệ lỗi bit dư thừa cho thấy tỷ lệ lỗi bit trong các SDU được chuyển giao. Thuộc tính này được sử dụng để cấu hình các giao thức giao diện vô tuyến, các thuật toán và mã hóa phát hiện lỗi.
+
+Trễ lan truyền (ms): Thuộc tính này cho thấy độ trễ tối đa cho sự phân phối 95% độ trễ cho tất cả các SDU được chuyển giao trong suốt thời gian sống của một dịch vụ. Thuộc tính này liên quan tới độ trễ cho phép bởi ứng dụng. Tùy vào từng ứng dụng mà có quy định khác nhau về trễ lan truyền.
+
+Độ ưu tiên xử lý lưu lượng: Thuộc tính này xác định tầm quan trọng tương đối của việc xử lý các SDU dựa trên mạng UMTS. Trong loại lưu lượng tương tác, đó là một định nghĩa để phân biệt giữa các chất lượng mạng. Nó được điều khiển bằng việc sử dụng thuộc tính độ ưu tiên xử lý lưu lượng, cho phép UMTS lịch trình lưu lượng phù hợp.
+
+Độ ưu tiên cấp phát/duy trì: Thuộc tính này xác định tầm quan trọng tương đối, được so sánh với các mạng UMTS khác. Thuộc tính này được sử dụng để phân biệt giữa các mạng khi thực hiện sự cấp phát và duy trì của một mạng.
+
+Chỉ thị báo hiệu (Y/N): Thuộc tính này cho thấy bản chất báo hiệu của các SDU gửi, được thêm vào các thuộc tính QoS khác và không viết chồng lên chúng. Chỉ thị báo hiệu chỉ được định nghĩa cho loại lưu lượng tương tác.
+
+Hình trên cho thấy cách thức mà mạng sử dụng các tham số và sự kết hợp của chúng. Bởi vì mạng UMTS bao gồm nhiều phần khác nhau, mỗi phần có các đặc trưng riêng nên cần phải có nhiều mạng khác nhau bao phủ hết các phần của hệ thống này. Các mạng chỉ bao phủ một phần đã biết của hệ thống. Các giới hạn tối đa của một mạng được quản lý bởi mạng lõi.Vì giao tiếp vô tuyến thường bị tình trạng thắt cổ chai nên thực tế, việc cấp phát mạng được xác định bằng bộ điều khiển mạng vô tuyến (RNC) dựa trên giao tiếp vô tuyến đã có của tải và nhiễu.
+
+Các mục sau đây sẽ giới thiệu các cơ chế này và những nguyên lý cơ bản của chúng ở một mức độ chung.
+
+Guaranteed: Đây là một dịch vụ tích hợp mô phỏng một mạch kênh riêng ảo. Nó cung cấp giới hạn ổn định về độ trễ kết nối từ đầu cuối tới đầu cuối dựa trên các tham số lưu lượng.
+
+Chuyển tiếp nhanh: Loại này giảm thiểu độ trễ và jitter nên cung cấp một mức độ cao của QoS. Các lưu lượng không phù hợp với loại này thì đơn giản chúng được loại bỏ đi. Chuyển tiếp nhanh được thực hiện với một DiffServ codepoint đơn.
+
+MPLS có nhiều đặc điểm chung với DiffServ. Ví dụ MPLS biểu thị lưu lượng trong mạng ở các điểm vào/ra. Phạm vi cung cấp của MPLS khác so với DiffServ: Mục đích của DiffServ là để phân loại lưu lượng trên toàn mạng, trong khi mục đích của MPLS là để phân loại lưu lượng trên router tiếp theo.
+
+MPLS không bị điều khiển bởi một ứng dụng nào (ví dụ: MPLS không có giao diện lập trình ứng dụng) và không có một thành phần người sử dụng đầu cuối hay một host nào. MPLS chỉ nằm ở các server.

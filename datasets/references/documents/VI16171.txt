@@ -1,0 +1,35 @@
+Theo nghĩa hẹp hơn, một khu sinh học chỉ gồm hệ sinh vật, nghĩa là chỉ tính đến thành phần sinh vật (mà không có thành phần vật lí), nghĩa là một tập hợp quần xã giống nhau trên các lục địa, từ đó mọi khu sinh học trên hành tinh chúng ta họp thành sinh quyển (biosphere). Theo nghĩa đó, khu sinh học là tập hợp các quần xã gồm những cộng đồng sinh học riêng biệt đã hình thành để đáp ứng với khí hậu chung.
+
+Trong khi một quần xã có thể bao phủ các khu vực rộng lớn, microbiome là hỗn hợp các sinh vật cùng tồn tại trong một không gian xác định ở quy mô nhỏ hơn nhiều. Ví dụ, hệ vi sinh vật ở người là tập hợp vi khuẩn, vi rút và các vi sinh vật khác có trong hoặc trên cơ thể người. Biota là tổng số các sinh vật của một khu vực địa lý hoặc một khoảng thời gian, từ quy mô địa lý địa phương và quy mô thời gian tức thời cho đến quy mô toàn bộ hành tinh và toàn thời gian. Các biota của Trái Đất tạo nên sinh quyển.
+
+Thuật ngữ này được đề xuất vào năm 1916 bởi Clements, ban đầu là một từ đồng nghĩa với cộng đồng sinh học của Möbius (1877). Sau đó, nó đã đạt được định nghĩa hiện tại, dựa trên các khái niệm trước đây về nhận thức, hình thành và thực vật (được sử dụng để đối lập với hệ thực vật), với sự bao gồm của yếu tố động vật và loại trừ yếu tố phân loại của thành phần loài. Năm 1935, Tansley đã thêm các khía cạnh khí hậu và đất vào ý tưởng, gọi đó là hệ sinh thái. Các dự án của Chương trình sinh học quốc tế (1964174) đã phổ biến khái niệm về quần xã.
+
+Để phân chia thế giới thành một vài khu vực sinh thái là một nỗ lực khó khăn, đáng chú ý là do các biến thể quy mô nhỏ tồn tại ở mọi nơi trên Trái Đất và do sự thay đổi dần dần từ một quần xã này sang quần xã khác. Do đó, ranh giới của chúng phải được vẽ tùy ý và đặc tính của chúng được thực hiện theo các điều kiện trung bình chiếm ưu thế trong chúng.
+
+Một nghiên cứu năm 1978 trên đồng cỏ Bắc Mỹ tìm thấy mối tương quan logistic tích cực giữa sự thoát hơi nước tính bằng mm/năm và sản lượng chính trên mặt đất tính bằng g/m²/năm. Kết quả chung từ nghiên cứu là lượng mưa và sử dụng nước dẫn đến sản xuất sơ cấp trên mặt đất, trong khi chiếu xạ mặt trời và nhiệt độ dẫn đến sản xuất chính dưới mặt đất, và nhiệt độ và nước dẫn đến thói quen tăng trưởng mùa mát và ấm. Những phát hiện này giúp giải thích các danh mục được sử dụng trong sơ đồ phân loại sinh học của Holdridge (xem bên dưới), sau đó được Whittaker đơn giản hóa. Tuy nhiên, số lượng các sơ đồ phân loại và sự đa dạng của các yếu tố quyết định được sử dụng trong các sơ đồ đó, tuy nhiên, nên được coi là các chỉ số mạnh cho thấy các quần xã không phù hợp hoàn hảo với các sơ đồ phân loại được tạo ra.
+
+Whittaker phân loại quần xã sinh vật bằng hai yếu tố phi sinh học: lượng mưa và nhiệt độ. Sơ đồ của anh ta có thể được coi là một sự đơn giản hóa của Holdridge; dễ truy cập hơn, nhưng thiếu tính đặc hiệu lớn hơn của Holdridge.
+
+Whittaker dựa trên cách tiếp cận của mình dựa trên các xác nhận lý thuyết và lấy mẫu theo kinh nghiệm. Ông đã ở một vị trí duy nhất để đưa ra một khẳng định toàn diện như vậy bởi vì trước đây ông đã biên soạn một đánh giá về phân loại quần xã.
+
+Sinh lý học: các đặc điểm rõ ràng, các đặc điểm bên ngoài hoặc sự xuất hiện của các cộng đồng hoặc loài sinh thái.
+
+Biome: một nhóm các hệ sinh thái trên cạn trên một lục địa nhất định có cấu trúc thực vật, sinh lý học, các đặc điểm của môi trường và đặc điểm của các cộng đồng động vật của chúng.
+
+Kiểu sinh học: nhóm các quần xã hội tụ hoặc hình thành của các lục địa khác nhau, được xác định bằng sinh lý học.
+
+Sự khác biệt của Whittaker giữa biome và sự hình thành có thể được đơn giản hóa: sự hình thành chỉ được sử dụng khi áp dụng cho cộng đồng thực vật, trong khi biome được sử dụng khi liên quan đến cả thực vật và động vật. Quy ước của Whittaker về kiểu sinh học hoặc kiểu hình thành đơn giản là một phương pháp rộng hơn để phân loại các cộng đồng tương tự.
+
+Những thay đổi về độ phức tạp sinh lý thay đổi theo mức độ thuận lợi của môi trường (giảm cấu trúc cộng đồng và giảm sự khác biệt về chu kỳ khi môi trường trở nên kém thuận lợi hơn).
+
+Xu hướng đa dạng về cấu trúc theo xu hướng đa dạng loài; sự đa dạng loài alpha và beta giảm từ môi trường thuận lợi đến môi trường khắc nghiệt.
+
+Mỗi dạng tăng trưởng (ví dụ như cỏ, cây bụi, v.v.) có vị trí đặc trưng có tầm quan trọng tối đa dọc theo đường ecoc.
+
+Các hình thức tăng trưởng tương tự có thể chiếm ưu thế trong các môi trường tương tự ở các khu vực khác nhau trên thế giới.
+
+Whittaker đã tổng hợp các tác động của độ dốc (3) và (4) để có được độ dốc nhiệt độ tổng thể và kết hợp điều này với độ dốc (2), độ ẩm độ ẩm, để biểu thị các kết luận trên trong sơ đồ phân loại Whittaker. Biểu đồ biểu đồ lượng mưa trung bình hàng năm (trục x) so với nhiệt độ trung bình hàng năm (trục y) để phân loại các loại quần xã.
+
+Sơ đồ phân loại cùng tên với Heinrich Walter xem xét tính thời vụ của nhiệt độ và lượng mưa. Hệ thống, cũng đánh giá lượng mưa và nhiệt độ, tìm thấy chín loại quần xã chính, với các đặc điểm khí hậu và kiểu thảm thực vật quan trọng. Ranh giới của mỗi quần xã tương quan với các điều kiện độ ẩm và căng thẳng lạnh là yếu tố quyết định mạnh mẽ của hình thức thực vật, và do đó thảm thực vật xác định vùng. Các điều kiện khắc nghiệt, chẳng hạn như lũ lụt trong một đầm lầy, có thể tạo ra các loại cộng đồng khác nhau trong cùng một quần xã.
+
+Robert G. Bailey gần như đã phát triển một hệ thống phân loại địa lý sinh thái cho Hoa Kỳ trong một bản đồ được xuất bản năm 1976. Sau đó, ông đã mở rộng hệ thống để bao gồm phần còn lại của Bắc Mỹ vào năm 1981 và thế giới vào năm 1989. Hệ thống Bailey, dựa trên khí hậu, được chia thành bảy miền (cực, ôn đới, khô, ẩm và nhiệt đới), với các phân chia tiếp theo dựa trên các đặc điểm khí hậu khác (cận nhiệt đới, ôn đới ấm áp, ôn đới nóng và cận nhiệt đới; lục địa, đất thấp và núi).

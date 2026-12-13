@@ -42,6 +42,10 @@ def submit(uid: UserId, text: Annotated[str | None, Form()] = None,
     catalog = index["reference_catalog"]
     if not catalog:
         raise HTTPException(409, "Kho văn bản tham chiếu hiện đang trống.")
+    if "passage_index" in index:
+        from plagiarism_checker.services.check_service import run_indexed_check
+        return run_indexed_check(content, index["passage_index"], uid,
+                                 "upload" if file else "paste", file.filename if file else None)
     return run_plagiarism_check(
         content, index["lexical_matcher"], index["semantic_matcher"], catalog,
         source_type="upload" if file else "paste", file_name=file.filename if file else None,

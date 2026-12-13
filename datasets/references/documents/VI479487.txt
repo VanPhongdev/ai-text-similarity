@@ -1,0 +1,45 @@
+iPad là máy tính bảng do Apple Inc phát triển. Được công bố vào ngày 27 tháng 1 năm 2010, thiết bị này tạo ra một phân loại mới giữa điện thoại thông minh và máy tính xách tay.
+
+Tương tự về tính năng so với thiết bị nhỏ và yếu hơn là iPhone hoặc iPod touch, iPad cũng hoạt động trên cùng hệ điều hành iPhone OS đã được sửa đổi với giao diện được thiết kế lại để phù hợp với màn hình lớn. iPad có màn hình chạm đa điểm sử dụng đèn led chiếu sáng 9.7 inch, bộ nhớ từ 16 tới 64 GB, đèn flash, BlueTooth 2.1 và kết nối 30 chân để đồng bộ với iTunes cũng như các thiết bị ngoại vi kết nối bằng dây khác. Hai mẫu được công bố gồm mẫu sử dụng Wifi 802.11n và một mẫu sử dụng Wi-Fi 802.11n Wi-Fi và 3G, và GPS. Cả hai mẫu đều có 3 tùy chọn về dung lượng lưu trữ.
+
+Là thiết bị đầu tiên của Apple để khai thác dịch vụ iBookstore cũng như ứng dụng đọc sách đi kèm iBooks, iPad được so sánh với Kindle của Amazon và Nook của Barnes & Noble.
+
+Máy tính bảng đầu tiên của Apple là MessagePad 100 dựa trên nền Newton, được giới thiệu vào năm 1993 và đã dẫn tới việc xây dựng bộ xử lý ARM6 cùng với Acorn Computers. Apple cũng phát triển sản phẩm mẫu về máy bảng dựa trên PowerBook Duo có tên là PenLite nhưng không thương mại hóa sản phẩm này vì sợ ảnh hưởng tới doanh số MessagePad. Sau đó, Apple cũng tung ra nhiều PDA dựa trên nền Newton và thiết bị PDA cuối cùng MessagePad 2100 đã ngừng sản xuất vào năm 1998.
+
+Apple tái gia nhập thị trường tính toán di động năm 2007 với sản phẩm iPhone. Tuy nhỏ hơn iPad nhưng iPhone có thêm camera và điện thoại di động. iPhone cũng tiên phong trong giao diện chạm đa điểm của hệ điều hành iPhone OS. Tới cuối năm 2009, người ta đã đồn đại về sự xuất hiện của iPad trong đó iSlate và iTablet là các tên được dự đoán. iPad được công bố vào ngày 27 tháng 1 năm 2010 tại một hội nghị của Apple tổ chức tại Trung tâm nghệ thuật Yerba Buena ở San Francisco.
+
+Ba ngày sau đó, tại lễ trao giảo Grammy lần thứ 52, Stephen Colbert sử dụng iPad khi công bố tên đề cử.
+
+iPad được lắp ráp bởi cùng nhà sản xuất iPod và iPhone là Foxconn tại nhà máy lớn nhất của Foxconn tại Shenzhen Trung quốc.
+
+Các phụ kiện cho iPad được Apple chính thức thiết kế bao gồm Smart Cover, Smart Case, công cụ để kết nối máy ảnh, dock cho iPad, bàn phím không dây và tai nghe.
+
+Apple nhận đơn đặt hàng trước cho iPad từ khách hàng Mỹ vào ngày 12 tháng 3 năm 2010. iPad phiên bản wifi được bán tại cửa hàng ngày 3 tháng 4 còn phiên bản Wi-Fi + 3G sẽ được tung ra vào cuối tháng 4. Wi-Fi và Wi-Fi + 3G sẽ được bán tại Úc, Canada, Pháp, Đức, Ý, Nhật Bản, Tây Ban Nha, Thụy Sĩ và Anh vào cuối tháng 4. Dịch vụ 3G tại Mỹ sẽ do AT&T cung cấp với hai lựa chọn đều không sử dụng hợp đồng: lựa chọn thứ nhất là không giới hạn dung lượng và lựa chọn 250MB mỗi tháng với giá bằng một nửa. Tùy chọn này sẽ tự động được kích hoạt trên iPad và người mua có thể hủy bất kỳ lúc nào.
+
+iPad Mini (hay iPad mini) là một loại máy tính bảng được thiết kế, phát triển và phân phối bởi Apple Inc. Được công bố ngày 23 tháng 10 năm 2012, biết đến như là thế hệ thứ năm của chuỗi sản phẩm iPad, và là thiết bị đầu tiên xuất hiện với kích thước 7,9 inches, nhỏ hơn so với cỡ 9,7 inches tiền nhiệm. Sở hữu cấu hình tương tự iPad 2, kể cả độ phân giải màn hình.
+
+Là dòng iPad kế nhiệm cho dòng iPad trước đó. Điểm nổi bật nhất của iPad 2 là có camera sau 0.7MP, camera trước 0.3MP, bộ vi xử lý Apple A5. iPad này tương tự như iPad trước đó với bản 16GB, 32GB, 64GB.
+
+iPad không sử dụng quản lý quyền kỹ thuật số (DRM), nhưng hệ điều hành ngăn người dùng sao chép hoặc chuyển nội dung nhất định ra bên ngoài nền tảng của Apple mà không có sự cho phép, chẳng hạn như chương trình TV, phim và ứng dụng. Ngoài ra, mô hình phát triển của iPad yêu cầu bất kỳ ai tạo ứng dụng cho iPad đều phải ký kết thỏa thuận bảo mật và trả phí đăng ký nhà phát triển. Các nhà phê bình cho rằng quá trình phê duyệt ứng dụng tập trung và quyền kiểm soát nền tảng của Apple có thể kìm hãm sự đổi mới phần mềm. Điều đáng quan tâm đặc biệt đối với các nhà hoạt động về quyền kỹ thuật số là khả năng Apple vô hiệu hóa hoặc xóa ứng dụng từ xa trên bất kỳ iPad nào bất cứ lúc nào.
+
+Các nhà hoạt động về quyền kỹ thuật số, bao gồm Quỹ Phần mềm Tự do, Electronic Frontier Foundation, và kỹ sư máy tính kiêm nhà hoạt động Brewster Kahle, đã chỉ trích iPad vì các hạn chế về quyền kỹ thuật số của nó. Chính phủ Nga đã chuyển từ iPad sang các thiết bị Android vì lo ngại về bảo mật.
+
+Apple App Store, kho ứng dụng dành cho iPhone và iPad, áp dụng kiểm duyệt nội dung, điều này đã trở thành vấn đề đối với các nhà xuất bản sách và tạp chí muốn sử dụng nền tảng này. Tờ báo The Guardian đã mô tả vai trò của Apple tương tự như vai trò của nhà phân phối tạp chí WH Smith của Anh, vốn đã áp dụng các hạn chế nội dung trong nhiều năm.
+
+Phản ứng của giới truyền thông đối với iPad ban đầu là trái chiều. Giới truyền thông ghi nhận phản hồi tích cực từ người hâm mộ thiết bị, với hàng nghìn người xếp hàng vào ngày đầu tiên bán ra ở một số quốc gia.
+
+iPad đã nhanh chóng thành công và bán được với số lượng lớn sau khi ra mắt vào năm 2010. Các nhà phân tích đã lưu ý rằng trong khi việc ra mắt iPod và iPhone trước đó của Apple mất một thời gian mới thành công, thì iPad đã phổ biến về mặt thương mại ngay từ đầu và ít gặp phải cạnh tranh trên thị trường trong năm đầu tiên.
+
+CNET cũng chỉ trích iPad vì dường như thiếu đồng bộ hóa không dây mà các thiết bị di động khác như Zune của Microsoft đã có trong nhiều năm. Ứng dụng iTunes tích hợp cũng có thể tải xuống từ Internet.
+
+iPad có thị phần máy tính bảng toàn cầu tương đối ổn định. Nó đã giảm đáng kể trong quý 3 năm 2012 nhưng dần hồi phục, mặc dù không mạnh mẽ như trước. Tính đến quý 3 năm 2021, iPad có thị phần 34,6%.
+
+Mặc dù iPad chủ yếu được sử dụng bởi người tiêu dùng, nhưng nó cũng đã được người dùng doanh nghiệp sử dụng. Trong vòng 90 ngày sau khi phát hành, iPad đã thâm nhập được vào 50% các công ty Fortune 100. Một số công ty đang áp dụng iPad trong các văn phòng kinh doanh của họ bằng cách phân phối hoặc cho phép nhân viên sử dụng iPad. Các ví dụ sử dụng iPad tại nơi làm việc bao gồm luật sư trả lời khách hàng, chuyên gia y tế truy cập hồ sơ sức khỏe trong quá trình khám bệnh và người quản lý phê duyệt yêu cầu của nhân viên.
+
+Kể từ tháng 3 năm 2011, Cục Hàng không Liên bang Hoa Kỳ (FAA) đã phê duyệt iPad để sử dụng trong buồng lái để cắt giảm lượng giấy tiêu thụ ở một số hãng hàng không. Năm 2011, Alaska Airlines trở thành hãng hàng không đầu tiên thay thế sách hướng dẫn giấy của phi công bằng iPad, nặng 0,68 kg (1,5 lb) so với 11 kg (24 lb) của sách hướng dẫn bay in. Hãng hy vọng sẽ giảm bớt các chấn thương ở lưng và cơ. Hơn một chục hãng hàng không đã đi theo xu hướng này, bao gồm United, hãng đã phân phối 11.000 iPad cho buồng lái. Ngoài ra, nhiều hãng hàng không hiện nay cung cấp tạp chí trên chuyến bay của họ dưới dạng ứng dụng có thể tải xuống cho iPad.
+
+iPad có nhiều công dụng trong lớp học, và được đánh giá cao như một công cụ có giá trị cho việc học tập tại nhà và giáo dục từ xa. Ngay sau khi iPad được phát hành, người ta đã báo cáo rằng 81% các ứng dụng sách hàng đầu dành cho trẻ em. iPad cũng được gọi là một công cụ mang tính cách mạng giúp trẻ em mắc chứng tự kỷ học cách giao tiếp và hòa nhập xã hội dễ dàng hơn.
+
+Năm 2013, Gianna Chien (14 tuổi) đã trình bày với hơn 8.000 bác sĩ tại cuộc họp của Hiệp hội Nhịp tim rằng Apple iPad 2 trong một số trường hợp có thể gây nhiễu cho các thiết bị tim cứu sinh (máy tạo nhịp) do nam châm bên trong. Hướng dẫn sử dụng iPad khuyên người dùng máy tạo nhịp nên giữ iPad cách máy tạo nhịp ít nhất 6 inch (15 cm). Một nghiên cứu vào năm 2014 cho thấy iPad 2 có thể gây nhiễu điện từ (EMI) cho máy khử rung tim có thể cấy ghép được.
+
+Tại Hoa Kỳ, người hâm mộ tham dự Super Bowl XLV, Super Bowl đầu tiên được tổ chức kể từ khi iPad được phát hành, có thể sử dụng ứng dụng National Football League (NFL) chính thức để điều hướng Sân vận động Cowboys. Năm 2011, Tampa Bay Buccaneers trở thành câu lạc bộ NFL đầu tiên ngừng sử dụng bản in của sổ tay chơi và thay vào đó phân phối cho tất cả người chơi sổ tay và video của họ ở định dạng điện tử thông qua iPad 2.

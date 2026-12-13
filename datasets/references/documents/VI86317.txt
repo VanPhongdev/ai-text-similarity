@@ -1,0 +1,25 @@
+Cơ học thiên thể là một nhánh của thiên văn học giải quyết các vấn đề chuyển động và hiệu ứng hấp dẫn của các thiên thể. Lĩnh vực này vận dụng các nguyên lý của vật lý học, cơ học cổ điển vào nghiên cứu các thiên thể như các sao và các hành tinh.
+
+Mặc dù cơ học thiên thể hiện đại đã bắt đầu cách đây 400 năm từ thời Isaac Newton, nhưng các nghiên cứu gần đây chỉ ra rằng các vấn đề về vị trí các hành tinh được biết từ 3000 năm trước.
+
+Những triết gia Hy Lạp cổ đã phỏng đoán rộng rãi về chuyển động của các thiên thể, và đưa ra nhiều cơ chế hình học để mô tả chuyển động của các hành tinh. Những mô hình của họ sử dụng tổ hợp các chuyển động tròn đều và lấy Trái Đất làm trung tâm. Một nhà triết học cổ đại đã nghiên những nguyên nhân vật lý làm nên những chuyển động tròn đó. Một nhân vật lỗi lạc trong các nhà thiên văn Hy Lạp cổ đại là Aristarchus of Samos (310 TCN - khoảng 230 TCN), đã đề nghị một mô hình nhật tâm để giải thích vũ trụ và cố gắng đo khoảng cách từ Mặt trời đến Trái Đất.
+
+Claudius Ptolemy là nhà thiên văn và chiêm tinh gia thời cổ đại trong thời kì ban đầu của Đế chế La Mã đã viết một số cuốn sách về thiên văn học. Trong đó có cuốn Almagest đóng vai trò là cuốn sách quan trọng nhất trong các phỏng đoán về thiên văn học trong 1400 năm. Ptolemy đã chọn lọc ra những quy luật tốt nhất về thiên văn học của những nhà thiên văn Hy Lạp đi trước ông, đặc biệt là Hipparchus, ông dường như tổng hợp chúng gián tiếp hay trực tiếp với những thông tin và tham số từ người Babylon. Mặc dù Ptolemy chủ yếu dựa trên các công trình của Hipparchus, ông đưa ra ít nhất là một ý tưởng, the equant, có lẽ là của riêng ông, đã làm tăng độ chính xác của các phỏng đoán về vị trí của các hành tinh. Mặc dù mô hình của ông là cực kì chính xác, nó chỉ dựa trên các phép dựng hình trong hình học chứ không sử dụng các nguyên do vật lý; Ptolemy đã không sử dụng cơ học thiên thể.
+
+Johannes Kepler là người đầu tiên đã tổng hợp thiên văn sử dụng hình học phỏng đoán, mà đã đóng vai trò chủ đạo từ thời Ptolemy đến Copernicus, với những khái niệm vật lý để viết lên cuốn sách Thiên văn mới, dựa trên nguyên nhân, hay là Vật lý thiên thể.... Các công trình của ông đã dẫn tới các quy luật hiện đại của quỹ đạo các hành tinh, mà ông đã phát triển lên sử dụng các định luật vật lý các quan sát về các hành tinh của Tycho Brahe. Mô hình của Kepler đã cải tiến đáng kể độ chính xác của các phỏng đoán về sự di chuyển của các hành tinh, nhiều năm trước khi Isaac Newton bắt đầu phát triển định luật hấp dẫn (do trọng lực) của ông.
+
+Xem thêm các luật của Kepler về chuyển động của các hành tinh và bài toán Kepler để biết thêm chi tiết về các luật của ông và cách sử dụng các luật đó để tính toán các chuyển động của các hành tinh.
+
+Isaac Newton được cho là người đã giới thiệu ý tưởng rằng chuyển động của các thiên thể, như là các hành tinh, Mặt Trời, và Mặt Trăng, và chuyển động của các vật thể trên mặt đất, như là các viên đạn đại bác và các quả táo rơi xuống đất, có thể được mô tả bởi cùng một tập hợp các định luật vật lý. Với nghĩa này ông đã thống nhất chuyển động của thiên thể với chuyển động của các vật rắn trên mặt đất. Sử dụng luật hấp dẫn của Newton, chứng minh định luật của Kepler cho trường hợp quỹ đạo tròn là đơn giản. Các chuyển động elliptic liên quan đến nhiều tính toán phức tạp hơn, mà Newton đã viết vào trong cuốn Principia của mình.
+
+Sau Newton, Lagrange cố gắng giải bài toán 3 vật thể, phân tích sự ổn định của quỹ đạo của các hành tinh, và khám phá ra sự tồn tại của những điểm Lagrange. Lagrange cũng công thức hóa lại những định luật của cơ học cổ điển, nhấn mạnh hơn về mặt năng lượng hơn lực và phát triển một phương pháp sử dụng một tọa độ cực để miêu tả bất kì một quỹ đạo nào, kể cả những quỹ đạo parabolic và hyperbolic. Điều này rất hữu ích trong việc tính toán chuyển động của các hành tinh và các sao chổi. Gần đây, nó trở nên hữu ích khi tính toán đường bay của các tàu vũ trụ.
+
+Sau khi Einstein giải thích được sự đi lùi khác thường của điểm gần mặt trời của Sao Thủy, các nhà thiên văn nhận ra rằng cơ học Newton không đưa ra được độ chính xác cao nhất. Ngày nay, chúng ta thấy các pulsar đôi có quỹ đạo muốn giải thích được không những cần đến Thuyết tương đối rộng mà sự tiến hóa của chúng còn chứng tỏ sự tồn tại của bức xạ trọng lực, một khám phá dẫn đến giải Nobel.
+
+Phát biểu: Các hành tinh chuyển động quanh Mặt trời theo các quỹ đạo hình elip với Mặt trời là một tiêu điểm.
+
+Phát biểu: Đường nối một hành tinh với Mặt trời vạch trong quỹ đạo những diện tích bằng nhau trong những khoảng thời gian bằng nhau.
+
+Phát biểu: Bình phương chu kỳ quỹ đạo của một hành tinh tỷ lệ với lập phương bán trục lớn của quỹ đạo elip của hành tinh đó.
+
+Sau khi Newton tìm ra định luật vạn vật hấp dẫn, ông đã chứng minh được 3 định luật Kepler là hệ quả của nó.

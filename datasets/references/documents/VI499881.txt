@@ -1,0 +1,39 @@
+Người ta đã biết phương pháp điều tần từ lâu, nhưng ít chú ý, vì cho rằng không có ưu điểm gì nổi bật so với điều biên. Khoảng năm 1940 thì mới dùng rộng rãi kỹ thuật điều tần, vì phát hiện thấy ưu điểm chống can nhiễu của nó. Hiện nay kỹ thuật này được sử dụng rộng rãi trong phát thanh, hệ thống vô tuyến hai chiều (hữu tuyến), hệ thống ghi băng từ và hệ thống truyền dẫn video. Trong hệ thống vô tuyến, điều tần với băng thông đủ cung cấp một lợi thế trong việc triệt tạp âm tự nhiên. Ma-níp dịch tần (FM số) được sử dụng rộng rãi trong các modem dữ liệu và fax.
+
+Trong phương trình này, là tần số tức thời của bộ tạo dao động và là độ lệch tần số đặc trưng cho độ lệch cực đại so với fc trên một hướng, giả sử xm(t) có giới hạn trong khoảng (-1, +1).
+
+Mặc dù có vẻ như điều này giới hạn tần số sử dụng trong khoảng fc ± fΔ, nó bỏ qua sự khác biệt giữa tần số tức thời và phổ tần số. Phổ tần số của một tín hiệu FM thực tế có phần mở rộng ra đến vô cùng, chúng trở nên rất nhỏ khi vượt qua một điểm.
+
+ở đây biên độ của tín hiệu hình sin điều chế được biểu diễn bằng độ lệch đỉnh (xem độ lệch tần số).
+
+Sự phân bố hài hòa của sóng mang hình sin được điều chế bởi một tín hiệu dạng sin có thể được biểu diễn bằng các hàm Bessel - hàm này cung cấp một cơ sở hiểu biết toán học của điều chế tần số trong miền tần số.
+
+Với một sóng FM điều chế âm tần, nếu tần số điều chế được giữ cố định và chỉ số điều chế tăng lên, băng thông (không đáng kể) của tín hiệu FM sẽ tăng lên, nhưng khoảng cách giữa các thành phần phổ vẫn như cũ; một số thành phần phổ giảm trong khi thành phần khác tăng. Nếu độ lệch tần số được giữ không đổi và tần số điều chế tăng, thì khoảng cách giữa các thành phần phổ sẽ tăng.
+
+Điều chế tần số có thể được phân loại như băng hẹp nếu sự thay đổi trong tần số sóng mang giống như tần số tín hiệu, hoặc phân loại như băng rộng nếu sự thay đổi trong tần số sóng mang cao hơn nhiều (chỉ số điều chế >1) so với tần số tín hiệu. Ví dụ, FM băng hẹp được sử dụng cho các hệ thống vô tuyến hai chiều như Dịch vụ vô tuyến gia đình, ở đây sóng mang cho phép độ lệch chỉ là 2,5 kHz ở trên và dưới tần số trung tâm, mang các tín hiệu thoại không lớn hơn băng thông 3,5 kHz. FM băng rộng được sử dụng cho phát thanh FM, trong loại hình phát thanh này, tín hiệu âm nhạc và thoại được truyền với độ lệch tần số lên tới 75 kHz so với tần số trung tâm, mang âm thanh trên băng thông lên tới 20 kHz.
+
+Công suất tạp âm sẽ giảm khi công suất tín hiệu tăng, do đó SNR được cải thiện một cách đáng kể.
+
+Các tín hiệu FM có thể được tao ra bằng cách sử dụng điều chế tần số trực tiếp hoặc gián tiếp.
+
+Điều chế FM gián tiếp, tín hiệu bản tin được kết hợp để tạo ra một tín hiệu điều chế pha. Nó được sử dụng để đưa vào một bộ dao động thạch anh và ở đầu ra của bộ tạo dao động đi qua bộ nhân tần sẽ tạo ra được một tín hiệu FM.
+
+Hiện này có nhiều mạch tách sóng FM. Một phương pháp phổ biến để khôi phục tín hiệu bản tin là dùng một bộ tách sóng Foster-Seeley. Một vòng khóa pha có thể được sử dụng như một bộ giải điều chế FM.
+
+Tách sóng dốc giải điều chế một tín hiệu FM bằng cách sử dụng một mạch cộng hưởng, mạch này có tần số cộng hưởng của nó bù đắp một phần nhỏ với tần số sóng mang. Vì tần số tăng và giảm, mạch cộng hưởng tạo một biên độ thay đổi của phản ứng, chuyển đổi FM thành AM. Máy thu AM có thể tách một số tín hiệu FM bằng cách này, dù nó không phải là một phương pháp hiệu quả nhất cho giải điều chế phát thanh FM.
+
+FM cũng được sử dụng ở trung tần trong các hệ thống VCR tương tự, bao gồm cả VHS, để ghi lại cả độ chói (đen và trắng) của tín hiệu video. Thông thường, các thành phần chrome được ghi lại như một tín hiệu AM thông thường, bằng cách sử dụng tín hiệu FM tần số cao hơn như thiên áp. FM là phương pháp chỉ khả thi cho việc ghi lại thành phần độ chói (đen và trắng) của video vào băng từ và truy xuất video từ băng từ mà không bị méo cực, như các tín hiệu video có các thành phần dải tần rất lớn - từ vài Hz tới vài MHz, quá rộng cho các bộ cân bằng làm việc do tạp âm dưới −60 dB. FM cũng giữ băng ở mức bão hòa, và do đó đóng vai trò như một hình thức giảm tạp âm, và một bộ giới hạn đơn giản có thể ẩn các biến trong phát lại đầu ra, và tác dụng của bắt FM loại bỏ sự sao chuyển và pre-echo. Một tone hoa tiêu liên tục nếu thêm vào tín hiệu – như được thực hiện trên V2000 và rất nhiều định dạng băng cao khác – có thể điều khiển được jitter cơ khí và hỗ trợ hiệu chỉnh gốc thời gian.
+
+FM cũng được sử dụng trong các tần số âm thanh để tổng hợp âm thanh. Kỹ thuật này còn gọi là tổng hợp FM, đã được phổ biến rộng rãi bởi các bộ tổng hợp số đời đầu và trở thành một đặc tính tiêu chuẩn cho nhiều thế hệ card âm thanh của máy tính cá nhân.
+
+Edwin Howard Armstrong (1890–1954) là kỹ sư điện Mỹ đã phát minh ra vô tuyến điều chế tần số băng rộng.
+
+Máy thu FM sử dụng một bộ tách sóng đặc biệt cho các tín hiệu FM và đưa ra một hiện tượng gọi là hiệu ứng bắt, bộ cộng hưởng có thể thu tốt hai đài đang được phát song trên cùng một tần số. Tuy nhiên, trôi tần hay thiếu độ chọn lọc có thể làm một đài hoặc tín hiệu bị vượt quá bởi đài hoặc tín hiệu khác trên một kênh lân cận. Trôi tần thường xảy ra trên các máy bay rất cũ và không đắt tiền, trong khi độ chọn lọc không thích hợp có thể làm ảnh hưởng tới bất kỳ bộ cộng hưởng nào.
+
+Một bộ khuếch đại chuyển mạch tần số vô tuyến hiệu suất cao cũng có thể được sử dụng để phát các tín hiệu FM (và các tín hiệu biên độ không đổi khác). Đối với cường độ tín hiệu nhất định (đo tại anten máy thu), các bộ khuếch đại chuyển mạch sử dụng nguồn công suất thấp và có giá thành thấp hơn so với bộ khuếch đại tuyến tính. Điều này mang lại cho FM một lợi thế khác so với các biểu đồ điều chế khác sử dụng các bộ khuếch đại tuyến tính như AM và QAM.
+
+FM thường được sử dụng ở các tần số vô tuyến VHF cho phát thanh quảng bá chất lượng cao (xem quảng bá FM). Âm thanh TV thường cũng được phát sóng bằng FM. Một băng tần hẹp được sử dụng cho thông tin thoại trong thương mại và vô tuyến nghiệp dư. Trong các dịch vụ quảng bá, âm thanh trung thực là quan trọng, FM băng rộng thường được sử dụng trong các dịch vụ này. Trong vô tuyến hai chiều, FM băng hẹp (NBFM) được sử dụng để tiết kiệm băng thông cho các trạm vô tuyến di động mặt đất, di động hàng hải và nhiều dịch vụ vô tuyến khác.
+
+Ma-níp dịch tần là điều chế tần số sử dụng chỉ một số tần số rời rạc. Truyền dẫn mã Morse được thực hiện bằng cách này, như hầu hết các modem đường dây điện thoại đời đầu. Radioteletype cũng sử dụng FSK.
+
+Điều chế FM cũng được sử dụng trong các ứng dụng đo xa, radar, khảo sát địa chấn và mô hình động kinh EEG của trẻ sơ sinh.

@@ -1,0 +1,27 @@
+Năng lượng hoạt hóa của chất là năng lượng tối thiểu cần cung cấp cho các tiểu phân để chúng trở thành hoạt động (có khả năng phản ứng).
+
+Năng lượng hoạt hóa càng nhỏ thì càng có nhiều tiểu phân tử hoạt động nên tốc độ phản ứng càng lớn.
+
+Không chỉ vậy, năng lượng hoạt hóa có ảnh hưởng đến tốc độ phản ứng, kích thước, hình dạng, nhất là sự định hướng không gian của các tiểu phân khi va chạm của các tiểu phân hoạt động đóng vai trò quan trọng đối với tốc độ phản ứng.
+
+Trong hóa học và vật lý, Năng lượng Kích hoạt là năng lượng phải được cung cấp cho hệ thống hóa học hoặc hạt nhân với các chất phản ứng tiềm năng dẫn đến: phản ứng hóa học, phản ứng hạt nhân, hoặc các hiện tượng vật lý khác.
+
+Năng lượng kích hoạt (Ea) của một phản ứng được đo bằng joules (J) và hoặc kilojoules trên mỗi mol (kJ/mol) hoặc kilocalories mỗi mol (kcal/mol).
+
+Năng lượng kích hoạt có thể được coi là độ lớn của hàng rào tiềm năng (đôi khi được gọi là hàng rào năng lượng) tách biệt cực tiểu của bề mặt năng lượng tiềm năng liên quan đến trạng thái nhiệt động ban đầu và cuối cùng. Để phản ứng hóa học hoặc phân chia diễn ra ở tốc độ hợp lý, nhiệt độ của hệ thống phải đủ cao để tồn tại số lượng phân tử đáng kể có năng lượng tịnh tiến bằng hoặc lớn hơn năng lượng kích hoạt.
+
+Thuật ngữ Kích hoạt năng lượng được giới thiệu vào năm 1889 bởi nhà khoa học người Thụy Điển Svante Arrhenius.
+
+Các phương trình Arrhenius cung cấp cho các cơ sở định lượng về mối quan hệ giữa năng lượng kích hoạt và tốc độ mà một phản ứng tiến hành. Từ phương trình, năng lượng kích hoạt có thể được tìm thấy thông qua mối quan hệ.
+
+Trong đó A là yếu tố theo cấp số nhân của phản ứng, R là hằng số khí phổ, T là nhiệt độ tuyệt đối (thường tính bằng kelvins) và k là hệ số tốc độ phản ứng. Ngay cả khi không biết A, Ea có thể được đánh giá từ sự thay đổi của các hệ số tốc độ phản ứng như là một hàm của nhiệt độ (trong phạm vi hiệu lực của phương trình Arrhenius).
+
+Ở cấp độ nâng cao hơn, thuật ngữ năng lượng kích hoạt Arrhenius ròng từ phương trình Arrhenius được coi là một tham số xác định thực nghiệm cho thấy độ nhạy của tốc độ phản ứng với nhiệt độ. Có hai sự phản đối để liên kết năng lượng kích hoạt này với hàng rào ngưỡng cho một phản ứng cơ bản. Đầu tiên, thường không rõ liệu phản ứng có tiến hành trong một bước hay không; các rào cản ngưỡng được tính trung bình trên tất cả các bước cơ bản có ít giá trị lý thuyết. Thứ hai, ngay cả khi phản ứng đang được nghiên cứu là cơ bản, một phổ các va chạm riêng lẻ góp phần vào các hằng số tốc độ thu được từ các thí nghiệm khối lượng lớn (bóng đèn) liên quan đến hàng tỷ phân tử, với nhiều hình dạng và góc va chạm của chất phản ứng khác nhau.
+
+Mối quan hệ giữa năng lượng kích hoạt (Ea) và enthanpy của sự hình thành (H) có và không có chất xúc tác, âm mưu chống lại tọa độ phản ứng. Vị trí năng lượng cao nhất (vị trí cực đại) đại diện cho trạng thái chuyển tiếp. Với chất xúc tác, năng lượng cần thiết để vào trạng thái chuyển tiếp giảm, do đó giảm năng lượng cần thiết để bắt đầu phản ứng.
+
+Một chất làm thay đổi trạng thái chuyển tiếp để giảm năng lượng kích hoạt được gọi là chất xúc tác; một chất xúc tác chỉ bao gồm protein và (nếu có) các đồng yếu tố phân tử nhỏ được gọi là enzyme. Một chất xúc tác làm tăng tốc độ phản ứng mà không bị tiêu thụ trong phản ứng. Ngoài ra, chất xúc tác làm giảm năng lượng kích hoạt, nhưng nó không làm thay đổi năng lượng của các chất phản ứng hoặc sản phẩm ban đầu, và do đó không thay đổi trạng thái cân bằng. Thay vào đó, năng lượng chất phản ứng và năng lượng sản phẩm vẫn giữ nguyên và chỉ có năng lượng kích hoạt bị thay đổi (giảm xuống).
+
+Tuy nhiên, toàn bộ sự thay đổi năng lượng tự do của một phản ứng không phụ thuộc vào năng lượng kích hoạt. Phản ứng vật lý và hóa học có thể là exergonic hoặc endergonic, nhưng năng lượng kích hoạt không liên quan đến tính tự phát của phản ứng. Sự thay đổi năng lượng phản ứng tổng thể không bị thay đổi bởi năng lượng kích hoạt.
+
+Trong một số trường hợp, tốc độ phản ứng giảm khi nhiệt độ tăng. Khi tuân theo mối quan hệ theo cấp số nhân để hằng số tốc độ vẫn có thể phù hợp với biểu thức Arrhenius, điều này dẫn đến giá trị âm của E a. Các phản ứng cơ bản thể hiện các năng lượng kích hoạt tiêu cực này thường là các phản ứng không có rào cản, trong đó quá trình phản ứng phụ thuộc vào việc bắt giữ các phân tử trong một giếng tiềm năng. Việc tăng nhiệt độ dẫn đến giảm xác suất các phân tử va chạm bắt giữ nhau (với các va chạm liếc mắt nhiều hơn không dẫn đến phản ứng vì động lượng cao hơn mang các hạt va chạm ra khỏi giếng tiềm năng), được biểu thị như một mặt cắt phản ứng mà giảm khi nhiệt độ tăng. Một tình huống như vậy không còn dẫn đến những diễn giải trực tiếp như chiều cao của một rào cản tiềm năng.

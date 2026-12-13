@@ -54,3 +54,14 @@ logs/
 
 
 tmp/
+!.env.production.example
+/.runtime/
+*.dump
+*.bak
+*.dpapi
+*.safetensors
+*.npz
+*.npy
+*.pem
+*.key
+/secrets/

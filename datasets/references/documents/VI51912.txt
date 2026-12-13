@@ -1,0 +1,51 @@
+Vải địa kỹ thuật là tấm vải có tính thấm, khi sử dụng lót trong đất nó có khả năng phân cách, lọc, bảo vệ, gia cường và thoát nước. Loại vải này thường được sản xuất từ polypropylene hoặc polyester và được sử dụng nhiều trong các ngành kĩ thuật như thủy lợi, giao thông, môi trường.
+
+Vải địa kĩ thuật được chế tạo từ những sản phẩm phụ của dầu mỏ, từ một hoặc hai loại polymer (polyamide) như polyester và/hoặc polypropylen. Tùy theo hợp chất và cách cấu tạo, mỗi loại vải địa kĩ thuật có những đặc tính cơ lý hóa như sức chịu kéo, độ dãn, độ thấm nước, môi trường thích nghi v.v...khác nhau.
+
+Hầu hết các sản phẩm có mặt tại Việt Nam đều được chế tạo bằng polyester và polypropylen. Vải địa kĩ thuật được chia làm ba nhóm chính dựa theo cấu tạo sợi: dệt, không dệt và vải địa phức hợp.
+
+Nhóm dệt gồm những sợi được dệt ngang dọc giống như vải may, như vải địa kĩ thuật loại dệt polypropylen. Biến dạng của nhóm này thường được thí nghiệm theo 2 hướng chính: hướng dọc máy, viết tắt MD (machine direction) và hướng ngang máy, viết tắt CD (cross machine derection). Sức chịu kéo theo hướng dọc máy bao giờ cũng lớn hơn sức chịu kéo theo hướng ngang máy. Vải dệt thông thường được ứng dụng làm cốt gia cường cho các công tác xử lý nền đất khi có yêu cầu.
+
+Nhóm không dệt gồm những sợi ngắn và sợi dài liên tục, không theo một hướng nhất định nào, được liên kết với nhau bằng phương pháp hóa (dùng chất dính), hoặc nhiệt (dùng sức nóng) hoặc cơ (dùng kim dùi).
+
+Nhóm vải phức hợp là loại vải kết hợp giữa vải dệt và không dệt. Nhà sản xuất may những bó sợi chịu lực (dệt) lên trên nền vải không dệt để tạo ra một sản phẩm có đủ các chức năng của vải dệt và không dệt.
+
+Trong giao thông vải địa kĩ thuật có thể làm tăng độ bền, tính ổn định cho các tuyến đường đi qua những khu vực có nền đất yếu như đất sét mềm, bùn, than bùn...
+
+Trong thủy lợi, dùng che chắn bề mặt vách bờ bằng các ống vải địa kĩ thuật độn cát nhằm giảm nhẹ tác động thủy lực của dòng chảy lên bờ sông. Còn trong xây dựng, dùng để gia cố nền đất yếu ở dạng bấc thấm ứng dụng trong nền móng...
+
+Trong các công trình bảo vệ bờ (đê, kè,...) vải địa kỹ thuật được sử dụng thay cho tầng lọc ngược ngược, có tác dụng hạ thấp mực nước ngầm vẫn đảm bảo giữ cốt liệu nền khỏi bị rửa trôi theo dòng thấm.
+
+Dựa vào mục công dụng chính, người ta chia vải địa kĩ thuật thành ba loại: phân cách, gia cường, và tiêu thoát và lọc ngược.
+
+Các phương pháp thông thường để ổn định hoá lớp đất đắp trên nền đất yếu bão hoà nước là phải tăng thêm chiều dày đất đắp để bù vào lượng đất bị mất do lún chìm vào nền đất yếu trong quá trình thi công. Mức độ tổn thất có thể hơn 100% đối với đất nền có CBR nhỏ hơn 0,5.
+
+Việc sử dụng loại vải địa kĩ thuật thích hợp đặt giữa đất yếu và nền đường sẽ ngăn cản sự trộn lẫn của hai loại đất. Vải địa kĩ thuật phân cách ngăn ngừa tổn thất đất đắp và vì vậy tiết kiệm đáng kể chi phí xây dựng. Ngoài ra, vải địa kĩ thuật còn ngăn chặn không cho đất yếu thâm nhập vào cốt liệu nền đường nhằm bảo toàn các tính chất cơ lý của vật liệu đắp và do đó nền đường có thể hấp thụ và chịu đựng một cách hữu hiệu toàn bộ tải trọng xe.
+
+Đối với đường có chiều cao bé (từ 0,5 đến 1,5m), có giả thiết cho rằng cần phải dùng vải cường độ cao như là một bộ phận chịu lực của kết cấu móng đường. Tuy nhiên, tải trọng xe tác dụng trên móng đường chủ yếu theo phương đứng, trong khi phương chịu kéo của vải địa lại là phương nằm ngang.
+
+Vì vậy, cường độ chịu kéo và độ cứng chịu uốn của vải có ảnh hưởng rất nhỏ trong sự gia tăng khả năng chịu tải của nền dưới tải trọng đứng của bánh xe.
+
+Trong thực tế, dưới tải trọng bánh xe khả năng chịu tải của nền đường có vải địa kĩ thuật chủ yếu là do chức năng phân cách (nhằm duy trì chiều dày thiết kế và tính chất cơ học ban đầu của các lớp cốt liệu nền móng đường) hơn là chức năng gia cường về khả năng chịu kéo của kết cấu.
+
+Trong trường hợp đường có tầng mặt cấp cao (đường bê tông hoăc đường nhựa) hiệu ích từ chức năng gia cường càng rất giới hạn. Đó là bởi vì, để phát triển lực kéo trong vải địa cần phải có chuyển vị đủ lớn trong kết cấu móng đường để sinh ra biến dạng ngang tương ứng, mà điều nầy thi không cho phép đối với đường có tầng mặt cấp cao.
+
+Trong trường hợp xây dựng đê, đập hay đường dẫn vào cầu có chiều cao đất đắp lớn, có thể dẫn đến khả năng trượt mái hoặc chuyển vị ngang của đất đắp, vải địa kĩ thuật có thể đóng vai trò cốt gia cường cung cấp lực chống trượt theo phương ngang nhằm gia tăng ổn định của mái dốc. Trong trường hợp này vải địa có chức năng gia cường.
+
+Đối với các nền đất yếu có độ ẩm tự nhiên lớn và độ nhạy cảm cao. Vải địa kĩ thuật có thể làm chức năng thoát nước nhăm duy trì và thậm chí gia tăng cường độ kháng cắt của đất nền và do đó làm gia tăng khả năng ổn định tổng thể của công trình theo thời gian.
+
+Vải địa kĩ thuật loại không dệt, xuyên kim có chiều dày và tính thấm nước cao là vật liệu có khả năng tiêu thoát tốt, cả theo phương đứng (thẳng góc với mặt vải) và phương ngang (trong mặt vải). Vì thế, loại vải địa này có thể làm tiêu tán nhanh chóng áp lực nước lỗ rỗng thặng dư trong quá trình thi công cũng như sau khi xây dựng và dẫn đến sức kháng cắt của nền đất yếu sẽ được gia tăng.
+
+Hai tiêu chuẩn để đánh giá về đặc trưng lọc ngược là khả năng giữ đất và hệ số thấm của vải. Vải địa kỹ thuật cần phải có kích thước lỗ hổng đủ nhỏ để ngăn chặn không cho các hạt đất cần bảo vệ đi qua đồng thời kích thước lỗ hổng cũng phải đủ lớn để có đủ khả năng thấm nước bảo đảm cho áp lực nước lỗ rỗng được tiêu tán nhanh.
+
+Chiều dày lớp đất đắp đầu tiên trên mặt vải, phụ thuộc vào giá trị CBR của đất nền bên dưới lớp vải địa.
+
+Loại thiết bị thi công, tải trọng và diện tích tiếp xúc của bánh xe và từ đó gây ra áp lực tác dụng tạo cao trình mặt lớp vải.
+
+Từ các thông số về cường độ CBR của nền, áp lực tác dụng của bánh xe và chiều dày lớp đất đắp sau khi đầm nén sẽ xác định được yêu cầu về độ bền của vải thuộc loại cao (H) hay trung bình (M). Từ mức độ yêu cầu về độ bền (H hoặc M), người ta có thể chọn cường độ kháng chọc thủng yêu cầu.
+
+Hai tiêu chuẩn để đánh giá về đặc trưng lọc ngược là khả năng giữ đất và hệ số thấm của vải. Vải địa cần phải có kích thước lỗ hổng đủ nhỏ để ngăn chặn không cho các loại hạt đất cần bảo vệ đi qua, đồng thời kính thước lỗ hổng cũng phải đủ lớn để có đủ khả năng thấm nước bảo đảm cho áp lực nước kẽ rỗng được tiêu tán nhanh.
+
+Tất cả các loại vải địa kỹ thuật đều bị phá huỷ khi phơi dưới ánh sáng mặt trời. Do trong quá trình xây dựng vải địa kĩ thuật bị phơi trong một thời gian dài dưới ánh sáng nên cần sử dụng loại vải có độ bền cao khi tiếp xúc với ánh sáng.
+
+Ghi chú: đối với vải không khâu, được khuyến cáo không nên trải quá 8m trước khi đổ đá để tránh khoảng phủ bì bị tách rời.

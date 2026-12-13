@@ -1,0 +1,43 @@
+Robot hoặc Rôbốt, Rô-bô (tiếng Anh: robot) là một loại máy có thể thực hiện những công việc một cách tự động bằng sự điều khiển của máy tính hoặc các vi mạch điện tử được lập trình. Robot là một tác nhân cơ khí, nhân tạo, thường là một hệ thống cơ khí-điện tử.
+
+Nếu robot được thể hiện ra hình dạng, hình thái, và những hành vi chuyển động của nó mô phỏng hoặc tạo cảm giác giống như con người thì robot đó thường được gọi là người máy.
+
+Có sự thông minh, có khả năng đưa ra các lựa chọn dựa trên môi trường và được điều khiển một cách tự động theo những trình tự đã được lập trình trước.
+
+Có khả năng điều khiển được bằng các lệnh để có thể thay đổi tùy theo yêu cầu của người sử dụng.
+
+Theo những kỹ sư rôbốt, hình dáng bên ngoài của máy móc không quan trọng bằng việc hoạt động của nó được điều khiển như cách nào? Hệ thống điều khiển càng có tác dụng bao nhiêu, máy móc càng có khả năng được gọi là rôbốt bấy nhiêu. Một đặc điểm tiêu biểu để phân biệt robot nữa đó là khả năng đưa ra các lựa chọn. Càng có khả năng đưa ra nhiều lựa chọn để giải quyết một vấn đề bao nhiêu, robot càng được đánh giá cao.
+
+Các loại đồng hồ đo của xe hơi (tốc độ, quãng đường,...) không bao giờ được xem như là một robot.
+
+Những chiếc xe đồ chơi được điều khiển bằng sóng radio gần như hoàn toàn không được gọi là robot mặc dù thỉnh thoảng nó vẫn được gọi là rôbốt điều khiển từ xa.
+
+Một chiếc xe hơi với máy tính gắn bên trong có khá năng tự động lái (Bigtrak) theo những trình tự đã được lập trình sẵn có thể được gọi là robot.
+
+Xe điều khiển tự động có thể cảm nhận môi trường xung quanh, đưa ra các quyết định cho xe chuyển động dựa trên cơ sở những thông tin mà nó cảm nhận được thì hoàn toàn được gọi là robot.
+
+Xe có giác quan (KTTT) trong truyện giả tưởng có khả năng đưa ra quyết định, đánh dấu đường đi và có thể giao tiếp với con người thật sự là một rôbốt.
+
+Tuy nhiên, theo nhiều người, nếu một cái máy có thể tự động hóa được, đặc biệt nếu nó là một bộ phận giống tay, chân hoặc là một cỗ máy có tay chân (cánh tay rô-bốt) hoặc có khả năng xoay tròn thì được gọi là rô-bốt. Trong trường hợp rô-bốt mang hình dáng bên ngoài như con người còn được gọi là người máy.
+
+Dạng rô-bốt giống người hoặc mang hình dáng bên ngoài giống người (người máy như Asimo) hoàn toàn được gọi là rô-bốt.
+
+Có một ví dụ rất thú vị: máy phay CNC 3 trục có hệ thống điều khiển rất giống với cánh tay rô-bốt nhưng nó vẫn thường được gọi là một cái máy. Rõ ràng, việc có tay hay chân của rô-bốt đã tạo ra sự khác biệt giữa các loại máy móc. Tuy nhiên, việc có hình dáng giống người chưa đủ cơ sở để khẳng định một máy móc là rô-bốt. Rô-bốt là một loại máy có khả năng thực hiện được một công việc nào đó cho dù công việc đó có hiệu quả hay không. Vì vậy, một con rô-bốt đồ chơi trẻ em bằng nhựa dù có hình dạng giống Asimo nhưng không bao giờ là một rô-bốt.
+
+Robot thường được dùng nhiều trong các lĩnh vực như y học, nghiên cứu khoa học, thể thao, quân sự, giúp đỡ người khuyết tật...
+
+Người máy hay Rô-bốt là công cụ cơ điện tử, thủy lực, nhân tạo, ảo,... thay thế con người trong công nghiệp hay môi trường nguy hiểm. Rô-bốt còn là công cụ để giúp con người giải trí, tìm hiểu khoa học.
+
+Tuy người máy có thể giúp con người rất nhiều trong những công việc mà con người không thể làm nhưng trong khi sử dụng người máy đồng thời cũng xảy ra những tai nạn đáng tiếc. Tháng 9 năm 1978 ở Nhật Bản, đã xảy ra một vụ việc mà người máy làm nghề cắt gọt đã cắt chết một người. Vụ này đã trở thành lần đầu tiên người máy đã trở thành kẻ sát nhân trong lịch sử được ghi nhận. Năm 1981 vẫn ở Nhật Bản cũng đã xảy ra vụ tương tự.
+
+Nhiều nhà chuyên môn sau khi nghiên cứu đã nhận xét. Việc người máy bỗng trở nên mất kiểm soát là do các linh kiện trong hệ thống bị bất ngờ gặp trục trặc hoặc hệ thống điện tử bị nhiễm sóng điện tử nặng. Vì sự việc xảy ra quá nhanh nên khó lòng kiểm soát được vụ việc.
+
+Sau những tai nạn, con người càng thận trọng hơn với việc sử dụng người máy. Ở nhiều nước hiện đại, đã sản xuất và sử dụng người máy, đã đặt ra các luật lệ và quy tắc an toàn khi sử dụng hay sản xuất người máy. Đồng thời tăng cường các hệ thống của người máy nhằm hạn chế tối đa các bộ phận bị trục trặc.
+
+Không dừng ở đó, mối lo ngại về người máy quá thông minh có thể làm phản và tạo ra một cuộc chiến tranh khổng lồ đã được tưởng tượng như trong phim Kẻ hủy diệt vì thế nhà văn viễn tưởng Asimov đã ra 3 luật để nhằm đảo bảo an toàn cho loài người.
+
+Điều 1: Trong bất cứ trường hợp nào người máy cũng không được gây thương vong cho con người, hoặc thấy người lâm nạn mà khoanh tay đứng nhìn.
+
+Điều 2: Trong mọi trường hợp, người máy phải phục tùng mệnh lệnh của con người, nhưng khi mệnh lệnh đó trái với điều 1 thì cho phép không thi hành.
+
+Điều 3: Dưới tiền đề không làm trái với quy định ở điều 1 và điều 2, người máy có quyền bảo vệ bản thân mình.

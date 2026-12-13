@@ -1,0 +1,29 @@
+Xuyên suốt lịch sử, lượng giác được ứng dụng trong nhiều phân ngành khác nhau như trắc địa, khảo sát xây dựng, cơ học thiên thể và định hướng.
+
+Lượng giác cũng được biết tới bởi rất nhiều đẳng thức lượng giác, thường được sử dụng để có thể viết lại các biểu thức lượng giác thường được cho trước nhằm hoặc đơn giản hóa, hoặc đưa về dạng cần thiết hoặc để giải phương trình.
+
+Nguồn gốc của lượng giác được tìm thấy trong các nền văn minh của người Ai Cập, Babylon và nền văn minh lưu vực sông Ấn cổ đại từ trên 3000 năm trước. Các nhà toán học Ấn Độ cổ đại là những người tiên phong trong việc sử dụng tính toán các ẩn số đại số để sử dụng trong các tính toán thiên văn bằng lượng giác. Lagadha là nhà toán học duy nhất mà ngày nay người ta biết đã sử dụng hình học và lượng giác trong tính toán thiên văn học trong cuốn sách của ông Vedanga Jyotisha, phần lớn các công trình của ông đã bị tiêu hủy khi Ấn Độ bị người nước ngoài xâm lược.
+
+Nhà toán học Hy Lạp Hipparchus vào khoảng năm 150 TCN đã biên soạn bảng lượng giác để giải các tam giác.
+
+Một nhà toán học Hy Lạp khác, Ptolemy vào khoảng năm 100 đã phát triển các tính toán lượng giác xa hơn nữa.
+
+Nhà toán học người Silesia là Bartholemaeus Pitiscus đã xuất bản công trình có ảnh hưởng tới lượng giác năm 1595 cũng như giới thiệu thuật ngữ này sang tiếng Anh và tiếng Pháp.
+
+Một số nhà toán học cho rằng lượng giác nguyên thủy được nghĩ ra để tính toán các đồng hồ mặt trời, là một bài tập truyền thống trong các cuốn sách cổ về toán học. Nó cũng rất quan trọng trong đo đạc.
+
+Có nhiều ứng dụng của lượng giác. Cụ thể có thể nói đến như là kỹ thuật của phép đo đạc tam giác được sử dụng trong thiên văn để đo khoảng cách tới các ngôi sao gần, trong địa lý để đo khoảng cách giữa các mốc giới hay trong các hệ thống hoa tiêu vệ tinh. Các lĩnh vực khác có sử dụng lượng giác còn có thiên văn (và vì thế là cả hoa tiêu trên đại dương, trong ngành hàng không và trong vũ trụ), lý thuyết âm nhạc, âm học, quang học, phân tích thị trường tài chính, điện tử học, lý thuyết xác suất, thống kê, sinh học, chiếu chụp y học (các loại chụp cắt lớp và siêu âm), dược khoa, hóa học, lý thuyết số (và vì thế là mật mã học), địa chấn học, khí tượng học, hải dương học và nhiều lĩnh vực của vật lý, đo đạc đất đai và địa hình, kiến trúc, ngữ âm học, kinh tế học, khoa công trình về điện, cơ khí, xây dựng, đồ họa máy tính, bản đồ học, tinh thể học v.v.
+
+Hai tam giác được coi là đồng dạng nếu một trong hai tam giác có thể thu được nhờ việc mở rộng (hay thu hẹp) cùng lúc tất cả các cạnh tam giác kia theo cùng tỷ lệ. Điều này chỉ có thể xảy ra khi và chỉ khi các góc tương ứng của chúng bằng nhau, ví dụ hai tam giác khi xếp lên nhau thì có một góc bằng nhau và cạnh đối của góc đã cho song song với nhau. Yếu tố quyết định về sự đồng dạng của tam giác là độ dài các cạnh của chúng tỷ lệ thuận hoặc các góc tương ứng của chúng phải bằng nhau. Điều đó có nghĩa là khi hai tam giác là đồng dạng và cạnh dài nhất của một tam giác lớn gấp 2 lần cạnh dài nhất của tam giác kia thì cạnh ngắn nhất của tam giác thứ nhất cũng lớn gấp 2 lần so với cạnh ngắn nhất của tam giác thứ hai và tương tự như vậy cho cặp cạnh còn lại. Ngoài ra, các tỷ lệ độ dài các cặp cạnh của một tam giác sẽ bằng các tỷ lệ độ dài của các cặp cạnh tương ứng của tam giác còn lại. Cạnh dài nhất của bất kỳ tam giác nào sẽ là cạnh đối của góc lớn nhất.
+
+Sử dụng các yếu tố đã nói trên đây, người ta định nghĩa các hàm lượng giác, dựa vào tam giác vuông, là tam giác có một góc bằng 90 độ hay π/2 (radian), tức tam giác có góc vuông.
+
+Do tổng các góc trong một tam giác là 180 ° hay π radian, nên góc lớn nhất của tam giác vuông là góc vuông. Cạnh dài nhất của tam giác như thế sẽ là cạnh đối của góc vuông và người ta gọi nó là cạnh huyền.
+
+Lấy 2 tam giác vuông có chung nhau một góc thứ hai A. Các tam giác này là đồng dạng, vì thế tỷ lệ của cạnh đối, a, của góc A so với cạnh huyền, h, là như nhau cho cả hai tam giác. Nó sẽ là một số nằm trong khoảng từ 0 tới 1 và nó chỉ phụ thuộc vào chính góc A; người ta gọi nó là sin của góc A và viết nó là sin (A) hay sin A. Tương tự, người ta cũng định nghĩa cosin của góc A như là tỷ lệ của cạnh kề, b, của góc A so với cạnh huyền, h, và viết nó là cos (A) hay cos A.
+
+Đây là những hàm số quan trọng nhất trong lượng giác; các hàm số khác có thể được định nghĩa theo cách lấy tỷ lệ của các cạnh còn lại của tam giác vuông nhưng chúng có thể biểu diễn được theo sin và cosin. Đó là các hàm số như tang, sec, cotang và cosec.
+
+Các hàm lượng giác như trên đã nói đã được định nghĩa cho các góc nằm trong khoảng từ 0 tới 90 ° (0 tới π/2 radian). Sử dụng khái niệm vectơ cho đường tròn đơn vị, người ta có thể mở rộng chúng để có các đối số âm và dương (xem thêm hàm lượng giác).
+
+Trong các công thức dưới đây, A, B, C là các góc của tam giác và a, b, c là chiều dài các cạnh đối diện với các góc tương ứng (xem hình vẽ).

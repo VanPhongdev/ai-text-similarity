@@ -1,6 +1,9 @@
 """Repository for reference documents, versions, segments, and their vectors."""
 
 import hashlib
+import re
+
+from plagiarism_checker.nlp.preprocessing import normalize_text
 
 from plagiarism_checker.db.database import managed_connection, insert_id
 from plagiarism_checker.matching.semantic_matching import EMBEDDING_DIMENSION, MODEL_NAME, MODEL_REVISION
@@ -38,7 +41,8 @@ def _insert_version_and_segment(
     created_by: int | None,
     source_filename: str | None,
     source_type: str,
-) -> tuple[int, int]:
+    split_paragraphs: bool,
+) -> tuple[int, int | None]:
     version_id = insert_id(connection, "ma_phien_ban_tai_lieu",
         """INSERT INTO phien_ban_tai_lieu (
                ma_tai_lieu, so_phien_ban, ten_tap_tin_nguon, loai_nguon,
@@ -48,6 +52,19 @@ def _insert_version_and_segment(
         (document_id, version_number, source_filename, source_type, original_text,
          normalized_text, content_hash, note, created_by),
     )
+    if split_paragraphs:
+        # Only actual paragraphs from the uploaded text belong in the database.
+        paragraphs = [m for m in re.finditer(r"[^\r\n]+", original_text) if m[0].strip()]
+        with connection.cursor() as cursor:
+            cursor.executemany(
+                """INSERT INTO doan_tham_chieu (
+                       ma_phien_ban_tai_lieu, loai_phan_doan, thu_tu_doan,
+                       noi_dung_goc, noi_dung_chuan_hoa, vi_tri_bat_dau, vi_tri_ket_thuc
+                   ) VALUES (%s, 'paragraph', %s, %s, %s, %s, %s)""",
+                [(version_id, i, m[0], normalize_text(m[0]), m.start(), m.end())
+                 for i, m in enumerate(paragraphs)],
+            )
+        return version_id, None
     segment_id = insert_id(connection, "ma_doan",
         """INSERT INTO doan_tham_chieu (
                ma_phien_ban_tai_lieu, loai_phan_doan, thu_tu_doan,
@@ -67,7 +84,7 @@ def add_reference_document(
     note: str | None,
     created_by: int,
     source_filename: str | None,
-    embedding_blob: bytes,
+    embedding_blob: bytes | None,
     model_name: str,
     model_revision: str,
     dimension: int,
@@ -92,11 +109,12 @@ def add_reference_document(
         )
         version_id, segment_id = _insert_version_and_segment(
             connection, document_id, 1, original_text, normalized_text,
-            content_hash, note, created_by, source_filename, source_type,
+            content_hash, note, created_by, source_filename, source_type, split_paragraphs=embedding_blob is None,
         )
-        write_reference_embedding(
-            connection, segment_id, embedding_blob, model_name, model_revision, dimension
-        )
+        if embedding_blob is not None:
+            write_reference_embedding(
+                connection, segment_id, embedding_blob, model_name, model_revision, dimension
+            )
         return {"ma_tai_lieu": document_id, "ma_phien_ban_tai_lieu": version_id}
 
 
@@ -148,7 +166,7 @@ def create_reference_version(
     note: str | None,
     created_by: int,
     source_filename: str | None,
-    embedding_blob: bytes,
+    embedding_blob: bytes | None,
     model_name: str,
     model_revision: str,
     dimension: int,
@@ -167,11 +185,12 @@ def create_reference_version(
         version_id, segment_id = _insert_version_and_segment(
             connection, document_id, int(current) + 1, original_text,
             normalized_text, content_hash, note, created_by,
-            source_filename, source_type,
+            source_filename, source_type, split_paragraphs=embedding_blob is None,
         )
-        write_reference_embedding(
-            connection, segment_id, embedding_blob, model_name, model_revision, dimension
-        )
+        if embedding_blob is not None:
+            write_reference_embedding(
+                connection, segment_id, embedding_blob, model_name, model_revision, dimension
+            )
         connection.execute(
             "UPDATE tai_lieu_tham_chieu SET ngay_cap_nhat = date_trunc('second', statement_timestamp() AT TIME ZONE 'UTC') WHERE ma_tai_lieu = %s",
             (document_id,),
@@ -224,6 +243,7 @@ def activate_reference_document(
     model_name: str,
     model_revision: str,
     dimension: int,
+    derived_index: bool = False,
 ) -> bool:
     """Activate only if the indexed version is still latest; insert missing vectors atomically."""
     with managed_connection(write=True) as connection:
@@ -248,7 +268,7 @@ def activate_reference_document(
         if not segments:
             raise ReferenceDocumentStateError("Phiên bản mới nhất chưa có đoạn tham chiếu.")
         changed = not bool(doc[0])
-        for (segment_id,) in segments:
+        for (segment_id,) in ([] if derived_index else segments):
             exists = connection.execute(
                 """SELECT 1 FROM vector_nhung WHERE ma_doan = %s AND ten_mo_hinh = %s
                    AND phien_ban_mo_hinh = %s AND so_chieu = %s

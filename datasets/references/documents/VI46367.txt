@@ -1,0 +1,53 @@
+Tụ điện là một loại linh kiện điện tử thụ động, là một hệ hai vật dẫn và ngăn cách nhau bởi một lớp cách điện. Khi có chênh lệch điện thế tại hai bề mặt, tại các bề mặt sẽ xuất hiện điện tích cùng điện lượng nhưng trái dấu.
+
+Sự tích tụ của điện tích trên hai bề mặt tạo ra khả năng tích trữ năng lượng điện trường của tụ điện. Khi chênh lệch điện thế trên hai bề mặt là điện thế xoay chiều, sự tích luỹ điện tích bị chậm pha so với điện áp, tạo nên trở kháng của tụ điện trong mạch điện xoay chiều.
+
+Về mặt lưu trữ năng lượng, tụ điện có phần giống với ắc quy. Mặc dù cách hoạt động của chúng thì hoàn toàn khác nhau, nhưng chúng đều cùng lưu trữ năng lượng điện. Ắc quy có 2 cực, bên trong xảy ra phản ứng hóa học để tạo ra electron ở cực này và chuyển electron sang cực còn lại. Tụ điện thì đơn giản hơn, nó không thể tạo ra electron - nó chỉ lưu trữ chúng. Tụ điện có khả năng nạp và xả rất nhanh. Đây là một ưu thế của nó so với ắc quy.
+
+Vào tháng 10 năm 1745, nhà vật lý học Ewald Georg von Kleist ở Pomerania, nước Đức, phát hiện ra điện tích có thể được lưu trữ bằng cách nối máy phát tĩnh điện cao áp với một đoạn dây qua một bình thủy tinh chứa nước. Tay của Von Kleist và nước đóng vai trò là chất dẫn điện, và bình thủy tinh là chất cách điện (mặc dù các chi tiết ở thời điểm đó được xác nhận là miêu tả chưa đúng). Von Kleist phát hiện thấy khi chạm tay vào dây dẫn thì phát ra một tia lửa điện lớn và sau đó ông cảm thấy rất đau, đau hơn cả khi chạm tay vào máy phát tĩnh điện. Sau đó một năm, nhà vật lý người Hà Lan Pieter van Musschenbroek làm việc tại đại học Leiden, phát minh ra một bình tích điện tương tự, được đặt tên là bình Leyden.
+
+Các tham số chính của tụ điện có điện dung danh định, điện áp và nhiệt độ làm việc cao nhất.
+
+Ngoài ra là các tham số tinh tế, dành cho người thiết kế hay sửa chữa thiết bị chính xác cao: Hệ số biến đổi điện dung theo nhiệt độ, độ trôi điện dung theo thời gian, độ rò điện, dải tần số làm việc, tổn hao điện môi, tiếng ồn,... và thường được nêu trong Catalog của linh kiện.
+
+Tụ điện được đặc trưng bởi thông số điện áp làm việc cao nhất và được ghi rõ trên tụ nếu có kích thước đủ lớn. Đó là giá trị điện áp thường trực rơi trên tụ điện mà nó chịu đựng được. Giá trị điện áp tức thời có thể cao hơn điện áp này một chút, nhưng nếu quá cao, ví dụ bằng 200% định mức, thì lớp điện môi có thể bị đánh thủng, gây chập tụ.
+
+Các tụ đặc chủng có mức điện áp cao hơn, như 1,5 kV, 4 kV,... và tuỳ vào hãng sản xuất.
+
+Khi thiết kế hoặc sửa chữa mạch, phải chọn tụ có điện áp làm việc cao hơn điện áp mạch cỡ 30% trở lên. Ví dụ trong mạch lọc nguồn 12V thì chọn tụ hóa 16V, chứ không dùng tụ có điện áp làm việc đúng 12V.
+
+Nhiệt độ làm việc của tụ điện thường được hiểu là nhiệt độ ở vùng đặt tụ điện khi mạch điện hoạt động. Tụ điện phải được chọn với nhiệt độ làm việc cao nhất cao hơn nhiệt độ này.
+
+Thông thường nhiệt độ được thiết lập do tiêu tán điện năng biến thành nhiệt của mạch, cộng với nhiệt do môi trường ngoài truyền vào nếu nhiệt độ môi trường cao hơn.
+
+Song với các tụ có mức rò điện cao, thì xảy ra sự tiêu tán điện năng biến thành nhiệt trong tụ điện, làm cho nhiệt độ trong tụ điện cao hơn xung quanh. Các hư hỏng nổ tụ thường liên quan đến hiện tượng này. Các tụ hóa thường có rò điện ohmic, còn các tụ tần cao thì có dòng điện xoáy.
+
+Hầu hết tụ hóa là tụ điện phân cực, tức là nó có cực xác định. Khi đấu nối phải đúng cực âm - dương.
+
+Thường trên tụ có kích thước đủ lớn thì cực âm phân biệt bằng dấu - trên vạch màu sáng dọc theo thân tụ, khi tụ mới chưa cắt chân thì chân dài hơn sẽ là cực dương.
+
+Các tụ cỡ nhỏ, tụ dành cho hàn dán SMD thì đánh dấu + ở cực dương để đảm bảo tính rõ ràng.
+
+Trị số của tụ phân cực vào khoảng 0,47μF - 4.700μF, thường dùng trong các mạch tần số làm việc thấp, dùng lọc nguồn.
+
+Tụ điện không phân cực thì không xác định cực dương âm, như tụ giấy, tụ gốm, tụ mica,... Các tụ có trị số điện dung nhỏ hơn 1 μF thường được sử dụng trong các mạch điện tần số cao hoặc mạch lọc nhiễu. Các tụ cỡ lớn, từ một vài μF đến cỡ Fara thì dùng trong điện dân dụng (tụ quạt, mô tơ,...) hay dàn tụ bù pha cho lưới điện.
+
+Tụ điện có trị số biến đổi, hay còn gọi tụ xoay (cách gọi theo cấu tạo), là tụ có thể thay đổi giá trị điện dung. Tụ này thường được sử dụng trong kỹ thuật Radio để thay đổi tần số cộng hưởng khi ta dò đài (kênh tần số).
+
+Đó là các tụ có mật độ năng lượng cực cao (supercapacitor) như Tụ điện Li ion (tụ LIC), là tụ phân cực và dùng cho tích điện một chiều. Chúng có thể trữ điện năng cho vài tháng, cấp nguồn thay các pin lưu dữ liệu trong các máy điện tử.
+
+Khả năng phóng nạp nhanh và chứa nhiều năng lượng hứa hẹn ứng dụng tụ này trong giao thông để khai thác lại năng lượng hãm phanh (thắng), cung cấp năng lượng đỉnh đột xuất cho ô tô điện, tàu điện, tàu hoả nhanh,...
+
+Tụ điện MIS: tụ điện được chế tạo theo công nghệ bán dẫn, gồm 3 lớp kim loại - điện môi - chất bán dẫn (metal-isolator-semiconductor), trong đó điện môi là polyme.
+
+Tụ điện mica: tụ có điện môi là mica (một loại khoáng vật có trong tự nhiên, bóc được thành lá mỏng. Nó khác với tấm polyme quen gọi là mica). Tụ này ổn định cao, tổn hao thấp và thường dùng trong mạch cộng hưởng tần cao.
+
+Tụ hóa: hay tụ điện điện phân (electrolytic capacitor), dùng chất điện phân phù hợp với kim loại dùng làm anode để tạo ra cathode, nhằm đạt được lớp điện môi mỏng và điện dung cao.
+
+Siêu tụ điện Nanoionic: chế tạo theo công nghệ lớp kép nano để đạt mật độ điện dung cực cao.
+
+Siêu tụ điện Li ion (LIC): chế tạo theo công nghệ lớp kép lai để đạt mật độ điện dung siêu cao.
+
+Tụ điện filter: tụ lọc nhiễu, có một cực là vỏ nối mát, cực còn lại có dạng trụ 2 đầu nối.
+
+Tụ điện photoflash: tụ dùng cho đèn flash như đèn flash máy ảnh, cần đến phóng điện nhanh.

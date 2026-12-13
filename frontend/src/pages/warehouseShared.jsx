@@ -88,7 +88,7 @@ export function Coverage({ data, open }) {
     <div className="wh-title"><h2>Độ phủ embedding</h2><strong>{required ? ratio(ready, required) : '—'}</strong></div>
     {required ? <>
       <progress aria-label="Độ phủ embedding" value={ready} max={required} />
-      <p><b>{formatNumber(ready)} / {formatNumber(required)}</b> đoạn có vector ở lần tải gần nhất · <b>{formatNumber(required - ready)}</b> còn thiếu</p>
+      <p><b>{formatNumber(ready)} / {formatNumber(required)}</b> {data.stats.derived_index ? 'phiên bản' : 'đoạn'} có vector ở lần tải gần nhất · <b>{formatNumber(required - ready)}</b> còn thiếu</p>
     </> : <Notice>Chưa có đoạn đang hoạt động cần lập chỉ mục.</Notice>}
     {open && <div><button className="button" onClick={open}>Mở đồng bộ</button></div>}
   </div>;

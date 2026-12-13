@@ -18,6 +18,8 @@ from plagiarism_checker.services.check_service import run_plagiarism_check
 
 @pytest.fixture
 def clients(monkeypatch, backend_database):
+    # HTTPS fixture must be independent of the developer's HTTP .env.
+    monkeypatch.setenv("PLAGIARISM_COOKIE_SECURE", "true")
     dataset = dataset_loader.load_dataset()[:2]
     monkeypatch.setattr(resources, "load_dataset", lambda: dataset)
     with TestClient(app, base_url="https://testserver") as user:

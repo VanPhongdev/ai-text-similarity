@@ -1,0 +1,39 @@
+Xương và các hiện vật khác đã được phát hiện với những vết cắt trên chúng mà nhiều người tin rằng đó là các dấu tích cho việc sử dụng số. Những dấu tích này có thể đã được sử dụng để đếm thời gian trôi qua, như số ngày, chu kỳ mặt trăng hoặc ghi chép số lượng, như số lượng động vật.
+
+Hệ thống đếm này không có khái niệm về giá trị vị trí (như trong ký hiệu thập phân hiện đại), điều này hạn chế khả năng biểu diễn các số lớn của nó. Tuy nhiên, nó được xem là loại hệ thống số trừu tượng đầu tiên.
+
+Hệ thống đầu tiên được biết đến với giá trị vị trí đó là hệ đếm cơ số 60 của vùng Lưỡng Hà (3400 TCN) và hệ đếm cơ số 10 cổ xưa nhất từng được biết đến là vào năm 3100 trước Công Nguyên tại Ai Cập.
+
+Số nên được phân biệt với chữ số, là các ký hiệu được sử dụng để đại diện cho số. Người Ai Cập đã phát minh ra hệ thống chữ số được mã hóa đầu tiên, và người Hy Lạp theo sau bằng cách ánh xạ các số đếm của họ lên bảng chữ cái Ionia và Doric. Chữ số La Mã, một hệ thống sử dụng kết hợp các chữ cái trong bảng chữ cái La Mã, vẫn chiếm ưu thế ở châu Âu cho đến khi hệ thống chữ số Ả Rập vượt trội vào khoảng cuối thế kỷ 14, và hệ thống chữ số Ả Rập - Hindu vẫn là hệ thống phổ biến nhất để biểu thị các số trên thế giới ngày nay. Điểm mấu chốt cho tính hiệu quả của hệ thống đó là biểu tượng cho số không, được các nhà toán học Ấn Độ cổ đại phát triển vào khoảng năm 500 sau Công nguyên.
+
+Tài liệu đầu tiên được biết đến đã sử dụng số 0 là tác phẩm Brāhmasphuṭasiddhānta năm 628, tác phẩm chính của nhà toán học Ấn Độ Brahmagupta. Ông coi 0 là một số và thảo luận các phép tính liên quan đến nó, bao gồm cả phép chia. Vào thời điểm này này (thế kỷ 7) khái niệm này rõ ràng đã đến Campuchia dưới dạng chữ số Khmer và tài liệu cho thấy ý tưởng này sau đó lan sang Trung Quốc và thế giới Hồi giáo.
+
+Tác phẩm Brahmasphuṭasiddhanta là cuốn sách đầu tiên đề cập đến số 0 dưới dạng số, do đó Brahmagupta thường được coi là tác giả đầu tiên hình thành khái niệm về số 0. Ông đã đưa ra các quy tắc sử dụng số 0 với số âm và số dương, chẳng hạn như 'Số 0 cộng với số dương là số dương và số âm cộng với số 0 là số âm'. Brahmasphutasiddhanta là văn bản được biết đến sớm nhất đã coi số 0 là số theo đúng nghĩa của nó, thay vì chỉ đơn giản là một chữ số giữ chỗ để biểu thị một số khác như được người Babylon đã quan niệm hoặc như một biểu tượng cho việc thiếu số lượng như Ptolemy và người La Mã đã làm.
+
+Việc sử dụng số 0 như một số nên được phân biệt với việc sử dụng số này dưới dạng số giữ chỗ trong các hệ thống giá trị theo vị trí. Nhiều văn bản cổ được sử dụng 0. Các văn bản Babylon và Ai Cập đã sử dụng nó. Người Ai Cập đã dùng từ nfr để biểu thị số dư là không trong kế toán kép. Các văn bản Ấn Độ đã sử dụng một từ tiếng Phạn hoặc để chỉ khái niệm về khoảng trống. Trong các văn bản toán học, từ này thường đề cập đến số không. Trong một kiểu tương tự, Pāṇini (thế kỷ thứ 5 TCN) đã sử dụng toán tử null (zero) trong Ashtadhyayi, một ví dụ ban đầu về ngữ pháp đại số cho ngôn ngữ tiếng Phạn (cũng xem thêm êngala).
+
+Có những cách sử dụng khác của số 0 trước Brahmagupta, mặc dù các tài liệu này không đầy đủ như trong Brahmasphutasiddhanta.
+
+Người Olmec ở miền trung nam México bắt đầu sử dụng biểu tượng cho số 0, khắc trên vỏ sò, ở Thế giới mới, có thể vào thế kỷ 4 TCN nhưng chắc chắn hơn là vào năm 40 TCN, đã trở thành một phần không thể thiếu của chữ số Maya và lịch Maya. Số học Maya sử dụng cơ số 4 và cơ số 5 viết theo cơ số 20. Sanchez năm 1961 báo cáo một bàn tính theo cơ số 4 và cơ số 5 dạng ngón tay.
+
+Vào năm 130 sau Công nguyên, Ptolemy, chịu ảnh hưởng của Hipparchus và người Babylon, đã sử dụng một biểu tượng cho số 0 (một vòng tròn nhỏ có thanh ngang dài) trong một hệ thống số cơ số 60 bằng cách sử dụng các chữ cái Hy Lạp thay cho chữ số. Bởi vì nó được sử dụng một mình, không chỉ là một vị trí giữ chỗ, số 0 Hy Lạp này là tài liệu đầu tiên sử dụng số 0 thực sự trong Thế giới cũ. Trong các bản thảo Byzantine sau này của Syntaxis Mathematica (Almagest), số 0 Hy Lạp đã biến thành chữ Hy Lạp Omicron (nghĩa là 70).
+
+Khái niệm trừu tượng về số âm được công nhận sớm nhất là 100-50 TCN tại Trung Quốc. Cửu chương toán thuật chứa các phương pháp để tìm diện tích của các hình; que màu đỏ đã được sử dụng để biểu thị hệ số dương, que màu đen cho các hệ số âm. Tài liệu tham khảo đầu tiên trong một tác phẩm phương Tây là trong thế kỷ 3 sau công nguyên ở Hy Lạp. Diophantus đã đề cập đến phương trình tương đương với (nghiệm là số âm) trong Arithmetica, nói rằng phương trình đã cho kết quả vô lý.
+
+Gần hơn, vào thế kỷ 18, người ta thường bỏ qua mọi kết quả số âm được trả về bởi các phương trình với giả định rằng chúng là vô nghĩa, giống như René Descartes đã làm với các nghiệm số là số âm trong hệ tọa độ Descartes.
+
+Loại số quen thuộc nhất với hầu như tất cả mọi người là số tự nhiên, trước kia nó được hiểu như số nguyên dương (không kể số 0), nhưng ngày nay đa số các tài liệu toán học thống nhất nó bao gồm cả số không (số nguyên không âm). Các số nguyên dương được xem như là các số để đếm.
+
+Một số hữu tỉ là một số có thể biểu diễn như một thương (hay phân số) của phép chia một số nguyên cho một số tự nhiên khác 0. Thường m/n là diễn tả việc chia một khối lượng nào đó thành n phần bằng nhau và chọn lấy phần m. Hai phân số khác nhau có thể biểu diễn cho cùng một số, chẳng hạn ½ và 2/4 là như nhau. Nếu giá trị tuyệt đối của m lớn hơn n thì giá trị tuyệt đối của phân số lớn hơn một. Phân số có thể dương âm hoặc bằng 0. Một số hữu tỉ có thể viết dưới dạng một số thập phân hữu hạn hoặc một số thập phân vô hạn tuần hoàn.
+
+Số vô tỉ là số không thể biểu diễn được thành tỉ số với tử số và mẫu số nguyên hay còn gọi là số thập phân vô hạn không tuần hoàn.
+
+Tổng quát hơn, người ta mở rộng tập hợp số hữu tỷ thành tập hợp số trong đó mọi dãy Cauchy đều có giới hạn, tập hợp đó được gọi là tập hợp số thực.
+
+Tập các số thực còn được phân chia thành tập hợp các số đại số và tập hợp các số siêu việt.
+
+Số đại số là số có thể thỏa mãn (nghiệm) một phương trình đại số. Số đại số có thể là số thực hoặc số phức.
+
+Số siêu việt là số vô tỉ (thực hoặc phức) không là nghiệm của bất kì một phương trình đại số nào. Nói theo ngôn ngữ toán tập hợp, trường số siêu việt là phần bù của trường số đại số.
+
+Các số thực có thể được biểu diễn dưới dạng số thập phân hữu hạn, vô hạn tuần hoàn và không tuần hoàn. Còn các số phức có thể biểu diễn dưới dạng tổng có số hạng thứ nhất là một số thực và số hạng thứ hai là tích của một số thực với i.

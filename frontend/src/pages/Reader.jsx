@@ -26,7 +26,24 @@ function rove(event) {
 }
 
 const Sentence = memo(function Sentence({ row, i, selected, text }) {
-  const Tag = row.dang_chu_y ? 'mark' : 'span';
+  const partial = row.marked_ranges?.length > 0 &&
+    (row.marked_ranges.length > 1 || row.marked_ranges[0][0] !== row.vi_tri_bat_dau ||
+     row.marked_ranges[0][1] !== row.vi_tri_ket_thuc);
+  const Tag = row.dang_chu_y && !partial ? 'mark' : 'span';
+  let content = text;
+  if (partial) {
+    const chars = Array.from(text);
+    let cursor = 0;
+    content = [];
+    for (const [start, end] of row.marked_ranges) {
+      const left = start - row.vi_tri_bat_dau;
+      const right = end - row.vi_tri_bat_dau;
+      content.push(chars.slice(cursor, left).join(''),
+        <mark key={start} className="matched-range">{chars.slice(left, right).join('')}</mark>);
+      cursor = right;
+    }
+    content.push(chars.slice(cursor).join(''));
+  }
   return <Tag className={'sentence ' + level(row)} data-index={i} role="button" aria-pressed={selected}
     aria-label={describe(row) + '. ' + text} tabIndex={selected ? 0 : -1} title={describe(row)}
     onKeyDown={e => {
@@ -34,7 +51,7 @@ const Sentence = memo(function Sentence({ row, i, selected, text }) {
         e.preventDefault();
         e.currentTarget.click();
       } else rove(e);
-    }}>{text}</Tag>;
+    }}>{content}</Tag>;
 });
 
 function Paper({ data, model, current, original, choose, paper }) {

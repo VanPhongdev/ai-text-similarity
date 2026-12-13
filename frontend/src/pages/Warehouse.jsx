@@ -86,7 +86,9 @@ export function Warehouse() {
       ['Tài liệu', number(stats.total_docs), number(stats.active_docs) + ' đang dùng · ' + number(stats.inactive_docs) + ' ngừng'],
       ['Phiên bản', number(stats.total_versions), 'Tất cả tài liệu'],
       ['Đoạn', number(stats.total_segments), 'Tất cả phiên bản'],
-      ['Có embedding', number(data.ready), 'Trong ' + number(data.required) + ' đoạn cần dùng'],
+      stats.derived_index
+        ? ['Vector E5', number(stats.indexed_active_segments), number(data.ready) + ' / ' + number(data.required) + ' phiên bản đã đồng bộ']
+        : ['Có embedding', number(data.ready), 'Trong ' + number(data.required) + ' đoạn cần dùng'],
     ]} />}
     <Tabs name="Quản lý kho" shortLabels={['Tổng quan', 'Danh mục', 'Thêm', 'Bản mới', 'Đồng bộ', 'Lịch sử']} labels={Object.values(tabs)} active={keys.indexOf(tab)} change={i => show(keys[i], false)}>
       {keys.filter(key => visited[key] && (tab === key || key !== 'overview')).map(key =>

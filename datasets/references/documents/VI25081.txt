@@ -1,0 +1,41 @@
+Jakarta Server Pages (JSP; trước đây là JavaServer Pages) là một bộ công nghệ giúp các nhà phát triển phần mềm tạo ra các trang web động dựa trên HTML, XML, SOAP hay các loại tài liệu khác. Được phát hành vào năm 1999 bởi Sun Microsystems, JSP tương tự như PHP và ASP, nhưng sử dụng ngôn ngữ lập trình Java.
+
+Để triển khai và chạy Jakarta Server Pages, cần có một máy chủ web tương thích với servlet container, ví dụ như Apache Tomcat hoặc Jetty.
+
+Về mặt kiến trúc, JSP có thể được coi là một trừu tượng cấp cao của Java servlets. JSP được dịch thành các servlet tại thời gian chạy, do đó JSP chính là một Servlet; mỗi servlet JSP được lưu trữ trong bộ nhớ cache và tái sử dụng cho đến khi JSP gốc bị sửa đổi.
+
+Jakarta Server Pages có thể được sử dụng độc lập hoặc như thành phần chế độ xem của một thiết kế MVC ở phía máy chủ, thường với JavaBeans làm model và Java servlets (hoặc một hệ khung như Apache Struts) làm controller. Đây là một loại kiến trúc Model 2.
+
+JSP thường được sử dụng để cung cấp tài liệu HTML và XML, nhưng thông qua việc sử dụng OutputStream, chúng cũng có thể cung cấp các loại dữ liệu khác.
+
+Web container tạo ra các đối tượng ngầm định JSP như request, response, session, application, config, page, pageContext, out và exception. JSP Engine tạo ra những đối tượng này trong quá trình biên dịch.
+
+taglib – Chỉ phối taglib thông báo rằng chúng ta sẽ sử dụng một thư viện thẻ JSP (JSP tag library). Chỉ phối này đòi hỏi một tiền tố (prefix) (tương tự như namespace trong C++), cũng như kết nối URI của phần mô tả thư viện thẻ (URI for the tag library description) phải được xác định.
+
+out (xuất) – JSPWriter sử dụng nó để ghi dữ liệu vào luồng dữ liệu hồi âm (response stream).
+
+pageContext (ngữ cảnh của trang) – Một PageContext là một thực thể có chứa dữ liệu liên kết với toàn bộ trang web. Một trang HTML nào đấy có thể được truyền qua nhiều trang JSP.
+
+Có 3 thành phần chính trong văn lệnh. Chúng cho phép mã Java được chèn (insert) trực tiếp vào trong servlet.
+
+Một thẻ khai báo (declaration tag) đặt định nghĩa của một biến vào trong lòng phần thân lớp servlet của Java (java servlet class). Những thành viên dữ liệu tĩnh (Static data members) cũng có thể được định nghĩa ở đây nữa.
+
+yêu cầu (request) — thuộc tính này kéo dài trong toàn bộ thời gian tồn tại của yêu cầu (lifetime of the request). Một khi yêu cầu đã được tất cả cácc trang JSP xử lý, thuộc tính sẽ mất điểm tham chiếu (de-referenced).
+
+phiên giao dịch (session) — thuộc tính được dùng trong toàn bộ thời gian tồn tại phiên giao dịch của người dùng.
+
+trình ứng dụng (application) — thuộc tính có thể được dùng bởi tất cả các thực thể (instance) và sẽ không bao giờ mất điểm tham chiếu. Tương tự như một biến toàn cục (global variable).
+
+Cùng với các hành động JSP định sẵn, các nhà phát triển có thể thêm vào các hành động tùy biến của họ dùng các hàm API của JSP hỗ trợ cho việc mở rộng thẻ (JSP Tag Extension API). Các nhà phát triển sẽ viết một lớp Java (class) để thực thi một trong các thẻ giao diện (Tag interfaces) và cung cấp một tập tin chứa mô tả XML về thư viện thẻ. Tập tin này được dùng để xác định các thẻ và các lớp Java (java classes) thực hiện các thẻ đó.
+
+EVAL_BODY_TAG - định giá trị phần thân của thẻ và đẩn kết quả vào luồng dữ liệu (được lưu trong thuộc tính về nội dung thân của thẻ).
+
+SKIP_PAGE - ám chỉ rằng không còn phần xử lý nào cần phải làm nữa. Quyền khống chế sẽ rời khỏi trang JSP. Phương pháp này được dùng trong hành động chuyển trang (forwarding action).
+
+Quốc tế hóa trong JSP có thể được thực hiện tương tự như phương pháp làm trong các trình ứng dụng Java thông thường, nghĩa là bằng cách dùng gói tài nguyên (resource bundle).
+
+Việc thay đổi ngôn ngữ thể hiện trên các trang web được thực hiện một cách đơn giản thông qua việc thay đổi đơn vị locale. Bằng cách đó, lập trình viên có thể thực hiện thay đổi nội dung, ngôn ngữ... thông qua thay đổi các resource bundle này chứ không cần trực tiếp tác động lên code của trang JSP hay code của taglib.
+
+Ngôn ngữ biểu thức (JSP Expression Language - viết tắt là JSP EL) nhằm cho phép các nhà phát triển tạo ra mẫu (templates) theo phong cách Tốc lực (Velocity) (và những cái khác nữa).
+
+Mặc dầu bộ biên dịch JSP kiến tạo mã nguồn Java cho servlet hoặc phát ra mã byte của Java (byte code) trực tiếp, chúng ta cũng nên hiểu quá trình bộ biên dịch JSP biến đổi một trang JSP trở thành một servlet của Java như thế nào. Chẳng hạn, chúng ta thử cân nhắc những dữ liệu nhập của JSP sau đây, và kết quả Java Servlet mà nó sinh tạo.
