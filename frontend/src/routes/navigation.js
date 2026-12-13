@@ -14,3 +14,16 @@ export const adminPages = [
   ['/tai-khoan', 'Hồ sơ quản trị', UserRound],
 ];
 
+
+const pageNames = new Map([
+  ...userPages, ...adminPages,
+  ['/dang-nhap', 'Đăng nhập'], ['/dang-ky', 'Đăng ký'],
+  ['/kiem-tra-moi', 'Kiểm tra văn bản'], ['/ket-qua', 'Kết quả đối chiếu'],
+  ['/lich-su', 'Lịch sử kiểm tra'], ['/bao-cao', 'Báo cáo phân tích'],
+  ['/phuong-phap-danh-gia', 'Phương pháp & đánh giá'],
+]);
+
+export function pageName(pathname, role) {
+  if (pathname === '/tai-khoan') return role === 'admin' ? 'Hồ sơ quản trị' : 'Tài khoản';
+  return pageNames.get(pathname);
+}

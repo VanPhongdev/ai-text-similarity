@@ -25,15 +25,18 @@ const formulas = [
     'Độ dài tính theo token Underthesea, có thể gồm dấu câu. Nếu thiếu token, dùng số phần tách bằng khoảng trắng và tối thiểu một đơn vị mỗi câu. R từ 0 đến 100%, khác với số câu được đánh dấu. Dưới 20% là thấp, từ 20% đến dưới 50% là trung bình, từ 50% là cao.'],
 ];
 
-export function MethodologyOverview() {
+export function MethodologyOverview({ loading }) {
+  const flow = <Panel title="Quy trình đối chiếu">
+    <ol className="sci-flow">{pipeline.map(([Icon, title, detail], i) => <li key={title}>
+      <div><span><Icon size={18} strokeWidth={1.75} aria-hidden="true" />Bước {i + 1}</span><b>{title}</b></div>
+      {!loading && <p>{detail}</p>}
+      {!loading && i === 2 && <div className="sci-branches"><span>TF-IDF</span><span>Sentence-BERT</span></div>}
+    </li>)}</ol>
+  </Panel>;
+  // Avoid displaying legacy scores or model details before the profile arrives.
+  if (loading) return flow;
   return <>
-    <Panel title="Quy trình đối chiếu">
-      <ol className="sci-flow">{pipeline.map(([Icon, title, detail], i) => <li key={title}>
-        <div><span><Icon size={18} strokeWidth={1.75} aria-hidden="true" />Bước {i + 1}</span><b>{title}</b></div>
-        <p>{detail}</p>
-        {i === 2 && <div className="sci-branches"><span>TF-IDF</span><span>Sentence-BERT</span></div>}
-      </li>)}</ol>
-    </Panel>
+    {flow}
     <Panel title="Công thức tính độ tương đồng" className="sci-formulas">
       {formulas.map(([title, purpose, formula, detail]) => <article key={title}>
         <header><h3>{title}</h3><small>{purpose}</small></header>

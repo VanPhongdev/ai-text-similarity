@@ -1,4 +1,4 @@
-import trial from './ai05.json';
+import H0Study from './H0Study';
 import { useMemo, useState } from 'react';
 import { Feedback, Notice, Page, Panel, Select, Tabs } from '../components/ui';
 import { useData } from '../hooks/requests';
@@ -145,45 +145,17 @@ export function Methodology() {
   const data = useMemo(() => evaluation(state.data), [state.data]);
   const retry = () => setRevision(v => v + 1);
   const profile = state.data?.profile;
-  if (profile?.name === 'h0') return <div className="science sci-stack">
-    <Page title="Phương pháp & đánh giá" description="Cấu hình đang dùng để kiểm tra văn bản." />
-    <Panel className="sci-stack">
-      <h2>Đối chiếu theo đoạn · {profile.version}</h2>
-      <p>{profile.model} · {profile.dimension} chiều · tối đa {profile.budget} token nội dung mỗi đoạn.</p>
-      <p>TF-IDF học từ các phiên bản đang hoạt động. Điểm từ vựng và ngữ nghĩa được tính trên cùng một đoạn nguồn.</p>
-      <p>H = α × TF-IDF cosine + (1 − α) × max(0, cosine ngữ nghĩa). Trọng số α = {score(profile.alpha)}.
-        Đánh dấu khi H ≥ {profile.threshold.toLocaleString('vi-VN', { maximumFractionDigits: 16 })}.</p>
-      <p>Mỗi phiên bản giữ đoạn có điểm cao nhất trước khi xếp hạng tối đa 5 nguồn.</p>
-      <p>M2 tính phần trăm ký tự NFC ngoài khoảng trắng thuộc ít nhất một câu hoặc phần câu được đánh dấu.</p>
-    </Panel>
-    <Panel className="sci-stack">
-      <h2>Kết quả thực nghiệm có kiểm soát · {trial.version}</h2>
-      <p>{trial.n} văn bản ({trial.tp + trial.fn} dương, {trial.tn + trial.fp} âm) · {trial.sources} nguồn nghiên cứu.
-        Kho vận hành gốc có {trial.operational} nguồn, gồm 740 bản trích Wikipedia và 10 bài tạp chí.
-        Kết quả thực nghiệm không phản ánh trực tiếp hiệu quả trên kho hiện tại.</p>
-      <p>TP {trial.tp} · FP {trial.fp} · FN {trial.fn} · TN {trial.tn}</p>
-      <dl className="study-metrics">
-        {Object.entries({
-          precision: 'Precision', recall: 'Recall', f1: 'F1', accuracy: 'Accuracy', specificity: 'Specificity',
-          fpr: 'FPR', fnr: 'FNR', hit1: 'Hit@1', hit3: 'Hit@3', hit5: 'Hit@5', reciprocal_rank: 'MRR',
-          char_f1: 'F1 ký tự', absolute_error_pp: 'MAE độ phủ',
-        }).map(([key, label]) => <div key={key}><dt>{label}</dt><dd>{
-          key === 'absolute_error_pp' ? decimal(trial[key], 2) + ' điểm %' :
-          key === 'reciprocal_rank' ? decimal(trial[key], 4) :
-          trial[key].toLocaleString('vi-VN', { style: 'percent', maximumFractionDigits: 2 })
-        }</dd></div>)}
-      </dl>
-      <p>Chưa đạt mục tiêu FPR ≤ {trial.target_fpr * 100}%. Nhãn tạm thời do tác giả chấp thuận,
-        chưa được kiểm duyệt độc lập. Kết quả đối chiếu không kết luận hành vi đạo văn.</p>
-    </Panel>
-  </div>;
+  if (profile?.name === 'h0') return <H0Study profile={profile} />;
   return <div className="science sci-stack">
     <Page title="Phương pháp & đánh giá" description="Tìm hiểu cách đối chiếu văn bản và kiểm tra kết quả thực nghiệm." />
     <Tabs name="Phương pháp và đánh giá" labels={['Quy trình & công thức', 'Khảo sát ngưỡng', 'Kết quả thực nghiệm']} active={tab} change={setTab}>
       {!tab ? <>
-        {(state.loading || state.error) && <p className="muted">Đang hiển thị tài liệu phương pháp cũ.
-          Cấu hình đang dùng chưa được xác nhận.</p>}
-        <MethodologyOverview />
+        <Feedback state={state} loading="Đang tải cấu hình đối chiếu…" />
+        {state.error && <div className="actions">
+          <p>Đang hiển thị tài liệu cũ. Chưa xác nhận cấu hình hiện tại.</p>
+          <button className="button" onClick={retry}>Thử lại</button>
+        </div>}
+        <MethodologyOverview loading={state.loading} />
       </> : state.loading || state.error ?
         <Panel className="sci-stack">
           <Feedback state={state} loading="Đang tải kết quả thực nghiệm…" />

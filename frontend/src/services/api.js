@@ -67,6 +67,10 @@ export async function download(path, fallback, signal) {
   const name = response.headers.get('Content-Disposition')?.match(/filename="([^"]+)"/)?.[1] || fallback;
   const blob = await response.blob();
   signal?.throwIfAborted();
+  return saveBlob(blob, name);
+}
+
+export function saveBlob(blob, name) {
   const url = URL.createObjectURL(blob);
   const link = Object.assign(document.createElement('a'), { href: url, download: name });
   link.click();

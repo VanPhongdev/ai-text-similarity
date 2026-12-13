@@ -25,6 +25,8 @@
   padding-block: 20px;
   transition: background-color var(--fast) var(--ease);
 }
+.library-row .view-result { color: var(--primary); border-color: transparent; background: var(--accent); }
+.library-row .view-result:hover { border-color: var(--primary); }
 .library-row:hover { background: var(--bg); }
 .library-row svg, .library-score strong { color: var(--primary); }
 .library-row .button.danger { width: 44px; padding: 0; color: var(--secondary); border-color: transparent; background: transparent; }
@@ -58,7 +60,7 @@
 .delete-check .button.danger { color: var(--surface); background: var(--error); border-color: var(--error); }
 .delete-check [aria-disabled=true] { opacity: .65; cursor: wait; }
 .report-tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 16px; }
-.report-tools .file-actions { padding-top: 27px; max-width: 436px; }
+.report-tools .file-actions { padding-top: 27px; max-width: 560px; }
 .report-picker { max-width: 560px; min-width: 0; }
 .report-picker nav { padding-top: 8px; }
 .report-picker .field { grid-template-columns: minmax(0, 1fr); }
@@ -117,7 +119,6 @@
   .file-actions .actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
   .file-actions .single-export { display: block; grid-column: 1/-1; }
   .content:has(.library,.report-tools) .page-heading { align-items: center; }
-  .content:has(.library,.report-tools) .page-heading h1 { font-size: 1.25rem; }
   .content:has(.library,.report-tools) .page-heading :is(p,.tab-full), .library-stats .tab-full { display: none; }
   .content:has(.library,.report-tools) .page-heading .tab-short, .library-stats .tab-short { display: inline; }
   .library-stats { margin-top: 6px; }
@@ -125,7 +126,7 @@
   .library-stats .history-latest { grid-column: 1/-1; }
   .library-stats .actions button { grid-column: 1/-1; justify-self: start; }
   .library-row { padding-block: 12px; gap: 6px; }
-  .library-row .actions { justify-content: space-between; }
+  .library-row .actions { justify-content: start; flex-wrap: wrap; }
   .library-row .actions .text-button { padding-left: 0; }
   .report-tools .file-actions .actions { grid-template-columns: auto 1fr; }
   .report-tools .export-toggle { display: inline-flex; }

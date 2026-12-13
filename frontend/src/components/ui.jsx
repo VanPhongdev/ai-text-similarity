@@ -17,11 +17,15 @@ export function Feedback({ state, loading = 'Đang tải dữ liệu…' }) {
   </>;
 }
 
-export function Page({ title, description, children, actions }) {
-  return <><header className="page-heading">
+export function PageHeader({ title, description, actions, embedded = false }) {
+  return <header className={embedded ? 'page-heading embedded' : 'page-heading'}>
     <div><h1>{title}</h1>{description && <p>{description}</p>}</div>
     {actions && <div className="actions">{actions}</div>}
-  </header>{children}</>;
+  </header>;
+}
+
+export function Page({ children, ...header }) {
+  return <><PageHeader {...header} />{children}</>;
 }
 
 export function Panel({ title, children, className = '' }) {

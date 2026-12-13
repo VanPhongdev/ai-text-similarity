@@ -56,7 +56,7 @@ function UserBar({ account, logout, selectedId }) {
     observer.observe(container);
     return () => observer.disconnect();
   }, [pathname]);
-  return <header className={pathname === '/ket-qua' ? 'product-bar compact' : 'product-bar'}>
+  return <header className="product-bar">
     <Link className="brand" to="/trang-chu">Similarity</Link>
     <nav ref={nav} aria-label="Điều hướng chính">{userPages.map(([path, label]) =>
       <NavLink key={path} to={selectedId && ['/ket-qua', '/bao-cao'].includes(path) ? path + '?id=' + selectedId : path}>{label}</NavLink>)}</nav>

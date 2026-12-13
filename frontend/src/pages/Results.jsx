@@ -7,6 +7,7 @@ import { useData, useListPage } from '../hooks/requests';
 import { checkId, documentName, reportPath, resultPath } from '../utils/format';
 import AcademicReport from './AcademicReport';
 import ExportActions from './ExportActions';
+import { usePdfExport } from './reportPdf';
 import Reader from './Reader';
 
 function useCheckId(selection, select, allowSubmitted = true) {
@@ -19,12 +20,15 @@ function useCheckId(selection, select, allowSubmitted = true) {
   const submitted = allowSubmitted && selection?.id === id ? selection.result : null;
   const detail = useData(id && !submitted ? `/checks/${id}` : null, revision);
   const result = submitted || detail.data;
-  const data = result?.ma_lan_kiem_tra === id && result.summary.ma_lan_kiem_tra === id ? result : null;
+  const matches = result?.ma_lan_kiem_tra === id && result?.summary?.ma_lan_kiem_tra === id;
+  const data = matches && result.summary.trang_thai === 'success' ? result : null;
   useEffect(() => {
     if (data && id !== selection?.id) select(id);
     if (selection?.id === id && [403, 404].includes(detail.error?.status)) select(null);
   }, [id, data, selection?.id, select, detail.error]);
   const message = raw !== null && !id ? 'Mã lượt kiểm tra không hợp lệ.'
+    : matches && !data ? (result.summary.trang_thai === 'failed'
+      ? 'Lượt kiểm tra thất bại, không có kết quả để xem.' : 'Lượt kiểm tra chưa hoàn thành.')
     : result && !data ? 'Kết quả trả về không khớp mã lượt kiểm tra.'
     : recent.data && !fallback ? 'Chưa có lượt kiểm tra nào được lưu.' : null;
   return { data, id, redirect: raw === null && fallback, status: <>
@@ -50,7 +54,7 @@ function ReportPicker({ id, summary }) {
   const [revision, retry] = useState(0);
   const recent = useListPage('/checks', page, {}, revision, 12);
   const navigate = useNavigate();
-  const options = recent.rows.map(row => [row.ma_lan_kiem_tra, '#' + row.ma_lan_kiem_tra + ' · ' + documentName(row)]);
+  const options = recent.rows.filter(row => row.trang_thai === 'success').map(row => [row.ma_lan_kiem_tra, '#' + row.ma_lan_kiem_tra + ' · ' + documentName(row)]);
   if (!options.some(([key]) => key === id)) options.unshift([id, '#' + id + (summary ? ' · ' + documentName(summary) : '')]);
   return <div className="report-picker">
     <Select label="Chọn lượt kiểm tra" value={id} onChange={value => navigate(reportPath(value))} options={options} />
@@ -77,10 +81,12 @@ function Markdown({ path, open, toggle }) {
 
 export function Report({ selection, select }) {
   const { data, id, redirect, status } = useCheckId(selection, select, false);
+  const pdf = usePdfExport(data);
   const [preview, setPreview] = useState(false);
   if (redirect) return <Navigate replace to={reportPath(redirect)} />;
   const path = '/checks/' + id + '/report?format=';
   const files = [
+    ...(pdf ? [pdf] : []),
     { short: 'HTML', label: 'Tải báo cáo HTML', path: path + 'html', name: 'bao_cao_kiem_tra_' + id + '.html' },
     { short: 'Markdown', label: 'Tải báo cáo Markdown', path: path + 'md', name: 'bao_cao_kiem_tra_' + id + '.md' },
     { short: 'CSV', label: 'Tải bảng câu CSV', path: path + 'csv', name: 'chi_tiet_cau_' + id + '.csv' },

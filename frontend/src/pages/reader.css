@@ -1,9 +1,9 @@
 .content:has(.reader) { padding: 0; max-width: none; display: block; }
 .reader {
-  --nav-height: 40px;
+  --nav-height: var(--product-height);
   --tools-top: 48px;
   display: grid;
-  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+  grid-template-columns: minmax(0,1fr) auto minmax(auto,1fr);
   grid-template-rows: auto auto auto;
   gap: 6px 0;
   padding: 5px 12px 10px;
@@ -24,7 +24,7 @@
 .reader-identity a { color: var(--primary); padding: 6px; }
 .reader-identity h1 { font-size: .938rem; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .reader-identity small { white-space: nowrap; }
-.reader-actions { grid-column: 3; grid-row: 1; justify-content: flex-end; padding: 4px; border-radius: 0 var(--radius) var(--radius) 0; }
+.reader-actions { min-width: max-content; grid-column: 3; grid-row: 1; justify-content: flex-end; padding: 4px; border-radius: 0 var(--radius) var(--radius) 0; }
 .reader > .tabs { grid-column: 2; grid-row: 1; gap: 0; border: none; }
 .reader > .tabs button { padding: 8px 10px; height: 100%; }
 .reader > [role=tabpanel] { grid-column: 1/-1; grid-row: 3; display: block; }

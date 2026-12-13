@@ -6,7 +6,6 @@
   scroll-margin-top: 60px;
   container-type: inline-size;
 }
-.admin-console h1 { font-size: 1.625rem; }
 .admin-console h2 { font-size: 1rem; }
 .admin-console :is(h2, .ops-list) { scroll-margin-top: 68px; }
 .admin-console .button { font-size: var(--small); padding-inline: 12px; }
@@ -186,7 +185,6 @@ body:has(.ops-confirm[open]) { overflow: hidden; }
 @media (max-width: 680px) {
   .admin-console { gap: 10px; }
   .admin-console .button { min-height: 44px; padding-inline: 9px; }
-  .admin-console h1 { font-size: 1.375rem; }
 }
 
 .daily-options, .daily-key, .daily-key span, .daily-options [role=group] {

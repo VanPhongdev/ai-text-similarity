@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowRight, LogOut } from 'lucide-react';
 import { api } from '../services/api';
 import { Feedback, Field, Metrics, Notice, Page, Panel } from '../components/ui';
@@ -77,6 +77,8 @@ function AccountForm({ children, submit, label, loading, success, primary = fals
 }
 
 export function AuthPage({ registration = false, onLogin, notice }) {
+  const navigate = useNavigate();
+  const { state } = useLocation();
   const title = registration ? 'Đăng ký' : 'Đăng nhập';
   return <main className="auth-layout" tabIndex={-1}>
     <section className="auth-intro">
@@ -91,12 +93,12 @@ export function AuthPage({ registration = false, onLogin, notice }) {
       <div className="auth-card">
         <div className="auth-header"><span className="brand">Similarity</span><ThemeToggle /></div>
         <h1>{title}</h1>
-        <Notice tone="success">{notice}</Notice>
+        <Notice tone="success">{state?.registered ? 'Tạo tài khoản thành công. Bạn có thể đăng nhập ngay bây giờ.' : notice}</Notice>
         <AccountForm primary label={title} loading={registration ? 'Đang đăng ký…' : 'Đang đăng nhập…'}
-          success={registration ? 'Tạo tài khoản thành công. Bạn có thể đăng nhập ngay bây giờ.' : undefined}
           submit={async body => {
             const account = await api(registration ? '/auth/register' : '/auth/login', { method: 'POST', body });
-            if (!registration) onLogin(account);
+            if (registration) navigate('/dang-nhap', { replace: true, state: { registered: true } });
+            else onLogin(account);
           }}>
           {input => <>
             {input('Tên đăng nhập', 'username', { autoComplete: 'username' })}
@@ -119,7 +121,8 @@ export function AccountPage({ account, onAccount, onExit, onPasswordChanged }) {
   const isAdmin = account.vai_tro === 'admin';
   const records = useData(isAdmin ? null : '/checks/overview');
   const logout = useAction();
-  return <Page title={isAdmin ? 'Hồ sơ quản trị' : 'Tài khoản'}>
+  return <Page title={isAdmin ? 'Hồ sơ quản trị' : 'Tài khoản'}
+    description="Cập nhật thông tin cá nhân, mật khẩu và giao diện.">
     <Metrics items={[
       ['Vai trò', isAdmin ? 'Quản trị viên' : 'Người dùng'],
       ['Đăng nhập gần nhất', account.lan_dang_nhap_cuoi ? formatCheckTime({ ngay_tao: account.lan_dang_nhap_cuoi }) : 'Phiên hiện tại'],

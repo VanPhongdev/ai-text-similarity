@@ -9,7 +9,7 @@ import ExportActions from './ExportActions';
 import './library.css';
 
 const defaults = { search_query: '', source_type: 'all', min_score: '0', max_score: '100' };
-export const initialHistory = { filters: defaults, page: 0 };
+const initialHistory = { filters: defaults, page: 0 };
 const pageSize = 12;
 
 function validate({ min_score: min, max_score: max }) {
@@ -59,19 +59,25 @@ function Overview({ stats }) {
 function CheckRows({ rows, remove }) {
   return rows.map(row => {
     const id = row.ma_lan_kiem_tra;
+    const ready = row.trang_thai === 'success';
     return <article key={id} className="library-row" aria-labelledby={'doc-' + id}>
       <FileText aria-hidden="true" size={20} />
       <div>
-        <h2 id={'doc-' + id}><Link to={resultPath(id)} title="Xem kết quả">{documentName(row)}</Link></h2>
+        <h2 id={'doc-' + id}>{ready
+          ? <Link to={resultPath(id)} title="Xem kết quả">{documentName(row)}</Link>
+          : documentName(row)}</h2>
         <div className="library-meta"><span>#{id}</span><span>{formatCheckTime(row)}</span>
           <span>{inputType(row)}</span><span>{statuses[row.trang_thai] || row.trang_thai}</span></div>
       </div>
       <div className="library-score">
-        <strong><span className="sr-only">Tỷ lệ theo độ dài </span>{formatPercent(row.diem_tong_the)}</strong>
-        <small>{row.so_cau_dang_chu_y}/{row.so_cau_dau_vao} câu đánh dấu</small>
+        {ready ? <><strong><span className="sr-only">Tỷ lệ theo độ dài </span>{formatPercent(row.diem_tong_the)}</strong>
+        <small>{row.so_cau_dang_chu_y}/{row.so_cau_dau_vao} câu đánh dấu</small></> : <small>Chưa có kết quả</small>}
       </div>
       <div className="actions">
-        <Link className="button text-button" to={reportPath(id)}>Báo cáo</Link>
+        {ready && <>
+          <Link className="button view-result" to={resultPath(id)}>Xem kết quả</Link>
+          <Link className="button text-button" to={reportPath(id)} aria-label="Xem báo cáo">Báo cáo</Link>
+        </>}
         <button className="button danger" title={'Xóa lượt #' + id} aria-label={'Xóa lượt #' + id} onClick={() => remove(row)}>
           <Trash2 size={16} aria-hidden="true" />
         </button>
@@ -128,8 +134,15 @@ function DeleteDialog({ row, cancel, complete }) {
   </dialog>;
 }
 
-export function HistoryPage({ history, setHistory, selection, select }) {
+export function HistoryPage({ savedView, owner, selection, select }) {
+  // Store only applied filters and position, scoped to this browser entry and account.
+  const [history, setHistory] = useState(() => {
+    const entry = window.history.state?.library;
+    if (entry?.owner === owner) return entry;
+    return savedView.current?.owner === owner ? savedView.current : initialHistory;
+  });
   const { filters, page } = history;
+  const restore = useRef(history.scroll);
   const [draft, setDraft] = useState(filters);
   const [revision, refresh] = useState(0);
   const [statsRevision, refreshStats] = useState(0);
@@ -160,6 +173,31 @@ export function HistoryPage({ history, setHistory, selection, select }) {
   useEffect(() => {
     if (page && count <= page * pageSize) setHistory({ filters, page: Math.max(0, Math.ceil(count / pageSize) - 1) });
   }, [count, filters, page, setHistory]);
+
+  useLayoutEffect(() => {
+    if (pending || !state.data || !overview.data) return;
+    const remember = () => {
+      savedView.current = { owner, filters, page, scroll: window.scrollY };
+    };
+    const persist = () => {
+      window.history.replaceState({ ...window.history.state, library: savedView.current }, '');
+    };
+    const frame = requestAnimationFrame(() => {
+      if (restore.current != null) window.scrollTo(0, restore.current);
+      restore.current = null;
+      remember();
+      persist();
+    });
+    window.addEventListener('scroll', remember, { passive: true });
+    window.addEventListener('pagehide', persist);
+    document.addEventListener('click', persist, true);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', remember);
+      window.removeEventListener('pagehide', persist);
+      document.removeEventListener('click', persist, true);
+    };
+  }, [state.data, overview.data, filters, page, pending, savedView, owner]);
 
   function change(key, value) {
     setDeleted(null);

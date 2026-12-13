@@ -552,11 +552,18 @@ def history_flow(page, sample):
             expect(paper).to_contain_text(value)
 
     expect(rows.last.locator("h2 a")).to_have_attribute("href", result.removeprefix(BASE))
+    expect(rows.last.get_by_role("link", name="Xem kết quả", exact=True)).to_have_attribute("href", result.removeprefix(BASE))
+    expect(page).to_have_title("Lịch sử kiểm tra | Similarity")
+    expect(page.locator(".product-bar")).to_have_css("height", "52px")
     rows.last.locator("h2 a").press("Enter")
     expect(page).to_have_url(result)
+    expect(page).to_have_title("Kết quả đối chiếu | Similarity")
     page.locator(".report-link").click()
     verify_a()
+    expect(page).to_have_title("Báo cáo phân tích | Similarity")
+    expect(page.locator(".product-bar")).to_have_css("height", "52px")
     page.go_back()
+    expect(page).to_have_title("Kết quả đối chiếu | Similarity")
     expect(page.locator(".length-score")).to_have_text("75%")
     page.go_forward()
     verify_a()
@@ -696,7 +703,10 @@ def check_download(page, name, extension):
     with page.expect_download() as captured:
         page.get_by_role("button", name=name).click()
     assert captured.value.suggested_filename.endswith(extension)
-    assert Path(captured.value.path()).read_bytes()
+    data = Path(captured.value.path()).read_bytes()
+    assert data
+    if extension == ".pdf":
+        assert data.startswith(b"%PDF-") and data.rstrip().endswith(b"%%EOF")
 
 
 def user_flow(page, sample):
@@ -732,8 +742,8 @@ def user_flow(page, sample):
     expect(page.get_by_role("alert")).to_have_text("Mật khẩu xác nhận chưa khớp.")
     confirmation.fill(DEFAULT_PASSWORD)
     page.get_by_role("button", name="Đăng ký", exact=True).click()
+    expect(page).to_have_url(BASE + "/dang-nhap")
     expect(page.get_by_text("Tạo tài khoản thành công", exact=False)).to_be_visible()
-    page.get_by_role("link", name="Đăng nhập", exact=True).click()
     login(page, USERNAME)
     expect(page).to_have_url(BASE + "/trang-chu")
     expect(page.get_by_text("Chưa có lượt kiểm tra nào", exact=False)).to_be_visible()
@@ -771,7 +781,8 @@ def user_flow(page, sample):
     page.get_by_role("button", name="Tài khoản", exact=True).click()
     page.keyboard.press("Escape")
     expect(page.get_by_role("button", name="Tài khoản", exact=True)).to_be_focused()
-    assert page.locator(".product-bar").bounding_box()["height"] == 40
+    # Results now shares the desktop header with history and reports.
+    assert page.locator(".product-bar").bounding_box()["height"] == 52
     expect(page.locator(".length-score")).to_have_text("75%")
     expect(page.locator(".reader-stats")).to_contain_text("1/2")
     expect(page.locator(".reader-stats")).to_contain_text("6/8")
@@ -795,7 +806,7 @@ def user_flow(page, sample):
 
     page.get_by_role("link", name="Xuất báo cáo").click()
     expect(page.get_by_role("heading", name="Bảng phân tích chi tiết theo câu")).to_be_visible()
-    for name, ext in [("Tải báo cáo Markdown", ".md"), ("Tải báo cáo HTML", ".html"), ("Tải bảng câu CSV", ".csv")]:
+    for name, ext in [("Tải báo cáo PDF", ".pdf"), ("Tải báo cáo Markdown", ".md"), ("Tải báo cáo HTML", ".html"), ("Tải bảng câu CSV", ".csv")]:
         check_download(page, name, ext)
     page.get_by_text("Xem trước nội dung báo cáo Markdown", exact=True).click()
     expect(page.locator("pre")).to_contain_text("# BÁO CÁO")

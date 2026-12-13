@@ -23,6 +23,7 @@ main[tabindex="-1"]:focus-visible { outline-offset: -3px; }
   padding-inline: clamp(16px, 3vw, 48px);
   transition: background-color var(--theme) var(--ease);
 }
+:root { --product-height: 52px; }
 .product-bar { position: relative; z-index: 2; }
 .product-bar nav { display: flex; gap: clamp(12px, 2vw, 32px); margin-left: var(--space-5); align-self: stretch; }
 .product-bar nav a {
@@ -34,10 +35,12 @@ main[tabindex="-1"]:focus-visible { outline-offset: -3px; }
   border-bottom: 2px solid transparent;
 }
 .product-bar nav a[aria-current=page], .product-bar nav a:hover { color: var(--primary); border-color: currentColor; }
-.product-bar nav a:focus-visible, .compact .icon:focus-visible { outline-offset: -3px; }
+.product-bar nav a:focus-visible, .product-bar .icon:focus-visible { outline-offset: -3px; }
 .product-bar .theme-toggle { margin-left: auto; }
-.product-bar.compact { min-height: 40px; }
-.compact .icon, .compact .account-trigger { height: 39px; }
+@media screen and (min-width: 861px) {
+  html:has(.product-bar) { scrollbar-gutter: stable; }
+  .product-bar { height: var(--product-height); }
+}
 .account-menu { position: relative; }
 .account-trigger, #account-links :is(button, a) {
   display: flex;
@@ -120,7 +123,7 @@ body:has(.drawer[open]) { overflow: hidden; }
   .topbar { gap: var(--space-2); padding: 0 var(--space-2); }
   .topbar .theme-toggle { margin-left: auto; }
   .product-bar { flex-wrap: wrap; gap: 0 var(--space-2); padding: 2px var(--space-3) 0; }
-  .product-bar nav { order: 4; width: 100%; margin: 0; overflow-x: auto; scrollbar-width: thin; gap: 18px; }
+  .product-bar nav { order: 4; width: 100%; margin: 0; overflow-x: auto; scrollbar-width: thin; gap: clamp(6px, 3vw, 18px); }
   .product-bar nav a, .account-trigger, #account-links :is(button,a) { min-height: 44px; }
 }
 @media (max-width: 560px) {
@@ -129,7 +132,7 @@ body:has(.drawer[open]) { overflow: hidden; }
   .brand { font-size: 1.25rem; }
 }
 @media (max-width: 360px) {
-  .product-bar nav { gap: 8px; justify-content: space-between; }
+  .product-bar nav { gap: 4px; justify-content: space-between; }
   .product-bar nav a { font-size: .75rem; }
 }
 

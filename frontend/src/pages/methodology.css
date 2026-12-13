@@ -119,7 +119,3 @@
 @media (min-width: 1201px) {
   .sci-flow li > div:first-child { grid-template-rows: auto minmax(2.7em, auto); align-items: start; }
 }
-
-.study-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(138px, 100%), 1fr)); gap: 1rem; margin: .5rem 0; }
-.study-metrics dt { font-size: .85rem; opacity: .8; }
-.study-metrics dd { margin: .2rem 0 0; font-weight: 650; font-variant-numeric: tabular-nums; }

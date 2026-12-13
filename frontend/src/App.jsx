@@ -5,26 +5,32 @@ import { api } from './services/api';
 import { Feedback, Page } from './components/ui';
 import Shell from './layouts/AppShell';
 import { AccountPage, AuthPage } from './pages/Account';
-import { HistoryPage, initialHistory } from './pages/Checks';
+import { HistoryPage } from './pages/Checks';
 import { Home, Submit } from './pages/Workspace';
 import { Report, Results } from './pages/Results';
 import { Admin, Methodology } from './pages/Admin';
 import { Warehouse } from './pages/Warehouse';
-import { adminPages, userPages } from './routes/navigation';
-
-const pageNames = new Map([...userPages, ...adminPages, ['/dang-nhap', 'Đăng nhập'], ['/dang-ky', 'Đăng ký']]);
+import { pageName } from './routes/navigation';
 
 function usePageNavigation(pathname, role) {
   const previous = useRef(pathname);
   useLayoutEffect(() => {
-    const name = pathname === '/tai-khoan' && role !== 'admin' ? 'Tài khoản' : pageNames.get(pathname);
-    if (name) document.title = name + ' · Kiểm tra trùng lặp văn bản';
-    // Preserve the user's position on tab, query, theme and data updates.
-    if (previous.current !== pathname && name) {
-      window.scrollTo(0, 0);
-      document.querySelector('main')?.focus({ preventScroll: true });
-    }
+    const name = pageName(pathname, role);
+    document.title = name ? name + ' | Similarity' : 'Similarity';
+    // Only route changes reset focus. Keep queries, tabs and the reader in place.
+    const changed = previous.current !== pathname;
     previous.current = pathname;
+    if (!changed || !name) return;
+    window.scrollTo(0, 0);
+    const main = document.querySelector('main');
+    main?.focus({ preventScroll: true });
+    if (main?.id !== 'main' || pathname === '/ket-qua' || !main.animate
+      || !window.matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+    const motion = main.animate([
+      { opacity: 0.65, transform: 'translateY(4px)' },
+      { opacity: 1, transform: 'translateY(0)' },
+    ], { duration: 200, easing: 'ease-out' });
+    return () => motion.cancel();
   }, [pathname, role]);
 }
 
@@ -32,7 +38,7 @@ export default function App() {
   const [session, setSession] = useState({ loading: true });
   const [selection, setSelection] = useState(null);
   const select = useCallback((id, result) => setSelection(id == null ? null : { id, result }), []);
-  const [history, setHistory] = useState(initialHistory);
+  const historyView = useRef(null);
   const [draft, setDraft] = useState('');
   const navigate = useNavigate();
   const { pathname, search } = useLocation();
@@ -49,7 +55,7 @@ export default function App() {
   const reset = useCallback((account, notice) => {
     setSelection(null);
     setDraft('');
-    setHistory(initialHistory);
+    historyView.current = null;
     setSession({ account, notice });
   }, []);
   const restore = useCallback(async () => {
@@ -100,7 +106,7 @@ export default function App() {
         <Route path="/trang-chu" element={<Home selection={selection} select={select} draft={draft} setDraft={setDraft} />} />
         <Route path="/kiem-tra-moi" element={<Submit select={select} draft={draft} setDraft={setDraft} />} />
         <Route path="/ket-qua" element={<Results selection={selection} select={select} />} />
-        <Route path="/lich-su" element={<HistoryPage history={history} setHistory={setHistory} selection={selection} select={select} />} />
+        <Route path="/lich-su" element={<HistoryPage savedView={historyView} owner={account.ma_nguoi_dung} selection={selection} select={select} />} />
         <Route path="/bao-cao" element={<Report selection={selection} select={select} />} />
       </>}
       <Route path="/tai-khoan" element={profile} />

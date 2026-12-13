@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { AlertCircle, ArrowRight, CheckCircle2, Database, Users, FileCheck, Timer } from 'lucide-react';
 import { query } from '../services/api';
 export { Methodology } from './Methodology';
-import { Metrics, Panel, Table, Tabs } from '../components/ui';
+import { Metrics, PageHeader, Panel, Table, Tabs } from '../components/ui';
 import { formatCheckTime, formatNumber } from '../utils/format';
 import ActivityChart from './ActivityChart';
 import { AccountManagement, Audit, CheckLog, LoadState, useAdminData } from './AdminLists';
@@ -96,7 +96,7 @@ export function Admin({ account }) {
   }, [tab]);
 
   return <div className="admin-console" ref={panel}>
-    <h1>Quản trị hệ thống</h1>
+    <PageHeader title="Tổng quan quản trị" description="Theo dõi hoạt động kiểm tra, tài khoản và tình trạng kho tài liệu." />
     {tab === 0 && <WorkQueue warehouse={warehouse} />}
     {tab === 0 && <Indicators overview={overview} warehouse={warehouse} />}
     <Tabs name="Quản trị" labels={['Tổng quan', 'Tài khoản', 'Giám sát']} active={tab} change={setTab}>

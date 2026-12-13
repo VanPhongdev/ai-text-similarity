@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowRight, BookOpen, FileText, FileUp, Search, Text, Undo2, Upload, X } from 'lucide-react';
-import { Feedback, Field, FilePreview, Notice, Tabs } from '../components/ui';
+import { Feedback, Field, FilePreview, Notice, PageHeader, Tabs } from '../components/ui';
 import { useAction, useData, useFilePreview } from '../hooks/requests';
 import { multipart, request } from '../services/api';
 import { documentName, formatCheckTime, formatNumber, formatPercent, resultPath } from '../utils/format';
@@ -154,8 +154,7 @@ export function Home({ select, selection, draft, setDraft }) {
   return <>
     <div className="panel start-work">
       <form className="quick-check" onSubmit={event => action.submit(event, draft)}>
-        <h1>Kiểm tra nhanh</h1>
-        <p>Dán văn bản để đối chiếu với kho tài liệu tham chiếu.</p>
+        <PageHeader embedded title="Kiểm tra nhanh" description="Dán văn bản để đối chiếu với kho tài liệu tham chiếu." />
         <label className="sr-only" htmlFor="quick-text">Văn bản kiểm tra nhanh</label>
         <textarea id="quick-text" value={draft} disabled={action.busy} placeholder="Nhập hoặc dán văn bản…"
           onChange={event => { setDraft(event.target.value); action.clear(); }} />
@@ -254,9 +253,7 @@ export function Submit({ select, draft, setDraft }) {
     editor.current.focus();
   }
   return <>
-    <header className="page-heading editor-heading">
-      <div><h1>Kiểm tra mới</h1><p>Nhập văn bản hoặc tải một tài liệu để đối chiếu với kho tham chiếu.</p></div>
-    </header>
+    <PageHeader embedded title="Kiểm tra mới" description="Nhập văn bản hoặc tải tài liệu để đối chiếu với kho tham chiếu." />
     <form className="panel check-editor" onSubmit={event => action.submit(event, draft, mode ? preview : null)}>
       <fieldset disabled={action.busy}>
         <Tabs name="Nguồn đầu vào" labels={['Nhập văn bản', 'Tải tài liệu']} active={mode}

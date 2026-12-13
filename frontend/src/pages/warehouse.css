@@ -81,7 +81,6 @@
   .wh-drop { padding: 14px; }
   .wh-pair:not(.wh-meta), .wh-grid { grid-template-columns: minmax(0,1fr); gap: 8px; }
   .warehouse .page-heading { align-items: center; gap: 6px; padding-bottom: 8px; }
-  .warehouse .page-heading h1 { font-size: 1.25rem; }
   .warehouse .page-heading p, .warehouse > .tabs .tab-full { display: none; }
   .warehouse > .tabs .tab-short { display: inline; }
   .warehouse > .metrics .metric { padding: 8px; gap: 2px; }
