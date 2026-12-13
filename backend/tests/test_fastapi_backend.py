@@ -4,11 +4,13 @@ import csv
 import json
 from io import StringIO
 
+import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
 from plagiarism_checker.db import database
 from plagiarism_checker.services import dataset_loader, history_service, reporting, resources, user_service
+from plagiarism_checker.api import main
 from plagiarism_checker.api.main import app
 from plagiarism_checker.api.auth import COOKIE, REFRESH_COOKIE
 from plagiarism_checker.api import schemas, uploads
@@ -46,6 +48,27 @@ def login(client, username="student", password="test-pass"):
     assert response.status_code == 200, response.text
     assert "mat_khau_bam" not in response.json()
     return response.json()["ma_nguoi_dung"]
+
+
+@pytest.mark.parametrize("failure", [
+    psycopg.OperationalError, main.SemanticModelLoadError, main.IndexUnavailable,
+])
+def test_health_unavailable_hides_internal_details(monkeypatch, failure):
+    def unavailable():
+        raise failure("internal diagnostic")
+
+    monkeypatch.setattr(main, "enabled", lambda: True)
+    monkeypatch.setattr(database, "verify_database",
+                        unavailable if failure is psycopg.OperationalError else lambda: None)
+    monkeypatch.setattr(main, "get_resources", unavailable)
+    client = TestClient(app)
+    try:
+        response = client.get("/api/health")
+        assert response.status_code == 503
+        assert response.json()["detail"]
+        assert "internal diagnostic" not in response.text
+    finally:
+        client.close()
 
 
 def test_startup_requires_postgresql_dsn(monkeypatch):
@@ -185,7 +208,9 @@ def test_checks_match_pipeline_and_exports(clients):
     sample = dataset[0]["input_text"] + " Mẹ tôi đang nấu ăn."
     uploaded = {"file": ("input.txt", sample.encode(), "text/plain")}
     assert user.post("/api/files/preview", files=uploaded).json()["text"] == sample
-    assert user.post("/api/files/preview", files={"file": ("bad.docx", b"bad")}).status_code == 422
+    corrupt = user.post("/api/files/preview", files={"file": ("bad.docx", b"bad")})
+    assert corrupt.status_code == 422
+    assert "File is not a zip file" not in corrupt.text
     assert user.post("/api/checks", data={"text": "   "}).status_code == 422
     invalid = user.post("/api/checks", files={"text": (None, sample + "\x00")})
     assert invalid.status_code == 422
@@ -223,7 +248,7 @@ def test_checks_match_pipeline_and_exports(clients):
 
 
 def test_warehouse_and_cache(clients):
-    user, admin, dataset = clients
+    _, admin, dataset = clients
     login(admin, "admin", "admin-pass")
     base = "/api/admin"
     index = resources.get_resources()

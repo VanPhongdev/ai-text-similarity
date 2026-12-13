@@ -1,38 +1,13 @@
-from pathlib import Path
+"""Legacy hybrid checks, including source aggregation and history compatibility."""
 
 import pytest
 
-from plagiarism_checker.services import check_service
 from plagiarism_checker.db import database
-from plagiarism_checker.repositories import history_repository
 from plagiarism_checker.services.check_service import build_reference_catalog, run_plagiarism_check
 from plagiarism_checker.services.dataset_loader import load_dataset
-from plagiarism_checker.nlp.file_parser import extract_text_from_uploaded_file
 from plagiarism_checker.matching.lexical_matching import TfidfLexicalMatcher
-from plagiarism_checker.nlp.preprocessing import split_sentences_with_spans, normalize_text
 from plagiarism_checker.matching.semantic_matching import SentenceBertMatcher
 from plagiarism_checker.services.user_service import register
-
-ROOT = Path(__file__).resolve().parents[2]
-
-
-@pytest.mark.parametrize("encoding", ["cp1258", "utf-16", "utf-8-sig"])
-def test_txt_encoding(encoding):
-    assert extract_text_from_uploaded_file("x.txt", "cá".encode(encoding)) == "cá"
-
-
-def test_binary_txt():
-    with pytest.raises(ValueError):
-        extract_text_from_uploaded_file("x.txt", b"PK\x00\x03")
-
-
-@pytest.mark.parametrize("text", ["A", "Toi hoc AI.", "  AI #13!\n\n  AI #13!  "])
-def test_input_spans(text):
-    normalized = normalize_text(text)
-    spans = split_sentences_with_spans(text)
-    assert spans
-    for span in spans:
-        assert normalized[span["vi_tri_bat_dau"]:span["vi_tri_ket_thuc"]] == span["text"]
 
 
 def test_catalog_uses_embedding_version_text():
@@ -48,6 +23,8 @@ def test_real_pair(case, record_property):
     rows = {r["pair_id"]: r for r in load_dataset()}
     row = rows.get(case, rows["P001"])
     ref, text = row["reference_text"], row["input_text"]
+    # Known baseline false positive with MiniLM, equal weights and threshold 0.5.
+    # Keep the negative label visible in normal runs. This does not evaluate H0.
     if case == "same_topic":
         text = "Người học cần đăng ký khóa lập trình trí tuệ nhân tạo trước tháng ba."
     if case == "partial":

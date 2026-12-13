@@ -3,7 +3,6 @@ import numpy as np
 import pytest
 from datetime import date
 
-from plagiarism_checker.db import database
 from plagiarism_checker.db.database import insert_id, managed_connection
 from plagiarism_checker.services.reference_service import (
     ReferencePermissionError,

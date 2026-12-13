@@ -13,6 +13,12 @@ export function query(params = {}) {
   return entries.length ? '?' + new URLSearchParams(entries) : '';
 }
 
+function validationMessage({ loc, msg }) {
+  const field = loc?.slice(1).join('.');
+  if (field === 'file' || field === 'text') return msg;
+  return [field, msg].filter(Boolean).join(' · ');
+}
+
 export async function request(path, { method = 'GET', body, signal } = {}) {
   const json = body != null && !(body instanceof FormData);
   const options = {
@@ -34,7 +40,7 @@ export async function request(path, { method = 'GET', body, signal } = {}) {
     const data = await response.json().catch(() => null);
     const detail = data?.detail;
     const error = new Error(Array.isArray(detail)
-      ? detail.map(item => [item.loc?.slice(1).join('.'), item.msg].filter(Boolean).join(' · ')).join('\n')
+      ? detail.map(validationMessage).join('\n')
       : detail || 'Không thể hoàn tất yêu cầu. Vui lòng thử lại.');
     error.status = response.status;
     if (response.status === 401 && path !== '/auth/login' && !(path === '/me' && method === 'GET')) {

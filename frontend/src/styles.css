@@ -282,12 +282,6 @@ details > p { @apply mt-2; }
 .bar-track > div { @apply h-full rounded-full; }
 .bar-track.stacked { @apply flex overflow-hidden; }
 .bar-track.stacked > div { @apply rounded-none; }
-.plot { @apply relative mx-7 mt-5 h-36; }
-.gridline { @apply absolute w-full border-t; border-color: var(--line); }
-.gridline span { @apply absolute right-full mr-2 -translate-y-1/2 text-xs; color: var(--muted); }
-.plot-point { @apply absolute h-3 w-3 rounded-full border; border-color: var(--surface); transform: translate(-50%, 50%); }
-.plot-lines { @apply pointer-events-none absolute inset-0 h-full w-full overflow-visible; }
-.plot-labels { @apply mt-3 flex flex-wrap justify-between gap-2 text-xs; color: var(--muted); }
 .batch-progress { @apply grid gap-2; }
 .formula { @apply my-3 rounded-lg p-4 text-lg; background: var(--elevated); font-family: var(--serif); }
 .standalone { @apply mx-auto max-w-4xl p-8; }

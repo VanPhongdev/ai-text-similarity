@@ -181,21 +181,43 @@ public sealed class SimilarityDevJob : IDisposable
 $job = [SimilarityDevJob]::new()
 try {
     $backend = $job.Start($python, '-m uvicorn main:app --reload --host 127.0.0.1 --port 8000', $backendDir)
-    $frontend = $job.Start($env:ComSpec, '/d /c npm.cmd run dev -- --host 127.0.0.1 --port 5173 --strictPort', $frontendDir)
-    Write-Host 'Waiting for API readiness and Vite...'
+    Write-Host 'Waiting for PostgreSQL and the API...'
     $deadline = (Get-Date).AddMinutes(5)
-    while (-not $backend.HasExited -and -not $frontend.HasExited) {
+    while ($true) {
+        if ($backend.HasExited) {
+            throw "Backend stopped during startup (exit code $($backend.ExitCode))."
+        }
         try {
             $health = Invoke-RestMethod -Uri 'http://127.0.0.1:8000/api/health' -TimeoutSec 5
-            $null = Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:5173/' -TimeoutSec 5
             if ($health.status -eq 'ok') { break }
         } catch {
-            if ((Get-Date) -ge $deadline) {
-                throw 'API not ready. Check PostgreSQL, model and backend log.'
-            }
+            # Uvicorn may still be loading the application.
         }
-        if ((Get-Date) -ge $deadline) { throw 'API readiness timeout.' }
+        if ((Get-Date) -ge $deadline) {
+            throw 'API not ready. Check PostgreSQL, model and backend log.'
+        }
         Start-Sleep -Seconds 1
+    }
+
+    # The first browser request checks /api/me through Vite.
+    $frontend = $job.Start($env:ComSpec, '/d /c npm.cmd run dev -- --host 127.0.0.1 --port 5173 --strictPort', $frontendDir)
+    Write-Host 'Waiting for Vite and the API proxy...'
+    $deadline = (Get-Date).AddMinutes(1)
+    while ($true) {
+        if ($backend.HasExited -or $frontend.HasExited) {
+            throw 'A server stopped during startup. Check the backend and Vite logs.'
+        }
+        try {
+            $null = Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:5173/' -TimeoutSec 5
+            $health = Invoke-RestMethod -Uri 'http://127.0.0.1:5173/api/health' -TimeoutSec 5
+            if ($health.status -eq 'ok') { break }
+        } catch {
+            # Vite may still be binding its port.
+        }
+        if ((Get-Date) -ge $deadline) {
+            throw 'Vite not ready. Check the frontend log and API_PROXY_TARGET.'
+        }
+        Start-Sleep -Milliseconds 500
     }
     Write-Host 'Frontend: http://127.0.0.1:5173'
     Write-Host 'Backend:  http://127.0.0.1:8000/docs'

@@ -1,5 +1,4 @@
 """Fixed extraction geometry for the SHA-checked Hue University PDFs."""
-import json
 import re
 import unicodedata as ud
 import pdfplumber

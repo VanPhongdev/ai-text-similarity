@@ -99,7 +99,7 @@ def warehouse_flow(page, connect, base, login, admin, student, tab):
     expect(active).to_be_focused()
     held = []
     docs = get("references?limit=10").json()
-    one, two = [r["ma_tai_lieu"] for r in docs[:2]]
+    one, _ = [r["ma_tai_lieu"] for r in docs[:2]]
     page.route(f"**/admin/references/{one}", lambda r: held.append(r), times=1)
     with page.expect_request(f"**/admin/references/{one}"):
         rows.first.click()
@@ -226,7 +226,6 @@ def warehouse_flow(page, connect, base, login, admin, student, tab):
     expect(page.locator(".wh-job .success")).to_contain_text("1 thành công", timeout=90_000)
     expect(page.get_by_text("Không có đoạn chờ đồng bộ.")).to_be_visible()
     assert actual == [sorted(ids), sorted(ids), bad[:1]], actual
-    print("Warehouse sync requests", actual, flush=True)
     page.get_by_role("link", name="Tổng quan quản trị").click()
     expect(page.locator(".work-queue")).to_contain_text("Đã đủ embedding")
     page.get_by_role("link", name="Quản lý kho").click()

@@ -40,37 +40,3 @@ export function Donut({ title, values, unit }) {
     </div>
   </Panel>;
 }
-
-export function Points({ title, rows, max = 100, percent = false, series = [['value', 'Giá trị']], connect }) {
-  if (!rows.length) return null;
-  const order = rows.map(row => row.position ?? Date.parse(row.label));
-  const dates = order.every(Number.isFinite);
-  const lo = Math.min(...order), hi = Math.max(...order);
-  const position = index => dates && hi > lo ? ((order[index] - lo) / (hi - lo)) * 100
-    : rows.length === 1 ? 50 : 100 * index / (rows.length - 1);
-  const grid = [1, .75, .5, .25, 0];
-  return <Panel title={title}>
-    {series.length > 1 && <div className="legend">{series.map(([, label], i) => <span key={label}><i style={{ background: colors[i] }} />{label}</span>)}</div>}
-    <div className="plot">
-      {grid.map(mark => <div key={mark} className="gridline" style={{ bottom: `${mark * 100}%` }}>
-        <span>{Number((mark * max).toFixed(2))}{percent && '%'}</span>
-      </div>)}
-      {connect && <svg className="plot-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        {series.map(([key], i) => <polyline key={key} fill="none" stroke={colors[i]} strokeWidth="2"
-          vectorEffect="non-scaling-stroke" points={rows.flatMap((row, index) => {
-            if (row[key] == null) return [];
-            const x = position(index), y = 100 - 100 * row[key] / max;
-            return connect === 'step' && index > 0
-              ? [`${x},${100 - 100 * rows[index - 1][key] / max}`, `${x},${y}`]
-              : [`${x},${y}`];
-          }).join(' ')} />)}
-      </svg>}
-      {rows.map((row, index) => series.map(([key, label], seriesIndex) => row[key] != null &&
-        <button type="button" className="plot-point" key={`${index}-${key}`}
-          style={{ left: `${position(index)}%`, bottom: `${100 * row[key] / max}%`, background: colors[seriesIndex] }}
-          title={`${row.label} · ${label}: ${row[key]}${percent ? '%' : ''}`}
-          aria-label={`${row.label} · ${label}: ${row[key]}${percent ? '%' : ''}`} />))}
-    </div>
-    <div className="plot-labels"><span>{rows[0].label}</span>{rows.length > 1 && <span>{rows.at(-1).label}</span>}</div>
-  </Panel>;
-}

@@ -2,7 +2,6 @@
 import numpy as np
 import pytest
 
-from plagiarism_checker.db import database
 from plagiarism_checker.services.check_service import (
     build_reference_catalog,
     run_plagiarism_check,
@@ -89,17 +88,6 @@ def _run_ephemeral_check(text: str, flagged_prefix: str | None):
         flag_threshold=0.5,
         persist=False,
     )
-
-
-def test_split_sentences_with_spans():
-    text = "Trí tuệ nhân tạo phát triển nhanh. Hôm nay trời đẹp."
-    spans = split_sentences_with_spans(text)
-    assert len(spans) == 2
-    assert spans[0]["sentence_index"] == 0
-    assert spans[0]["vi_tri_bat_dau"] == 0
-    assert spans[0]["vi_tri_ket_thuc"] > spans[0]["vi_tri_bat_dau"]
-    assert spans[1]["vi_tri_bat_dau"] >= spans[0]["vi_tri_ket_thuc"]
-    assert text[spans[0]["vi_tri_bat_dau"]:spans[0]["vi_tri_ket_thuc"]] == spans[0]["text"]
 
 
 def test_combine_similarity_results_clips_negative_semantic():

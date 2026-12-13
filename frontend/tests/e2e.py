@@ -376,7 +376,6 @@ def reader_flow(page, sample):
                 expect(target).to_be_focused()
                 after = target.evaluate(pos)
                 assert max(abs(a-b) for a, b in zip(before, after)) <= 2, (before, after)
-                print("Position", width, mode, i+1, before, after, flush=True)
         assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     spacing = page.add_style_tag(content="""
         * { line-height: 1.5 !important; letter-spacing: .12em !important; word-spacing: .16em !important; }

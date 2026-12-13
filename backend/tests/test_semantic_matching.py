@@ -38,10 +38,6 @@ def test_identical_text(matcher):
 
     text = "Trí tuệ nhân tạo đang phát triển."
 
-    result = matcher.compare if hasattr(
-        matcher, "compare"
-    ) else None
-
     vectors = matcher.encode([text, text])
 
     score = np.dot(vectors[0], vectors[1])

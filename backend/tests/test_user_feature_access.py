@@ -1,7 +1,6 @@
 
 import pytest
 
-from plagiarism_checker.db import database
 from plagiarism_checker.repositories import user_repository
 from plagiarism_checker.services.access_service import UserFeaturePermissionError
 from plagiarism_checker.services.check_service import run_plagiarism_check

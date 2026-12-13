@@ -159,7 +159,8 @@ export function Methodology() {
     <Panel className="sci-stack">
       <h2>Kết quả thực nghiệm có kiểm soát · {trial.version}</h2>
       <p>{trial.n} văn bản ({trial.tp + trial.fn} dương, {trial.tn + trial.fp} âm) · {trial.sources} nguồn nghiên cứu.
-        Kho vận hành gốc có {trial.operational} nguồn. Kết quả này không đo kho hiện tại.</p>
+        Kho vận hành gốc có {trial.operational} nguồn, gồm 740 bản trích Wikipedia và 10 bài tạp chí.
+        Kết quả thực nghiệm không phản ánh trực tiếp hiệu quả trên kho hiện tại.</p>
       <p>TP {trial.tp} · FP {trial.fp} · FN {trial.fn} · TN {trial.tn}</p>
       <dl className="study-metrics">
         {Object.entries({

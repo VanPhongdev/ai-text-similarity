@@ -49,3 +49,13 @@ def test_extract_empty_file_raises():
 def test_extract_corrupt_docx_raises():
     with pytest.raises(ValueError):
         extract_text_from_uploaded_file("broken.docx", b"not-a-zip-docx")
+
+
+@pytest.mark.parametrize("encoding", ["cp1258", "utf-16", "utf-8-sig"])
+def test_txt_encoding(encoding):
+    assert extract_text_from_uploaded_file("x.txt", "cá".encode(encoding)) == "cá"
+
+
+def test_binary_txt():
+    with pytest.raises(ValueError):
+        extract_text_from_uploaded_file("x.txt", b"PK\x00\x03")

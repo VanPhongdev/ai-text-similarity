@@ -1,6 +1,5 @@
 import numpy as np
 
-from plagiarism_checker.db import database
 from plagiarism_checker.services.semantic_indexing import (
     get_reference_segments,
     sync_reference_corpus,

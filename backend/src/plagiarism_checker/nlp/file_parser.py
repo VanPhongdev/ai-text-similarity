@@ -29,7 +29,7 @@ def _extract_docx_text(file_bytes: bytes) -> str:
     try:
         document = Document(BytesIO(file_bytes))
     except Exception as error:
-        raise ValueError(f"Tệp .docx không hợp lệ hoặc bị hỏng: {error}") from error
+        raise ValueError("Tệp .docx không hợp lệ hoặc bị hỏng. Hãy kiểm tra lại tệp.") from error
 
     parts = [p.text.strip() for p in document.paragraphs if p.text and p.text.strip()]
     for table in document.tables:
