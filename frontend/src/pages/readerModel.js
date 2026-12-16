@@ -1,5 +1,9 @@
 import { formatPercent } from '../utils/format';
 
+export const academicNote = 'Kết quả phản ánh mức độ tương đồng với các tài liệu trong kho tham chiếu. Người đọc cần xem xét ngữ cảnh và cách trích dẫn trước khi đưa ra kết luận.';
+export const sentenceRatio = s => s.so_cau_dau_vao > 0
+  ? formatPercent(100 * s.so_cau_dang_chu_y / s.so_cau_dau_vao) : '—';
+
 export const sourceKey = row => String(row.ma_phien_ban_tai_lieu ?? row.reference_key);
 export const sourceName = row => row.pair_id || row.reference_key || ('Phiên bản #' + row.ma_phien_ban_tai_lieu);
 export const level = row => !row.dang_chu_y ? 'plain' : row.severity === 'high' ? 'high' : 'medium';

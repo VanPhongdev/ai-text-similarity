@@ -43,6 +43,17 @@ def register(client, username="student"):
     return response.json()["ma_nguoi_dung"]
 
 
+def test_reports_keep_document_content_literal():
+    table = reporting.segment_table([{
+        "thu_tu_doan": 0, "noi_dung_goc": "   =1+2", "similarity_percentage": 0,
+        "dang_chu_y": 0, "matches": [{"pair_id": "+1"}],
+    }])
+    assert table.iloc[0]["Nội dung"] == "'   =1+2"
+    assert table.iloc[0]["Nguồn khớp nhất"] == "'+1"
+    assert reporting._markdown_text("Mẫu <b> [1]") == r"Mẫu &lt;b&gt; \[1\]"
+    assert reporting._markdown_text("Đoạn tiếng Việt.") == "Đoạn tiếng Việt."
+
+
 def login(client, username="student", password="test-pass"):
     response = client.post("/api/auth/login", json={"username": username, "password": password})
     assert response.status_code == 200, response.text

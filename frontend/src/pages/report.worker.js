@@ -1,7 +1,7 @@
 import pdfMake from 'pdfmake/build/pdfmake';
 import fonts from 'pdfmake/build/vfs_fonts';
 import { formatCheckTime, formatNumber, formatPercent, inputType } from '../utils/format';
-import { indexDocument, ratio, score, sourceName } from './readerModel';
+import { academicNote, indexDocument, ratio, score, sentenceRatio, sourceName } from './readerModel';
 
 const ink = '#182d46';
 const blue = '#215685';
@@ -83,15 +83,17 @@ function documentDefinition(data) {
       { text: s.ten_tap_tin_dau_vao || inputType(s), bold: true, fontSize: 12 },
       note(inputType(s) + '  ·  ' + formatCheckTime(s) + '  ·  ' + id),
       { margin: [0, 10, 0, 6], table: { widths: ['*', '*'], body: [[
-        [note(m2 ? 'Độ phủ ký tự M2' : 'Tỷ lệ theo độ dài'), { text: formatPercent(s.diem_tong_the), fontSize: 21, color: blue, bold: true },
+        [note(m2 ? 'Độ phủ vùng tương đồng (M2)' : 'Tỷ lệ theo độ dài'), { text: formatPercent(s.diem_tong_the), fontSize: 21, color: blue, bold: true },
           note(formatNumber(s.tong_do_dai_danh_dau) + ' / ' + formatNumber(s.tong_do_dai_dau_vao) + (m2 ? ' ký tự' : ' đơn vị'))],
         [note('Câu được đánh dấu'), { text: s.so_cau_dang_chu_y + ' / ' + s.so_cau_dau_vao, fontSize: 21, bold: true },
-          note('Hybrid cao nhất ' + formatPercent(s.diem_ket_hop_cao_nhat))],
+          note('Tỷ lệ câu đánh dấu ' + sentenceRatio(s))],
       ]] }, layout: { fillColor: () => '#edf4fa', hLineWidth: () => 0, vLineWidth: () => 0,
         paddingLeft: () => 10, paddingTop: () => 6, paddingBottom: () => 6 } },
       note('TF-IDF  ·  ' + c.ten_mo_hinh_ngu_nghia + '  ·  Ngưỡng ' + ratio(c.nguong_danh_dau)
         + '  ·  α ' + score(c.alpha) + '  ·  Top-K ' + c.top_k),
-      note('Hybrid trung bình theo độ dài ' + formatPercent(s.diem_trung_binh_ket_hop)),
+      note('Hybrid cao nhất ' + formatPercent(s.diem_ket_hop_cao_nhat)
+        + '  ·  Hybrid trung bình theo độ dài ' + formatPercent(s.diem_trung_binh_ket_hop)),
+      note(academicNote),
       heading('01   Văn bản đối chiếu'),
       ...(original && original !== normalized ? [{ text: 'Bản gốc', bold: true }, { text: original }] : []),
       ...(normalized ? [note('Bản chuẩn hóa. Phần gạch chân trên nền vàng là vùng được đánh dấu.'),

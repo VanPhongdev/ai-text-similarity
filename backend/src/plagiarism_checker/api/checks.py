@@ -38,6 +38,8 @@ def submit(uid: UserId, text: Annotated[str | None, Form()] = None,
         raise HTTPException(422, [{"loc": ["body", "text"], "msg": str(error)}]) from error
     if not content.strip():
         raise HTTPException(422, "Văn bản đầu vào đang trống.")
+    if not any(char.isalnum() for char in content):
+        raise HTTPException(422, "Văn bản cần có ít nhất một chữ cái hoặc chữ số.")
     index = resources.get_resources()
     catalog = index["reference_catalog"]
     if not catalog:

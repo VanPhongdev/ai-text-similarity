@@ -39,5 +39,6 @@ def study_flow(page, base):
             expect(bars).to_have_text([percent(row["f1"]), percent(row[metric])])
     times = study["performance"]["medianMs"].values()
     expect(page.locator(".study-speed b")).to_have_text([f"{t / 1000:.3f} s".replace(".", ",") for t in times])
+    expect(page.locator(".study-posthoc b")).to_have_text(["86,42%", "88,89%", percent(final["f1"])])
     tabs.last.press("Home")
     expect(tabs.first).to_be_focused()

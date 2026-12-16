@@ -2,7 +2,7 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { Bars, Donut } from '../components/charts';
 import { Notice, Panel, Select, Table } from '../components/ui';
 import { formatNumber, formatPercent } from '../utils/format';
-import { describe, level, levels, ratio, score, sourceKey, sourceName } from './readerModel';
+import { academicNote, describe, level, levels, ratio, score, sentenceRatio, sourceKey, sourceName } from './readerModel';
 
 export function References({ data, model, choose, related }) {
   const refs = data.top_references;
@@ -38,7 +38,7 @@ export function References({ data, model, choose, related }) {
 export function Metrics({ data, expanded }) {
   const { summary: s, config: c } = data;
   return <div className="reader-stats">
-    <div title="Tỷ lệ tương đồng theo độ dài"><span>Độ dài<span className="stats-long"> đánh dấu</span></span>
+    <div title="Tỷ lệ độ dài được đánh dấu"><span>Độ phủ<span className="stats-long"> vùng tương đồng</span></span>
       <strong className="length-score">{formatPercent(s.diem_tong_the)}</strong>
       <span className="length-count">{s.tong_do_dai_danh_dau}/{s.tong_do_dai_dau_vao} đơn vị</span>
     </div>
@@ -46,11 +46,13 @@ export function Metrics({ data, expanded }) {
     <div>Hybrid TB theo độ dài <strong>{formatPercent(s.diem_trung_binh_ket_hop)}</strong></div>
     <div>Hybrid cao nhất <strong>{formatPercent(s.diem_ket_hop_cao_nhat)}</strong></div>
     {expanded && <div className="more-metrics">
+      <span>Tỷ lệ câu đánh dấu {sentenceRatio(s)}</span>
       <span>{s.tong_do_dai_danh_dau}/{s.tong_do_dai_dau_vao} đơn vị độ dài</span>
       <span>{data.top_references.length} nguồn xếp hạng</span>
       <span>Ngưỡng {ratio(c.nguong_danh_dau)}</span>
       <span>α {score(c.alpha)}</span><span>Top-K {c.top_k}</span>
       <span>Thời gian xử lý {s.thoi_gian_xu_ly_ms == null ? '—' : formatNumber(s.thoi_gian_xu_ly_ms) + ' ms'}</span>
+      <small>{academicNote}</small>
     </div>}
   </div>;
 }

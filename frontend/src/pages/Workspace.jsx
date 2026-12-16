@@ -278,6 +278,12 @@ export function Submit({ select, draft, setDraft }) {
       </div>
       <CheckFeedback action={action} />
     </form>
+    <div className="muted">
+      {mode === 1 && <p>Hãy kiểm tra bản xem trước. Với DOCX, nội dung bảng được đọc sau các đoạn văn.
+        Ảnh, hộp chữ, công thức, đầu trang, chân trang và chú thích ngoài thân bài có thể bị bỏ qua.</p>}
+      <p>Nội dung kiểm tra được lưu trong lịch sử của bạn và không tự động thêm vào kho tham chiếu.
+        Bạn có thể xóa từng lượt trong Lịch sử.</p>
+    </div>
     <details className="check-guide">
       <summary>Cách hệ thống đối chiếu</summary>
       <p>Hệ thống so sánh từng câu với nguồn tham chiếu dựa trên từ vựng và ngữ nghĩa.

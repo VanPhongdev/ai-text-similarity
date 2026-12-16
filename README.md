@@ -51,6 +51,7 @@ Lần đầu, dịch vụ `init` tải E5-Small và lập chỉ mục cho **740 
 
 1. Mở [ứng dụng trên máy cục bộ](http://127.0.0.1:8080) và đăng ký tài khoản người dùng.
 2. Chọn **Kiểm tra mới**, dán văn bản hoặc tải tệp TXT/DOCX tối đa 10 MiB.
+   Nên dùng TXT UTF-8. Với DOCX, kiểm tra bản xem trước vì các bảng được đọc sau phần văn bản, số thứ tự tự động và bố cục có thể mất. Đầu trang, chân trang, chú thích cuối trang hoặc cuối tài liệu, hộp chữ, công thức và chữ trong ảnh không được trích xuất. Nội dung kiểm tra cần có chữ cái hoặc chữ số.
 3. Chọn **Kiểm tra văn bản** rồi mở một câu được đánh dấu để đọc nguồn.
 
 **Windows đã cài đặt sẵn.** Chạy `.\dev.ps1` trong PowerShell, chờ dòng `Frontend` rồi mở [giao diện phát triển](http://127.0.0.1:5173). Xem [cài đặt chi tiết](#setup) để tạo tài khoản quản trị, chạy ngoại tuyến hoặc thiết lập máy mới.
@@ -357,7 +358,15 @@ docker compose config --quiet
 
 **Kết quả trên Windows với PostgreSQL riêng**
 
-Có **113/114 ca pytest đạt**. Ca `test_legacy_hybrid.py::test_real_pair[same_topic]` vẫn cảnh báo nhầm ở cấu hình cũ. Ba ca kiểm tra HTTP 503 dùng lỗi mô phỏng. Cả 10 luồng E2E đều đạt và được thống kê riêng với pytest. Các phép thử hồi quy này độc lập với đánh giá AI-05.
+| Bộ kiểm thử | Kết quả | Ghi chú |
+|---|---:|---|
+| Backend (pytest) | **114/115** | Cả 7 ca H0 đều đạt. Không bỏ qua ca nào. Ba ca HTTP 503 dùng lỗi mô phỏng. |
+| E2E (`frontend/tests/e2e.py`) | **10/10** | Chạy trên Microsoft Edge với cấu hình legacy. |
+| Trang đánh giá H0 (`study_flow` trong `frontend/tests/h0_workspace.py`) | **1/1** | Chạy riêng với tài khoản quản trị, đối chiếu biểu đồ với số liệu đã công bố. |
+
+Ca duy nhất chưa đạt là `test_legacy_hybrid.py::test_real_pair[same_topic]`. Với MiniLM và trọng số 50/50, cặp câu cùng chủ đề đạt 0,5889, vượt ngưỡng 0,5 và gây cảnh báo nhầm. Kết quả này trùng với bản đối chứng `6f173b1`.
+
+Trong lần kiểm thử này, Windows dành riêng cổng `55173`, nên Vite Preview dùng cổng `35429` tạm thời. Cổng mặc định trong mã vẫn là `55173`. Bộ kiểm thử hồi quy không chạy lại Final Evaluation của AI-05.
 
 ---
 

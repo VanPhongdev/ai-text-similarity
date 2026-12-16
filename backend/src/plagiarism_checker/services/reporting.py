@@ -2,6 +2,7 @@
 
 import csv
 import html
+import re
 from io import StringIO
 from pathlib import Path
 from typing import Literal
@@ -73,6 +74,17 @@ def classify_overall_level(score_pct: float) -> tuple[str, str, str]:
     return f"level-{level}", labels[level], PALETTE[level]
 
 
+def _csv_text(value: str) -> str:
+    """Keep untrusted document text literal in spreadsheet software."""
+    return "'" + value if value.lstrip().startswith(("=", "+", "-", "@")) else value
+
+
+def _markdown_text(value: str) -> str:
+    """Export user content as text, including file names and source titles."""
+    text = html.escape(" ".join(value.splitlines()), quote=False)
+    return re.sub(r"([\\`*_\[\]|])", r"\\\1", text)
+
+
 def _evidence(ref: dict) -> str:
     info = ref.get("evidence")
     if not info:
@@ -85,8 +97,9 @@ def _coverage_note(result: dict) -> str:
     config = result.get("config", {})
     if config.get("phuong_phap_tong_hop_diem") != "M2":
         return ""
-    return (f"M2 · {config['ten_mo_hinh_ngu_nghia']} · α = {config['alpha']} · "
-            f"ngưỡng {config['nguong_danh_dau']}. Tính theo ký tự NFC ngoài khoảng trắng "
+    threshold = f"{config['nguong_danh_dau']:.4f}".replace(".", ",")
+    return (f"Độ phủ vùng tương đồng (M2) · {config['ten_mo_hinh_ngu_nghia']} · α = {config['alpha']} · "
+            f"ngưỡng {threshold}. Tính theo ký tự NFC ngoài khoảng trắng "
             "trong các câu hoặc phần câu được đánh dấu. Đây là tỷ lệ bao phủ.")
 
 
@@ -105,11 +118,11 @@ def _build_markdown_report(result: dict) -> str:
         "## 1. Thông tin chung",
         f"- **Mã lần kiểm tra:** `#{summary['ma_lan_kiem_tra']}`",
         f"- **Thời gian hoàn thành:** {summary.get('ngay_hoan_thanh') or summary.get('ngay_tao')}",
-        f"- **Nguồn đầu vào:** {format_source(summary.get('loai_nguon_dau_vao'), summary.get('ten_tap_tin_dau_vao'))}",
+        f"- **Nguồn đầu vào:** {_markdown_text(format_source(summary.get('loai_nguon_dau_vao'), summary.get('ten_tap_tin_dau_vao')))}",
         f"- **Trạng thái:** {STATUS_LABELS.get(summary.get('trang_thai', ''), summary.get('trang_thai', ''))}",
         "",
         "## 2. Kết quả tổng thể",
-        f"- **Tỷ lệ trùng lặp tổng thể:** {overall_pct:.2f}% ({level_label})",
+        f"- **Độ phủ vùng tương đồng:** {overall_pct:.2f}% ({level_label})",
         f"- **Số câu cần đối chiếu / tổng số câu:** {summary['so_cau_dang_chu_y']} / {summary['so_cau_dau_vao']}",
         "",
         "## 3. Các câu cần đối chiếu",
@@ -125,7 +138,7 @@ def _build_markdown_report(result: dict) -> str:
             best_ref = seg["matches"][0]["pair_id"] if seg.get("matches") else "N/A"
             lines.append(
                 f"- **Câu #{sent_no}** (Điểm tương đồng: {seg['similarity_percentage']:.2f}%, "
-                f"Nguồn khớp nhất: {best_ref}): {seg['noi_dung_goc']}"
+                f"Nguồn khớp nhất: {_markdown_text(str(best_ref))}): {_markdown_text(seg['noi_dung_goc'])}"
             )
 
     lines.extend(["", "## 4. Tài liệu tham chiếu khớp nhất"])
@@ -134,9 +147,9 @@ def _build_markdown_report(result: dict) -> str:
     else:
         for ref in top_refs:
             lines.append(
-                f"- **#{ref['thu_hang']} · {ref['pair_id']}** "
+                f"- **#{ref['thu_hang']} · {_markdown_text(str(ref['pair_id']))}** "
                 f"Điểm tương đồng cao nhất: {ref['similarity_percentage']:.2f}%, "
-                f"Số câu cần đối chiếu: {ref['so_doan_dang_chu_y']}" + html.escape(_evidence(ref))
+                f"Số câu cần đối chiếu: {ref['so_doan_dang_chu_y']}" + _markdown_text(_evidence(ref))
             )
 
     lines.extend([
@@ -240,11 +253,11 @@ def segment_table(segments):
             **({"Khoảng M2": str(seg["marked_ranges"]), "Bằng chứng": _evidence(seg["matches"][0])}
                if seg.get("marked_ranges") is not None else {}),
             "Câu": int(seg["thu_tu_doan"]) + 1,
-            "Nội dung": seg["noi_dung_goc"],
+            "Nội dung": _csv_text(seg["noi_dung_goc"]),
             "Điểm tương đồng (%)": seg["similarity_percentage"],
             "Cần đối chiếu": "Có" if seg["dang_chu_y"] == 1 else "Không",
             "Nguồn khớp nhất": (
-                seg["matches"][0]["pair_id"] if seg.get("matches") else "N/A"
+                _csv_text(str(seg["matches"][0]["pair_id"])) if seg.get("matches") else "N/A"
             ),
         }
         for seg in segments
@@ -262,7 +275,7 @@ def history_csv(records):
             "Trạng thái": STATUS_LABELS.get(r["trang_thai"], r["trang_thai"]),
             "Số câu cần đối chiếu / tổng số câu": f"{r['so_cau_dang_chu_y']}/{r['so_cau_dau_vao']}",
             "Tỷ lệ trùng lặp tổng thể (%)": r["diem_tong_the"],
-            "Trích đoạn văn bản": (
+            "Trích đoạn văn bản": _csv_text(
                 f"{r['van_ban_goc_dau_vao'][:90]}..."
                 if len(r["van_ban_goc_dau_vao"]) > 90
                 else r["van_ban_goc_dau_vao"]

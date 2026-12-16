@@ -244,6 +244,17 @@ function Analysis() {
         </Panel>
       </div>
     </div>
+    <Panel title="Đối chứng hậu kiểm trên cùng kho A+">
+      <p>F1 cấp văn bản · {trial.n} truy vấn đã được đánh giá · {trial.sources} nguồn. Mỗi phương pháp dùng ngưỡng riêng.</p>
+      <div className="study-posthoc">
+        {/* REVISION-02 · comparison.csv, Final. Chỉ dùng số liệu gộp. */}
+        {[['TF-IDF', 0.8641975308641975], ['E5-Small', 0.8888888888888888], ['Hybrid', trial.f1]].map(([label, value]) =>
+          <Bar key={label} label={label} value={value} color={label === 'Hybrid' ? 2 : 1}
+            hint={label + ' · F1 ' + pct(value)} />)}
+      </div>
+      <p>Hai đối chứng được bổ sung sau AI-05. Khoảng tin cậy 95% của cả hai chênh lệch F1 đều chứa 0.
+        Chưa đủ bằng chứng kết luận Hybrid vượt trội.</p>
+    </Panel>
     <Panel title="Đọc kết quả đúng phạm vi">
       <details><summary>Hiệu chỉnh và đánh giá cuối</summary>
         <p>Hai tập tách theo họ nguồn. AI-03 dùng {calibration.n} truy vấn để chọn cấu hình. AI-05 đánh giá một lần trên {trial.n} truy vấn khác với 740 bản trích Wikipedia và 24 nguồn nghiên cứu. Kho vận hành ban đầu có {trial.operational} nguồn gồm 740 bản trích và 10 bài tạp chí. Số liệu ở đây không đo kho hiện tại.</p>
@@ -270,7 +281,7 @@ export default function H0Study({ profile }) {
       description={['Quy trình đối chiếu theo đoạn và cách tính độ phủ văn bản.',
         'Đánh giá cuối đã khóa · ' + trial.n + ' văn bản · ' + trial.sources + ' nguồn · ' + trial.version,
         'So sánh trên tập hiệu chỉnh và phân tích hiệu năng sau khi làm nóng.'][tab]}
-      actions={<span className="study-id">H0 · E5-Small</span>} />
+      actions={<span className="study-id">Hybrid · Mã cấu hình H0</span>} />
     <Tabs name="Phương pháp và đánh giá" labels={['Quy trình & công thức', 'Kết quả thực nghiệm', 'Phân tích & diễn giải']}
       shortLabels={['Quy trình', 'Kết quả', 'Phân tích']} active={tab} change={change}>
       <div className="sci-stack study-content" key={tab}>

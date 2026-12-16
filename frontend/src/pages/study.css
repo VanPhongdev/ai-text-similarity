@@ -74,7 +74,8 @@
 .study-legend > span::before { content: ''; display: inline-block; background: currentColor; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
 .study-legend label { margin-left: auto; }
 .study-legend select { width: auto; margin-left: 5px; }
-.study-retrieval, .study-speed { display: grid; margin: 18px 0; gap: 12px; }
+.study-retrieval, .study-speed, .study-posthoc { display: grid; margin: 18px 0; gap: 12px; }
+.study-posthoc .study-bar { grid-template-columns: 76px 1fr 72px; }
 .study-bar { display: grid; align-items: center; grid-template-columns: 54px 1fr 72px; gap: 8px; font-size: var(--small); min-height: 23px; border-radius: 3px; }
 .study-bar b { text-align: right; }
 .study-bar span + span { background: var(--divider); height: 9px; overflow: hidden; border-radius: 3px; }

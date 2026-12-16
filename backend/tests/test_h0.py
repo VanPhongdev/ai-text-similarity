@@ -82,6 +82,8 @@ def test_roundtrip_h0(backend_database, monkeypatch, tmp_path):
         monkeypatch.setenv("PLAGIARISM_PROFILE", "h0")
         assert user.get(base).status_code == admin.get(checks).status_code == 403
         assert user.post(checks, data={"text": " "}).status_code == 422
+        assert user.post(checks, data={"text": "… !!!"}).status_code == 422
+        assert user.post(checks, files={"file": ("empty.txt", b"...?!")}).status_code == 422
         path = os.environ["PLAGIARISM_E5_PATH"]
         monkeypatch.setenv("PLAGIARISM_E5_PATH", str(tmp_path))
         encoder.cache_clear()

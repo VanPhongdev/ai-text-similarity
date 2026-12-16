@@ -29,9 +29,11 @@ export function Evidence({ sentence, match, setMatch, related, close, next }) {
         {!best && <Notice>Thiếu đoạn khớp nhất. Đang hiển thị một cặp đã lưu.</Notice>}
         <section className="excerpt" key={row.thu_tu_doan + ':' + match.ma_doan}>
           <h3>{sourceName(match)}</h3>
-          <small>Phiên bản #{match.ma_phien_ban_tai_lieu} · Đoạn {match.ma_doan}</small>
+          <small>{match.evidence?.ma_tai_lieu && <>Tài liệu #{match.evidence.ma_tai_lieu} · </>}
+            Phiên bản #{match.ma_phien_ban_tai_lieu} · Đoạn {match.ma_doan}</small>
           <blockquote>{match.reference_text}</blockquote>
         {match.evidence && <p className="muted" style={{ overflowWrap: 'anywhere' }}>
+          {match.evidence.query && <>Vị trí đối chiếu [{match.evidence.query.join(', ')}) · </>}
           Vị trí nguồn [{match.evidence.start}, {match.evidence.end}) · Đoạn {match.evidence.parent_ids.join(', ')}
           {match.evidence.attribution && <><br />{match.evidence.attribution}</>}
         </p>}
@@ -39,7 +41,7 @@ export function Evidence({ sentence, match, setMatch, related, close, next }) {
         <section className="pair-scores">
           <h3>Điểm cặp đang xem <strong>{formatPercent(match.similarity_percentage)}</strong></h3>
           <Method label="TF-IDF" value={match.lexical_score} color={1} />
-          <Method label="Ngữ nghĩa sau cắt" value={match.semantic_score} color={2} />
+          <Method label={match.evidence ? 'E5-Small · ngữ nghĩa' : 'Ngữ nghĩa sau cắt'} value={match.semantic_score} color={2} />
           <Method label="Hybrid" value={match.similarity_score} color={4} />
           <p className="raw-cosine">Cosine gốc (−1 đến 1) <b>{score(match.raw_semantic_score)}</b></p>
         </section>

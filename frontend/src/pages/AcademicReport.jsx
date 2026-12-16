@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { Pagination } from '../components/ui';
 import { formatCheckTime, formatNumber, formatPercent, inputType } from '../utils/format';
-import { indexDocument, ratio, score, sourceKey, sourceName } from './readerModel';
+import { academicNote, indexDocument, ratio, score, sentenceRatio, sourceKey, sourceName } from './readerModel';
 
 function Summary({ summary: s }) {
   return <header>
@@ -13,14 +13,14 @@ function Summary({ summary: s }) {
     <h2>Báo cáo kiểm tra tương đồng văn bản</h2>
     <p>{inputType(s)}{s.ten_tap_tin_dau_vao && ' · ' + s.ten_tap_tin_dau_vao}</p>
     <dl className="paper-scores">
-      <div><dt>Độ dài văn bản được đánh dấu</dt>
+      <div><dt>Độ phủ vùng tương đồng</dt>
         <dd>{formatPercent(s.diem_tong_the)}</dd>
         <dd>{formatNumber(s.tong_do_dai_danh_dau)}/{formatNumber(s.tong_do_dai_dau_vao)} đơn vị độ dài</dd></div>
       <div><dt>Câu đáng chú ý</dt>
         <dd>{s.so_cau_dang_chu_y}/{s.so_cau_dau_vao}</dd>
-        <dd>Câu đánh dấu / tổng số câu</dd></div>
+        <dd>Tỷ lệ câu đánh dấu · {sentenceRatio(s)}</dd></div>
     </dl>
-    <p className="muted">Các chỉ số hỗ trợ rà soát. Hãy đọc từng câu trong ngữ cảnh và kiểm tra cách trích dẫn nguồn.</p>
+    <p className="muted">{academicNote}</p>
   </header>;
 }
 
