@@ -39,7 +39,7 @@
 Cần Git, Docker Compose v2 và kết nối mạng trong lần chạy đầu. Trên Windows, chọn Linux containers trong Docker Desktop. Nếu đã có mã nguồn, mở thư mục chứa `compose.yaml` và bỏ qua hai dòng đầu. Dùng nhánh hoặc bản phát hành đã có các tệp cài đặt tương ứng.
 
 ```sh
-git clone https://github.com/VanPhongdev/datn-ai-text-similarity.git AI-text-similarity
+git clone https://github.com/VanPhongdev/ai-text-similarity.git AI-text-similarity
 cd AI-text-similarity
 docker compose config --quiet
 docker compose up -d --build
@@ -376,4 +376,4 @@ Xây dựng hệ thống dựa trên AI phục vụ đánh giá mức độ trù
 **Sinh viên** Nguyễn Văn Phong · **Giảng viên hướng dẫn** PGS. TS. Võ Trung Hùng<br>
 Khoa Công nghệ số · Trường Đại học Sư phạm Kỹ thuật · Đại học Đà Nẵng
 
-[Mã nguồn dự án](https://github.com/VanPhongdev/datn-ai-text-similarity) · Xem lịch sử đóng góp bằng `git shortlog -sn HEAD`.
+[Mã nguồn dự án](https://github.com/VanPhongdev/ai-text-similarity) · Xem lịch sử đóng góp bằng `git shortlog -sn HEAD`.
